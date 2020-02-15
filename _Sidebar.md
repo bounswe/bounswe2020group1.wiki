@@ -1,4 +1,4 @@
-## [Home](https://github.com/bounswe/bounswe2020group1/wiki)
+### [Home](https://github.com/bounswe/bounswe2020group1/wiki)
 ## Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2020group1/wiki/Assignment-1)
 ## Meeting Notes
