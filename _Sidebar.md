@@ -1,9 +1,9 @@
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group1/wiki)
-## 📄 Assignments
+### 📄 Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2020group1/wiki/Assignment-1)
-## 🗒 Meeting Notes
+### 🗒 Meeting Notes
 * [Meeting 1](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
-## 🤝 Team Members
+### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
 * [Asena Karolin Özdemir](https://github.com/bounswe/bounswe2020group1/wiki/Asena-Karolin-%C3%96zdemir)
 * [Barış Alhan](https://github.com/bounswe/bounswe2020group1/wiki/Bar%C4%B1%C5%9F-Alhan)
