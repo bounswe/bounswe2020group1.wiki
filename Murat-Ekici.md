@@ -3,4 +3,5 @@
 A computer engineering and mathematics double major student in Bogazici University.
 
 [Linkedin](https://www.linkedin.com/in/murat-e-4b777210)
+
 [github](https://github.com/muratekici)
