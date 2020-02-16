@@ -7,6 +7,6 @@ I am a computer engineering student at Boğaziçi University.
 
 **Github:** https://github.com/AsenaKarolin
 
-**Linkedin:** https://www.linkedin.com/in/asena-karolin-%C3%B6zdemir
+**Linkedin:** https://www.linkedin.com/in/asena-karolin-özdemir
 
 **E-mail:** asenaozdemirkabatas@gmail.com
