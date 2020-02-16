@@ -1,6 +1,6 @@
 #### About Me
 
-A computer engineering and mathematics double major student in Bogazici University.
+A 3rd year computer engineering and mathematics double major student in Bogazici University.
 
 [Linkedin](https://www.linkedin.com/in/murat-e-4b777210)
 
