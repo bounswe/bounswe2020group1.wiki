@@ -4,7 +4,7 @@
 
 **PARTICIPANTS**
 1. Ömer Ak
-2. Barış alhan
+2. Barış Alhan
 3. Ali Batır
 4. Yağız Can Çolak
 5. Murat Ekici
