@@ -21,7 +21,7 @@
 4. Decide what channel to use for communication.
 
 **NOTES**
-1. The communication will take part in Slack.
+1. The communication will take place in Slack.
 2. A different person will be taking notes every week.
 3. The person who is taking notes will create the issues that include everybody.
 4. Other issues will be created by those who are responsible for the task.
