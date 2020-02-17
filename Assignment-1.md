@@ -16,3 +16,8 @@ The ReadMe part of the repository is short and descriptive, with the examples of
 (by Asena Karolin Özdemir)
 
 [chess-alpha-go](https://github.com/Zeta36/chess-alpha-zero) is a reinforcement learning project for chess by Alpha Go methods. I really liked this repository, because the README page is explanatory, and shows each step of the project, so that one can follow the development process. Even some parts of the games that are played by the AI model in the repository are included in this section, so that one can observe how the model learned and improved itself after each training step. It is also explained in detail how to setup and use the model.
+
+## Manim
+(by Ömer Ak)
+
+[Manim](https://github.com/3b1b/manim) is a mathematical animation engine. It is used to create precise animations programmatically. It runs on Python 3.7. I think, this is a good repository because its readme page is pretty short and easy to understand. The page includes how to install the engine, how to run it and what types of features it has. This engine needs some other programs to be able to run and links to install these programs can also be found in the readme page.
