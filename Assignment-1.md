@@ -7,3 +7,7 @@ The ReadMe part of the repository is short and descriptive, with the examples of
 ## spaCy
 
 [spaCy](https://github.com/explosion/spaCy) is an industrial strength natural language processing module for Python. It has a good readme page which describes all the available features of the module and how to install the module pretty well. The “Where to ask questions?” Section under the readme page is well thought and links to each part of the documentation helps a lot. The labels used for the issues categorizes the issues in a really good way.
+
+## Libra - Murat Ekici
+
+[Libra](https://github.com/libra/libra) Core implements a decentralized, programmable database which provides a financial infrastructure that can empower billions of people. It has many components and each component has it's readme page. In each components readme there is the description of corresponding component. It has a complex structure but components makes it really easy to understand, codebase has really good modularity. Also each function in the codebase has its well written description. Issues are well written also. I recently read all the repository and every part of it was well written.
