@@ -15,7 +15,7 @@ The ReadMe part of the repository is short and descriptive, with the examples of
 ## chess-alpha-zero
 (by Asena Karolin Özdemir)
 
-[chess-alpha-go](https://github.com/Zeta36/chess-alpha-zero) is a reinforcement learning project for chess by Alpha Go methods. I really liked this repository, because the README page is explanatory, and shows each step of the project, so that one can follow the development process. Even some parts of the games that are played by the AI model in the repository are included in this section, so that one can observe how the model learned and improved itself after each training step. It is also explained in detail how to setup and use the model.
+[chess-alpha-zero](https://github.com/Zeta36/chess-alpha-zero) is a reinforcement learning project for chess by Alpha Go methods. I really liked this repository, because the README page is explanatory, and shows each step of the project, so that one can follow the development process. Even some parts of the games that are played by the AI model in the repository are included in this section, so that one can observe how the model learned and improved itself after each training step. It is also explained in detail how to setup and use the model.
 
 ## Manim
 (by Ömer Ak)
