@@ -1,1 +1,3 @@
-Yağız's page
+**About Me**
+
+Computer Engineering student in Bogazici University.
