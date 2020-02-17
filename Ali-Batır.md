@@ -1,4 +1,4 @@
 I am a computer engineering student at Bogazici University.
 
-## # ### ## Contact
+## Contact
 Email: ali.batir@boun.edu.tr
