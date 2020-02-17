@@ -1,1 +1,0 @@
-A computer engineering student in Bogazici University.
