@@ -22,3 +22,9 @@ The ReadMe part of the [react](https://github.com/facebook/react) repository is 
 (by Ömer Ak)
 
 [Manim](https://github.com/3b1b/manim) is a mathematical animation engine. It is used to create precise animations programmatically. It runs on Python 3.7. I think, this is a good repository because its readme page is pretty short and easy to understand. The page includes how to install the engine, how to run it and what types of features it has. This engine needs some other programs to be able to run and links to install these programs can also be found in the readme page.
+
+## Atlas
+(by Yağız Çolak)
+
+[Atlas](https://github.com/Netflix/atlas) has a purpose to manage dimensional time series data for near real-time operational insight. It is a backend developed by Netflix, and it features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly. Atlas was built because the existing systems Netflix was using for operational intelligence were not able to cope with the increase in metrics they were seeing as they expanded their operations in the cloud.
+I believe Wiki and Documentation pages of this repository is very neat and understandable. Also all of the issues are thoroughly tagged by the contributors.
