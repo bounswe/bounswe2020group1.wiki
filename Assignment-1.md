@@ -28,3 +28,8 @@ The ReadMe part of the [react](https://github.com/facebook/react) repository is 
 
 [Atlas](https://github.com/Netflix/atlas) has a purpose to manage dimensional time series data for near real-time operational insight. It is a backend developed by Netflix, and it features in-memory data storage, allowing it to gather and report very large numbers of metrics, very quickly. Atlas was built because the existing systems Netflix was using for operational intelligence were not able to cope with the increase in metrics they were seeing as they expanded their operations in the cloud.
 I believe Wiki and Documentation pages of this repository is very neat and understandable. Also all of the issues are thoroughly tagged by the contributors.
+
+## App Ideas
+(by Buse Kabakoğlu)
+
+[App ideas](https://github.com/florinpop17/app-ideas) is a repository to provide people some ideas for developing applications. The structure of the wiki page is well-designed so that the application ideas are classified as Beginner, Intermediate and Advanced with links provided for the ideas. After choosing a project, you are directed to the explanation page of the project. There are requirements, bonus features and useful resources and links for the application. Also, there is an example project attached at the end. In the main wiki page, there is a video link for how to use this repository. I am very impressed by the design and easiness of this repository.
