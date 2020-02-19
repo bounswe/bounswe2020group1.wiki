@@ -33,3 +33,8 @@ I believe Wiki and Documentation pages of this repository is very neat and under
 (by Buse Kabakoğlu)
 
 [App ideas](https://github.com/florinpop17/app-ideas) is a repository to provide people some ideas for developing applications. The structure of the wiki page is well-designed so that the application ideas are classified as Beginner, Intermediate and Advanced with links provided for the ideas. After choosing a project, you are directed to the explanation page of the project. There are requirements, bonus features and useful resources and links for the application. Also, there is an example project attached at the end. In the main wiki page, there is a video link for how to use this repository. I am very impressed by the design and easiness of this repository.
+
+## Mapsme/Omim
+(by Barış Mutlu)
+
+[Mapsme](https://github.com/mapsme/omim) is an open source cross-platform offline maps application, built on top of crowd-sourced OpenStreetMap data. It was publicly released for iOS and Android. I like the idea that people can their maps without internet connection. I think its so useful for the travelers who want to visit abroad but don't want to spend money for internet connection. Also its open source and still being developed. Try it and see the benefits..
