@@ -38,3 +38,11 @@ I believe Wiki and Documentation pages of this repository is very neat and under
 (by Barış Mutlu)
 
 [Mapsme](https://github.com/mapsme/omim) is an open source cross-platform offline maps application, built on top of crowd-sourced OpenStreetMap data. It was publicly released for iOS and Android. I like the idea that people can their maps without internet connection. I think its so useful for the travelers who want to visit abroad but don't want to spend money for internet connection. Also its open source and still being developed. Try it and see the benefits..
+
+## Scikit-learn
+(by Ali Batır)
+
+[Scikit-learn](https://github.com/scikit-learn/scikit-learn) is a python module for machine learning built on the SciPy, which is library for scientific computation.
+The Readme is very clear and useful to install and handle the dependency problem encountered by developers. Moreover, they serve help and support section in Readme in order to utilize the repository and its documentation.
+This repository has a very good coding style guide and contribution guidelines.
+They have great and well-organized wiki so that developers can easily search some details and the process of project on wiki.
