@@ -1,0 +1,48 @@
+## Meeting 2 Notes
+
+**Date & Time**: 19.02.2020 19.00-20.35
+
+**Location**: BM Lounge
+
+## Participants:
+1. Ömer Ak
+2. Barış Alhan
+3. Ali Batır
+4. Yağız Can Çolak
+5. Murat Ekici (Participated via Hangouts)
+6. Buse Kabakoğlu
+7. Ufuk Karagöz
+8. Onur Kılıçoğlu (Meeting Notetaker)
+9. Barış Mutlu
+10. Asena Karolin Özdemir
+11. Mehmet Çelimli
+
+
+## Agenda
+1. Analyzing the project description
+2. Discussion about the requirements of the project
+3. Generating the first version of requirements document
+4. Preparing questions to ask to the customer about the requirements
+
+## Notes
+1. Discussed on incomplete work in Assignment 1 and reminded the team members to complete the work if they did not do it.
+2. Discussed about the name of the group. 
+3. Discussed about the preparation of home page for wiki and what is needed.
+4. Reconsidered the meeting place.
+5. Analyzed the project description line by line and extracted relevant information about the requirements.
+6. Created the outline for requirements document.
+7. Prepared and discussed questions to ask to the customer about the requirements. 
+
+## Action Items
+All tasks are due 23.59 on the day mentioned unless specified.
+
+NO |WHO                     | TASK                                                     | DEADLINE             |
+---|------------------------|----------------------------------------------------------|----------------------|
+1| Onur Kılıçoğlu | Distribute requirements to people| 19.02.2020 |
+2| Ömer Ak| Prepare the final draft of Requirements document| 24.02.2020|
+3 | Everyone | Write (if any) questions to ask to the customer about requirements to Drive document|24.02.2020|
+4 | Mehmet Çelimli| Ask for a date for customer meeting |24.02.2020|
+5 | Buse Kabakoğlu| Prepare the first draft for Home page of the wiki| 24.02.2020|
+6 | Everyone (Optional)| Suggest group name | 20.02.2020|
+7 | Everyone | Vote on the suggested group name| 21.02.2020|
+8 | Everyone | Prepare the part of the requirements document that you're assigned| 24.02.2020
