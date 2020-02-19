@@ -3,6 +3,7 @@
 * [Assignment 1](https://github.com/bounswe/bounswe2020group1/wiki/Assignment-1)
 ### 🗒 Meeting Notes
 * [Meeting 1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
+* [Meeting 2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2-(19.02.2020))
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
 * [Asena Karolin Özdemir](https://github.com/bounswe/bounswe2020group1/wiki/Asena-Karolin-%C3%96zdemir)
