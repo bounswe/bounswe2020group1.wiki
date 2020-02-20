@@ -1,4 +1,4 @@
-![](https://media-exp1.licdn.com/dms/image/C4D03AQGnU7HQwLlCFg/profile-displayphoto-shrink_200_200/0?e=1587600000&v=beta&t=48zrmn6xKdSWVzYB1FGK9oQlyBugPFN_FUCujxdZxWk)  
+![](https://media-exp1.licdn.com/dms/image/C5603AQEnIXkuPIse8A/profile-displayphoto-shrink_200_200/0?e=1587600000&v=beta&t=PxoV2ujglZaderU9ry9ekX4bqEy2Z1L1dHjoMTvK9h4)  
 ## **About me**  
 I am a 3rd grade Computer Engineering student in Bogazici University.  
   
