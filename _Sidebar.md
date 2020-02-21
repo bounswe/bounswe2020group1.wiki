@@ -1,6 +1,7 @@
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group1/wiki)
 ### 📄 Assignments
 * [Assignment 1](https://github.com/bounswe/bounswe2020group1/wiki/Assignment-1)
+* [Assignment 2](https://github.com/bounswe/bounswe2020group1/wiki/Assignment-2)
 ### 🗒 Meeting Notes
 * [Meeting 1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
 * [Meeting 2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
