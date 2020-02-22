@@ -1,6 +1,6 @@
 View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEKt9i5whgynRdV6IOXH9uytBY)
 # Table of Contents
-* [1\. Functional Requirements](#1.-Functional-Requirements)   
+* [1\. Functional Requirements](#1-Functional-Requirements)   
   * 1.1. Search Bar
   * 1.2. Filtering
   * 1.3. Sorting
