@@ -17,22 +17,22 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * [1.14. Sign In](#114-Sign-In)
   * [1.15. Vendor Location](#115-Vendor-Location)
   * [1.16. E-Mail Verification](#116-E-Mail-Verification)
-  * 1.17. Guest Users
-  * 1.18. Order Page
-  * 1.19. Communication Between Vendors and Admins
-* 2\. System Requirements
-  * 2.1. Semantic Search
-  * 2.2. Notification System
-  * 2.3. Recommendation System
-  * 2.4. Native Web
-  * 2.5. Native Mobile
-  * 2.6. Deployability on a Remote or Local Server
-  * 2.7. Dockerizability
-  * 2.8. Security and Performance
-* 3\. Protocols and Ethical Issues
-  * 3.1. W3C Activity Stream Protocol
-  * 3.2. W3C
-  * 3.3. Ethical Considerations
+  * [1.17. Guest Users](#117-Guest-Users)
+  * [1.18. Order Page](#118-Order-Page)
+  * [1.19. Communication Between Vendors and Admins](#119-Communication-Between-Vendors-and-Admins)
+* [2\. System Requirements](#2-System-Requirements)
+  * [2.1. Semantic Search](#21-Semantic-Search)
+  * [2.2. Notification System](#22-Notification-System)
+  * [2.3. Recommendation System](#23-Recommendation-System)
+  * [2.4. Native Web](#24-Native-Web)
+  * [2.5. Native Mobile](#25-Native-Mobile)
+  * [2.6. Deployability on a Remote or Local Server](#26-Deployability-on-a-Remote-or-Local-Server)
+  * [2.7. Dockerizability](#27-Dockerizability)
+  * [2.8. Security and Performance](#28-Security-and-Performance)
+* [3\. Protocols and Ethical Issues](#3-Protocols-and-Ethical-Issues)
+  * [3.1. W3C Activity Stream Protocol](#31-W3C-Activity-Stream-Protocol)
+  * [3.2. W3C](#32-W3C)
+  * [3.3. Ethical Considerations](#33-Ethical-Considerations)
 # 1. Functional Requirements
 ### 1.1. Search Bar
 ### 1.2. Filtering
