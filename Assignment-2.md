@@ -35,34 +35,86 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * [3.3. Ethical Considerations](#33-Ethical-Considerations)
 # 1. Functional Requirements
 ### 1.1. Search Bar
+* **1.1.1.** The system shall support search with keywords.
+* **1.1.2.** The system shall support searching for products and vendors.
 ### 1.2. Filtering
+* **1.2.1.** The users shall be able to filter the searched products based on:  
+  * Average customer review of the product  
+  * Price range of the product  
+  * Vendor of the product  
+  * Brand of the product
 ### 1.3. Sorting
+* **1.3.1.** The users shall be able to sort the searched products based on:  
+  * Best sellers  
+  * Newest arrivals  
+  * Prices  
+  * Average customer reviews  
+  * Number of comments  
+  * Rating  
 ### 1.4. Commenting on Products
 ### 1.5. Rating Products
 ### 1.6. Categories
 ### 1.7. Direct Messaging Between Customers and Vendors
-### 1.8. Shopping Cart
+### 1.8. Shopping Cart 
 ### 1.9. List of Favorite Products
-### 1.10. Adding a Product
-### 1.11. Distinguishability of Products
+### 1.10. Adding a Product  
+* **1.10.1.** Only vendors shall add a product.  
+* **1.10.2.** When adding a product vendor shall add the product with according categories.  
+* **1.10.3.** Added product shall have price and payment options.  
+* **1.10.4.** Added product shall have its description and details.  
+### 1.11. Distinguishability of Products  
+* **1.11.1.** Each added product shall have a unique id.  
+* **1.11.2.** Two products are considered different iff any of the following is different:  
+  * Names of the products  
+  * Vendors of the products  
+  * Categories of the products  
 ### 1.12. User Profiles
+* **1.12.1.** Users required to have a set of information according to account type.   
+* **1.12.2.** Users shall be able to edit their own informations using authentication.
+* **1.12.3.** Using profile pages, one shall be able to see corresponding user's comments.
+* **1.12.4.** In vendor user profiles, one shall be able to see products of that vendor.
+* **1.12.5.** Each vendor shall have a rating voted by customers.
+* **1.12.6.** Customers shall have a shopping list where they can add items they want to buy.
 ### 1.13. Sign Up
 ### 1.14. Sign In
 ### 1.15. Vendor Location
 ### 1.16. E-Mail Verification
+* **1.16.1.** For registration, e-mail shall be valid and unique for each user.
+* **1.16.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.17. Guest Users
+* **1.17.1.** Guests shall be able to search for products
+* **1.17.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
+* **1.17.3.** Guests shall be able to read user comments about products.
 ### 1.18. Order Page
 ### 1.19. Communication Between Vendors and Admins
 # 2. System Requirements
 ### 2.1. Semantic Search
+* **2.1.1.** System shall provide searching for products, categories and vendors.
+* **2.1.2.** System shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
+* **2.1.3.** System shall sort products in search results by rating of products.(see 1.5)
 ### 2.2. Notification System
 ### 2.3. Recommendation System
 ### 2.4. Native Web
 ### 2.5. Native Mobile
+* **2.5.1.** The application shall be available as a native mobile application on Android.
+* **2.5.2.** The application should not be available as a hybrid application.
 ### 2.6. Deployability on a Remote or Local Server
+* **2.6.1.** The application should be deployable on a remote and manually configurable server.
 ### 2.7. Dockerizability
+* **2.7.1.** The application shall be dockerized, in order to make the development and deployment process easier.
 ### 2.8. Security and Performance
+* **2.8.1.** The system should respond up to 1000 users without crash.
+* **2.8.2.** The system should respond to each user in less than 2 seconds.
+* **2.8.3.** The system should use HTTPS protocol to transfer encrypted data over the web.
+* **2.8.4.** To ensure that sensitive information should be unreadable to everyone but destinationserver, system should use SSL Certificates.
+* **2.8.5.** To quickly identify potential hacking activity the website should be monitored periodically.
+* **2.8.6.** The system should be secure against SQL injection and cross-site scripting.
+* **2.8.7.** The system should regularly scan for malware.
+* **2.8.8.** The system should ask for CVV number for payment.
 # 3. Protocols and Ethical Issues
 ### 3.1. W3C Activity Stream Protocol
 ### 3.2. W3C
+* **3.1.1.** The system should follow the standards of Wide Web Consartium.
 ### 3.3. Ethical Considerations
+* **3.3.1.** Personal data should be processed in a manner that ensures GDPR and KVKKrequirements.
+* **3.3.2.** The system should seek, consent to use personal data in research.
