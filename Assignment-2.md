@@ -76,8 +76,17 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.12.5.** Each vendor shall have a rating voted by customers.
 * **1.12.6.** Customers shall have a shopping list where they can add items they want to buy.
 ### 1.13. Sign Up
+* **1.13.1.** Users can register to the system with their email and username via creating a password.
+* **1.13.2.** Users can register to the system using their Google account.
+* **1.13.3.** Users should provide the information about whether they are a vendor or a customer.
+* **1.13.4.** Vendor users also should provide their IBAN number to the system.
+* **1.13.5.** A verification email should be sent to provided email address to complete the registration. 
 ### 1.14. Sign In
+* **1.14.1.** Already registered users should be able to sign in with their email and password.
+* **1.14.2.** Already registered users should be able to sign in via Google account.
+* **1.14.3.** Users should be able to reset their passwords in case they forget it.
 ### 1.15. Vendor Location
+* **1.15.1.** Vendor users are expected to specify the location of their store through Google Maps in registration.
 ### 1.16. E-Mail Verification
 * **1.16.1.** For registration, e-mail shall be valid and unique for each user.
 * **1.16.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
