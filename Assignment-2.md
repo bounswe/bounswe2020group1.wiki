@@ -102,8 +102,14 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.1.2.** System shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
 * **2.1.3.** System shall sort products in search results by rating of products.(see 1.5)
 ### 2.2. Notification System
+* **2.2.1.** Sellers get a notification when they sold a product.
+* **2.2.2.** The system give suggestions to customers about new products.
 ### 2.3. Recommendation System
+* **2.3.1.** People can comment below a product.
+* **2.3.2.** This recommendation gives feedback to other users.
 ### 2.4. Native Web
+* **2.4.1.** The application shall be available as a native web site in browsers.
+* **2.4.2.** Users can reach a product by URL.
 ### 2.5. Native Mobile
 * **2.5.1.** The application shall be available as a native mobile application on Android.
 * **2.5.2.** The application should not be available as a hybrid application.
