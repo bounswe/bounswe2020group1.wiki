@@ -43,7 +43,4 @@ I believe Wiki and Documentation pages of this repository is very neat and under
 ## Scikit-learn
 (by Ali Batır)
 
-[Scikit-learn](https://github.com/scikit-learn/scikit-learn) is a python module for machine learning built on the SciPy, which is library for scientific computation.
-The Readme is very clear and useful to install and handle the dependency problem encountered by developers. Moreover, they serve help and support section in Readme in order to utilize the repository and its documentation.
-This repository has a very good coding style guide and contribution guidelines.
-They have great and well-organized wiki so that developers can easily search some details and the process of project on wiki.
+[Scikit-learn](https://github.com/scikit-learn/scikit-learn) is a python module for machine learning built on the SciPy, which is library for scientific computation.Simple and efficient tools for predictive data analysis.Accessible to everybody, and reusable in various contexts.The Readme is very clear and useful to install and handle the dependency problem encountered by developers.Also this repository has a very good coding style guide and contribution guidelines.
