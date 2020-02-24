@@ -52,11 +52,31 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * Number of comments  
   * Rating  
 ### 1.4. Commenting on Products
+* **1.4.1.** The system shall give customers an opportunity to comment on products they have purchased. 
+* **1.4.2.** Customers shall be able to read user comments about products.
+* **1.4.3.** Customers shall be able to point out the pros and cons of a given product.
 ### 1.5. Rating Products
+* **1.5.1.** Customers shall be able to review their products after a transaction has been completed.
+* **1.5.2.** Customers shall be able to rate a product with a number of stars.
+* **1.5.3.** Customers shall be able to see these rates when making a purchase decision.
 ### 1.6. Categories
+* **1.6.1.** The system shall enable products with similar features to group.
+* **1.6.2.** Only admin shall be able to manage product categories.
+* **1.6.3.** Admin shall be able to add/delete/update product categories and subcategories.
+* **1.6.4.** Added product shall have its category.
+* **1.6.5.** The system shall support searching for products categorically.
 ### 1.7. Direct Messaging Between Customers and Vendors
+* **1.7.1** Customers shall be able to message directly to vendors about their orders.
 ### 1.8. Shopping Cart 
+* **1.8.1** Customers shall be able to add products to their shopping carts to order.
+* **1.8.2** Customers shall be able to add and remove products from their shopping carts
 ### 1.9. List of Favorite Products
+* **1.9.1** Customers shall be able to create a list of products they would like to keep an eye on.
+* **1.9.2** Lists shall be private for each user.
+* **1.9.3** Customers shall be able to create their lists.
+* **1.9.4** Customers shall be able to delete their lists.
+* **1.9.5** Customers shall be able to name their lists.
+* **1.9.6** Customers shall be able to edit their lists.
 ### 1.10. Adding a Product  
 * **1.10.1.** Only vendors shall add a product.  
 * **1.10.2.** When adding a product vendor shall add the product with according categories.  
@@ -95,7 +115,15 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.17.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
 * **1.17.3.** Guests shall be able to read user comments about products.
 ### 1.18. Order Page
+* **1.18.1** Customers and shall see the status of their active and delivered orders.
+* **1.18.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
+* **1.18.3** Customers should be able to cancel their active orders.
+* **1.18.4** Vendors should be able to cancel their orders during processing stage.
+* **1.18.5** Customers should be able to return their delivered orders.
+* **1.18.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
 ### 1.19. Communication Between Vendors and Admins
+* **1.19.1** Vendors should be able to communicate with admins about a certain product.
+* **1.19.1** Vendors should be able to communicate with admins about a certain order.
 # 2. System Requirements
 ### 2.1. Semantic Search
 * **2.1.1.** System shall provide searching for products, categories and vendors.
