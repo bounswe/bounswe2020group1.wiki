@@ -15,12 +15,12 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * [1.12. User Profiles](#112-User-Profiles)
   * [1.13. Sign Up](#113-Sign-Up)
   * [1.14. Sign In](#114-Sign-In)
-  * [1.15. E-Mail Verification](#116-E-Mail-Verification)
-  * [1.16. Guest Users](#117-Guest-Users)
-  * [1.17. Order Page](#118-Order-Page)
-  * [1.18. Communication Between Vendors and Admins](#119-Communication-Between-Vendors-and-Admins)
+  * [1.15. E-Mail Verification](#115-E-Mail-Verification)
+  * [1.16. Guest Users](#116-Guest-Users)
+  * [1.17. Order Page](#117-Order-Page)
+  * [1.18. Communication Between Vendors and Admins](#118-Communication-Between-Vendors-and-Admins)
 * [2\. System Requirements](#2-System-Requirements)
-  * [2.1. Semantic Search](#21-Semantic-Search)
+  * [2.1. Search](#21-Search)
   * [2.2. Notification System](#22-Notification-System)
   * [2.3. Recommendation System](#23-Recommendation-System)
   * [2.4. Native Web](#24-Native-Web)
@@ -123,7 +123,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.18.1** Vendors should be able to communicate with admins about a certain product.
 * **1.18.1** Vendors should be able to communicate with admins about a certain order.
 # 2. System Requirements
-### 2.1. Semantic Search
+### 2.1. Search
 * **2.1.1.** System shall provide searching for products, categories and vendors.
 * **2.1.2.** System shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
 * **2.1.3.** System shall sort products in search results by rating of products.(see 1.5)
