@@ -100,30 +100,29 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.13.2.** Users can register to the system using their Google account.
 * **1.13.3.** Users should provide the information about whether they are a vendor or a customer.
 * **1.13.4.** Vendor users also should provide their IBAN number to the system.
-* **1.13.5.** A verification email should be sent to provided email address to complete the registration. 
+* **1.13.5.** Vendor users also are expected to specify the location of their store through Google Maps in registration.
+* **1.13.6.** A verification email should be sent to provided email address to complete the registration. 
 ### 1.14. Sign In
 * **1.14.1.** Already registered users should be able to sign in with their email and password.
 * **1.14.2.** Already registered users should be able to sign in via Google account.
 * **1.14.3.** Users should be able to reset their passwords in case they forget it.
-### 1.15. Vendor Location
-* **1.15.1.** Vendor users are expected to specify the location of their store through Google Maps in registration.
-### 1.16. E-Mail Verification
-* **1.16.1.** For registration, e-mail shall be valid and unique for each user.
-* **1.16.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
-### 1.17. Guest Users
-* **1.17.1.** Guests shall be able to search for products
-* **1.17.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
-* **1.17.3.** Guests shall be able to read user comments about products.
-### 1.18. Order Page
-* **1.18.1** Customers and shall see the status of their active and delivered orders.
-* **1.18.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
-* **1.18.3** Customers should be able to cancel their active orders.
-* **1.18.4** Vendors should be able to cancel their orders during processing stage.
-* **1.18.5** Customers should be able to return their delivered orders.
-* **1.18.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
-### 1.19. Communication Between Vendors and Admins
-* **1.19.1** Vendors should be able to communicate with admins about a certain product.
-* **1.19.1** Vendors should be able to communicate with admins about a certain order.
+### 1.15. E-Mail Verification
+* **1.15.1.** For registration, e-mail shall be valid and unique for each user.
+* **1.15.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
+### 1.16. Guest Users
+* **1.16.1.** Guests shall be able to search for products
+* **1.16.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
+* **1.16.3.** Guests shall be able to read user comments about products.
+### 1.17. Order Page
+* **1.17.1** Customers and shall see the status of their active and delivered orders.
+* **1.17.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
+* **1.17.3** Customers should be able to cancel their active orders.
+* **1.17.4** Vendors should be able to cancel their orders during processing stage.
+* **1.17.5** Customers should be able to return their delivered orders.
+* **1.17.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
+### 1.18. Communication Between Vendors and Admins
+* **1.18.1** Vendors should be able to communicate with admins about a certain product.
+* **1.18.1** Vendors should be able to communicate with admins about a certain order.
 # 2. System Requirements
 ### 2.1. Semantic Search
 * **2.1.1.** System shall provide searching for products, categories and vendors.
