@@ -33,6 +33,8 @@ No|Name|Present|
 **ACTION ITEMS**
 
 
+All deadlines are at 23.59 unless a different deadline time is spesified in the action item.
+
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
 1  |Murat Ekici             |Create Doodle to determine a time for the weekly meetings.|13.02.2020            |
