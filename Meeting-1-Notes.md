@@ -3,16 +3,20 @@
 (13.02.2020 17.00 – 18.00 / CMPE STUDENT LOUNGE)
 
 **PARTICIPANTS**
-1. Ömer Ak
-2. Barış Alhan
-3. Ali Batır
-4. Yağız Can Çolak
-5. Murat Ekici
-6. Buse Kabakoğlu
-7. Ufuk Karagöz
-8. Onur Kılıçoğlu
-9. Barış Mutlu
-10. Asena Karolin Özdemir (Meeting notes are written by Asena today)
+
+No|Name|Present|
+--|----|-------|
+1 | Ömer Ak|:heavy_check_mark:|
+2 | Barış Alhan|:heavy_check_mark:|
+3 | Ali Batır|:heavy_check_mark:|
+4 | Yağız Can Çolak|:heavy_check_mark:|
+5 | Murat Ekici|:heavy_check_mark:|
+6 | Buse Kabakoğlu|:heavy_check_mark:|
+7 | Ufuk Karagöz|:heavy_check_mark:|
+8 | Onur Kılıçoğlu|:heavy_check_mark:|
+9 | Barış Mutlu|:heavy_check_mark:|
+10 | Asena Karolin Özdemir (Meeting notes are written by Asena today)|:heavy_check_mark:|
+11| Mehmet Çelimli| |
 
 **AGENDA**
 1. Meet with the group and introduce ourselves.
