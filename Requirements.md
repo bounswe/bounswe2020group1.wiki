@@ -151,7 +151,6 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.8.5.** To quickly identify potential hacking activity the website should be monitored periodically.
 * **2.8.6.** The system should be secure against SQL injection and cross-site scripting.
 * **2.8.7.** The system should regularly scan for malware.
-* **2.8.8.** The system should ask for CVV number for payment.
 # 3. Protocols and Ethical Issues
 ### 3.1. W3C Activity Stream Protocol
 ### 3.2. W3C
