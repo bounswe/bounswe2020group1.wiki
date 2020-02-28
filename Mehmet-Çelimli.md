@@ -1,4 +1,4 @@
-![](C:/Users/mehme/OneDrive/Belgeler/MehmetFoto.jpg)
+![](MehmetFoto.jpg)
 
 A computer engineering student in Bogazici University.
 
