@@ -47,4 +47,5 @@ I believe Wiki and Documentation pages of this repository is very neat and under
 
 ## TensorFlow
 (by Mehmet Çelimli)
+
 [TensorFlow](https://github.com/tensorflow/tensorflow) is a open-source library to train machine learning models. Labels are well defined and clear in the repository. Piece of code and tables are included in the README. Moreover, the license is specified.
