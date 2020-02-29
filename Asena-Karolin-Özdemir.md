@@ -2,7 +2,7 @@
 
 **About Me**
 
-I am a computer engineering student at Boğaziçi University.
+Hi! I am a computer engineering student at Boğaziçi University in my 3rd year. I am really enthusiastic when it comes to programming or anything related to it. Thus, I am excited about this project as well. I am also working as an undergraduate teaching assistant for the course 'CmpE150: Introduction to Computing' offered by my university. You can reach more information about me, my work and my experience or contact me via:
 
 
 **Github:** https://github.com/AsenaKarolin
