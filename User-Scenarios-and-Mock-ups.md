@@ -23,7 +23,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 
 # Scenario 2 - Cancel Order
 Afife Şensoy
-
+![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
 
 ### Persona
 * 65 years old
