@@ -21,6 +21,22 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **8.** He encounters the payment page and fills his credit-card information.  
 **9.** He sees the payment successful page.
 
+### Acceptance Criteria  
+**1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**  
+  
+**2.** Customers shall be able to search products using search bar. **(1.2.1.)**  
+  
+**3.** The system should support semantic search. **(1.2.13.)**  
+  
+**4.** Customers shall be able to see these rates when making a purchase decision. **(1.2.5.3.)**  
+  
+**5.** Customers shall be able to read user comments about products. **(1.2.4.2.)**  
+  
+**6.** Customers shall be able to add products to their shopping carts to order. **(1.2.7.1.)**  
+  
+**7.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations. **(1.2.16.)**
+  
+
 # Scenario 2 - Cancel Order
 Afife Şensoy
 ![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
