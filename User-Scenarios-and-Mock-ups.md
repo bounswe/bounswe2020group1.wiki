@@ -25,7 +25,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
   
 **4.** He sees several sneakers and decides to click one based on its rating and his liking.  
   
-![](https://i.hizliresim.com/k01L8W.png)  
+![](https://i.hizliresim.com/Qy4Y8Z.png)  
   
 **5.** He reads the comments of the product and sees his shoe-size is in stock. He decides to buy and adds the sneakers to basket.  
   
