@@ -55,6 +55,6 @@ NO |WHO                     | TASK                                              
 7 | Ufuk Karagöz| Preparing the agenda for the next week | 04.03.2020 |
 8 | Yağız Çolak| Preparing the glossary | 03.03.2020 |
 9 | Buse Kabakoğlu|Preparing the logo | 01.03.2020 |
-10 | Onur Kılıçoğlu|Preparing the mockup designs of the pages shared by more than one scenarios (main page, comment page)| 28.03.2020 |
+10 | Onur Kılıçoğlu|Preparing the mockup designs of the pages shared by more than one scenarios (main page, comment page)| 28.02.2020 |
 11 | Everyone| Update their personal page | 03.03.2020 |
 12 | Everyone|Revising requirements and defining in more detail | 01.03.2020 |
