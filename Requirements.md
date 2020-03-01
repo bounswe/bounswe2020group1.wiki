@@ -24,6 +24,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [1.2.13. Search](#1213-Search)
     * [1.2.14. Notification System](#1214-Notification-System)
     * [1.2.15. Recommendation System](#1215-Recommendation-System)
+    * [1.2.16. Payment Page](#1216-Payment-Page)
 * [2\. Non-Functional Requirements](#2-Non-Functional-Requirements)
     * [2.1. Native Web](#21-Native-Web)
     * [2.2. Native Mobile](#22-Native-Mobile)
@@ -136,7 +137,8 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.2.15. Recommendation System
 * **1.2.15.1.** People can comment below a product.
 * **1.2.15.2.** This recommendation gives feedback to other users.
-
+### 1.2.16. Payment Page
+* **1.2.16.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations.  
 # 2. Non-Functional Requirements
 ### 2.1. Native Web
 * **2.1.1.** The application shall be available as a native web site in browsers.
