@@ -29,6 +29,9 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **7.** He clicks complete the purchase button.  
 **8.** He encounters the payment page and fills his credit-card information.  
 **9.** He sees the payment successful page.
+  
+  
+  ![Barış is happy with his new shoes.](https://i.hizliresim.com/gb4Vl5.jpg)  
 
 ### Acceptance Criteria  
 **1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**  
