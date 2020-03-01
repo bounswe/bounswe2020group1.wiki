@@ -110,8 +110,9 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 **7.** Sellers get a notification when they sold a product.(1.2.14.1.)
 
 
-
-
+### Actions
+**1.** Afife clicks to checkout her orders.
+![cöpe352 mockup](https://user-images.githubusercontent.com/33198811/75632862-226d2880-5c11-11ea-9611-96cb26a37c98.PNG)
 
 
 
