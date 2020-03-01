@@ -12,6 +12,9 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 
 ### Actions
 **1.** Barış visits tursu.com and clicks login button.  
+  
+![](https://i.hizliresim.com/6MlqY0.png)  
+  
 **2.** He encounters login page and fills is his user information.  
 **3.** He is back in the home page and searches for a pair of sneakers.  
   
@@ -27,6 +30,9 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 ![](https://i.hizliresim.com/oyY9Lb.png)  
   
 **7.** He clicks complete the purchase button.  
+  
+![](https://i.hizliresim.com/yjAo2k.png)  
+  
 **8.** He encounters the payment page and fills his credit-card information.  
 **9.** He sees the payment successful page.
   
