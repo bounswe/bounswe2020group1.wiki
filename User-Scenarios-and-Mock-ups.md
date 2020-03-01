@@ -20,3 +20,45 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **7.** He clicks complete the purchase button.  
 **8.** He encounters the payment page and fills his credit-card information.  
 **9.** He sees the payment successful page.
+
+Afife Şensoy
+
+
+Persona
+* 65 years old
+* Housewife
+* Energetic
+* Ambitious
+* Wants to keep up to date
+* Skilled in needlework
+* Wants to use her free time and make money
+
+Story
+	All of Afife Şensoy’s children left their village home to work in İstanbul. Afife feels bored. She is an energetic person and looking for something to keep her busy and make her feel useful. On Bayram holiday one of her grandsons gifted her, his old computer to able to communicate with each other via skype. With her grandson’s help and ambition, she learns the basics of computer in no time. She sews her grandson a scarf as a thank you gift. Grandson loves the scarf and encourages her to start a business. Grandson advises our easy-to-use website. Afife looks forward to this opportunity to evaluate her time and earn some money in the meanwhile. 
+
+Preconditions
+* She signed up via her Google account.
+* She already defined her account as a vendor provide her IBAN and specified the location via Google Maps in registration.
+* She has already sold a couple of products.
+* She has some products added and ready to be sold.
+
+
+
+Acceptance Criteria
+**1.** Users should provide information about whether they are a vendor or a customer. (1.1.1.3.)
+**2.**Vendor users also should provide their IBAN number to the system. (1.1.1.4.)
+**3.** Vendor users also are expected to specify the location of their store through Google Maps in registration. (1.1.1.5.)
+**4.** A verification email should be sent to the provided email address to complete the registration. (1.1.1.6.)
+**5.**Vendors should be able to communicate with admins about a certain order. (1.1.5.2.)
+**6.**Vendors should be able to cancel their orders during the processing stage. (1.2.12.6)
+**7.**Sellers get a notification when they sold a product. (1.2.14.1.)
+
+
+
+
+
+
+
+
+
+
