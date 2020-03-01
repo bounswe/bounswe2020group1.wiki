@@ -16,7 +16,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **3.** He is back in the home page and searches for a pair of sneakers.  
 **4.** He sees several sneakers and decides to click one based on its rating and his liking.  
 **5.** He reads the comments of the product and sees his shoe-size is in stock. He decides to buy and adds the sneakers to basket.  
-![](https://drive.google.com/drive/folders/1BMbGcnt8yfIhVu1v49wjSXa3nLmUgO18)
+![](https://i.hizliresim.com/DG89LO.png)  
 **6.** He clicks basket button to complete his purchase.  
 **7.** He clicks complete the purchase button.  
 **8.** He encounters the payment page and fills his credit-card information.  
@@ -39,7 +39,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
   
 
 # Scenario 2 - Cancel Order
-Afife Şensoy
+Afife Şensoy  
 ![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
 
 ### Persona
