@@ -1,5 +1,5 @@
 * [Scenario 1 - Buying a Product](#Scenario-1---Buying-a-Product)
-* [Scenario 2 - Cancel Order](#Scenario-2--- Cancel-Order)
+* [Scenario 2 - Cancel Order](#Scenario-2---Cancel-Order)
 * [Scenario 3 - ](#Scenario-3---)
 
 # Scenario 1 - Buying a Product
