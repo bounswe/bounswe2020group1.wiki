@@ -35,7 +35,7 @@ Afife Şensoy
 * Wants to use her free time and make money
 
 ### Story
-	All of Afife Şensoy’s children left their village home to work in İstanbul. Afife feels bored. She is an energetic person and looking for something to keep her busy and make her feel useful. On Bayram holiday one of her grandsons gifted her, his old computer to able to communicate with each other via skype. With her grandson’s help and ambition, she learns the basics of computer in no time. She sews her grandson a scarf as a thank you gift. Grandson loves the scarf and encourages her to start a business. Grandson advises our easy-to-use website. Afife looks forward to this opportunity to evaluate her time and earn some money in the meanwhile. 
+All of Afife Şensoy’s children left their village home to work in İstanbul. Afife feels bored. She is an energetic person and looking for something to keep her busy and make her feel useful. On Bayram holiday one of her grandsons gifted her, his old computer to able to communicate with each other via skype. With her grandson’s help and ambition, she learns the basics of computer in no time. She sews her grandson a scarf as a thank you gift. Grandson loves the scarf and encourages her to start a business. Grandson advises our easy-to-use website. Afife looks forward to this opportunity to evaluate her time and earn some money in the meanwhile. 
 
 ### Preconditions
 * She signed up via her Google account.
