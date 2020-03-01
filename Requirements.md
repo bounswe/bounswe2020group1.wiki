@@ -57,6 +57,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.4.4.** In vendor user profiles, one shall be able to see products of that vendor.
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
   * **1.1.4.6.** Customers shall have a shopping list where they can add items they want to buy.
+  * **1.1.4.7.** Vendors should be able to see the products that they put on website.
 ### 1.1.5 Communication Between Vendors and Admins
   * **1.1.5.1.** Vendors should be able to communicate with admins about a certain product.
   * **1.1.5.2.** Vendors should be able to communicate with admins about a certain order.
