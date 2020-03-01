@@ -2,7 +2,7 @@
 ### 📄 Assignments
 * [Favorite Repositories](https://github.com/bounswe/bounswe2020group1/wiki/Favorite-Repositories)
 * [Requirements](https://github.com/bounswe/bounswe2020group1/wiki/Requirements)
-* [Requirements Questions](https://github.com/bounswe/bounswe2020group1/wiki/Requirements Questions)
+* [Requirements Questions](https://github.com/bounswe/bounswe2020group1/wiki/RequirementsQuestions)
 ### 🗒 Meeting Notes
 * [Meeting 1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
 * [Meeting 2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
