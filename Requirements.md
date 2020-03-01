@@ -37,16 +37,18 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1. Sign Up
-  * **1.1.1.1.** Users can register to the system with their email and username via creating a password.
+  * **1.1.1.1.** Users can register to the system by providing an email and a username via creating a password.
   * **1.1.1.2.** Users can register to the system using their Google account.
-  * **1.1.1.3.** Users should provide the information about whether they are a vendor or a customer.
-  * **1.1.1.4.** Vendor users also should provide their IBAN number to the system.
-  * **1.1.1.5.** Vendor users also are expected to specify the location of their store through Google Maps in registration.
-  * **1.1.1.6.** A verification email should be sent to provided email address to complete the registration. 
+  * **1.1.1.3.** Users should provide the information about whether they are a vendor or a customer while making registration.
+  * **1.1.1.4.** A verification email should be sent to provided email address to complete the registration for both user types. 
+  * **1.1.1.5.** Vendor users additionally should provide:
+    * their IBAN number to the system.
+    * the location of their store through Google Maps in registration.
 ### 1.1.2. Sign In
   * **1.1.2.1.** Already registered users should be able to sign in with their email and password.
   * **1.1.2.2.** Already registered users should be able to sign in via Google account.
   * **1.1.2.3.** Users should be able to reset their passwords in case they forget it.
+  * **1.1.2.3.** Reseting process will be started by sending an email to the address provided.
 ### 1.1.3. Guest Users
   * **1.1.3.1.** Guests shall be able to search for products
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
