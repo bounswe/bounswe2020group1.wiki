@@ -37,7 +37,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **9.** He sees the payment successful page.
   
   
-  ![Barış is happy with his new shoes.](https://i.hizliresim.com/gb4Vl5.jpg)  
+  ![Barış is happy with his new shoes.](https://i.hizliresim.com/ny5mkN.jpg)  
 
 ### Acceptance Criteria  
 **1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**  
