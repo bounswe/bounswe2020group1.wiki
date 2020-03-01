@@ -1,5 +1,5 @@
 * [Scenario 1 - Buying a Product](#Scenario-1---Buying-a-Product)
-* [Scenario 2 - ](#Scenario-2---)
+* [Scenario 2 - Cancel Order](#Scenario-2--- Cancel-Order)
 * [Scenario 3 - ](#Scenario-3---)
 
 # Scenario 1 - Buying a Product
@@ -21,6 +21,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **8.** He encounters the payment page and fills his credit-card information.  
 **9.** He sees the payment successful page.
 
+# Scenario 2 - Cancel Order
 Afife Şensoy
 
 
