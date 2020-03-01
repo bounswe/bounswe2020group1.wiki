@@ -121,7 +121,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.11.1.** For registration, e-mail shall be valid and unique for each user.
 * **1.2.11.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.2.12. Order Page
-* **1.2.12.1** Customers and shall see the status of their active and delivered orders.
+* **1.2.12.1** Customers and vendors shall see the status of their active and delivered orders.
 * **1.2.12.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.12.3** Customers should be able to cancel their active orders.
 * **1.2.12.4** Vendors should be able to cancel their orders during processing stage.
@@ -132,8 +132,10 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.13.2.** System shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
 * **1.2.13.3.** System shall sort products in search results by rating of products.(see 1.5)
 ### 1.2.14. Notification System
-* **1.2.14.1.** Sellers get a notification when they sold a product.
-* **1.2.14.2.** The system give suggestions to customers about new products.
+* **1.2.14.1.** Customers and vendors shall be able to use the notification system.
+* **1.2.14.2.** Vendors shall get a notification when they sold a product.
+* **1.2.14.3.**  Customers should be able to get notifications for price changes.
+* **1.2.14.4.** Customers should be able to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
 ### 1.2.15. Recommendation System
 * **1.2.15.1.** People can comment below a product.
 * **1.2.15.2.** This recommendation gives feedback to other users.
