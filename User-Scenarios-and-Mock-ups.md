@@ -47,12 +47,12 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 ### Acceptance Criteria
 **1.** Users should provide information about whether they are a vendor or a customer. (1.1.1.3.)
-**2.**Vendor users also should provide their IBAN number to the system. (1.1.1.4.)
+**2.** Vendor users also should provide their IBAN number to the system. (1.1.1.4.)
 **3.** Vendor users also are expected to specify the location of their store through Google Maps in registration. (1.1.1.5.)
 **4.** A verification email should be sent to the provided email address to complete the registration. (1.1.1.6.)
-**5.**Vendors should be able to communicate with admins about a certain order. (1.1.5.2.)
-**6.**Vendors should be able to cancel their orders during the processing stage. (1.2.12.6)
-**7.**Sellers get a notification when they sold a product. (1.2.14.1.)
+**5.** Vendors should be able to communicate with admins about a certain order. (1.1.5.2.)
+**6.** Vendors should be able to cancel their orders during the processing stage. (1.2.12.6)
+**7.** Sellers get a notification when they sold a product. (1.2.14.1.)
 
 
 
