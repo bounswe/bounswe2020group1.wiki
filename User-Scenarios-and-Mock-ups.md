@@ -16,6 +16,7 @@ Barış Mutlu is a 22 years old engineering student. He loves playing football i
 **3.** He is back in the home page and searches for a pair of sneakers.  
 **4.** He sees several sneakers and decides to click one based on its rating and his liking.  
 **5.** He reads the comments of the product and sees his shoe-size is in stock. He decides to buy and adds the sneakers to basket.  
+![](https://drive.google.com/drive/folders/1BMbGcnt8yfIhVu1v49wjSXa3nLmUgO18)
 **6.** He clicks basket button to complete his purchase.  
 **7.** He clicks complete the purchase button.  
 **8.** He encounters the payment page and fills his credit-card information.  
