@@ -135,7 +135,7 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 Ahmet Bardakçı
 
-![Bankaci](https://img3.stockfresh.com/files/n/nikodzhi/m/28/8252430_stock-vector-banker-with-documents.jpg)
+![Bankaci](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Bankaci.jpg)
 
 ### Persona
 * 45 years old
@@ -149,7 +149,7 @@ Ahmet Bardakçı
 ### Story
 Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a lot. He have always wanted to live in the countryside, but because of his profession he got stuck in Levent/Istanbul. He likes to try different flavors. And, one day, from one of his friends he heard that some website is selling homemade pickles and he wanted to give it a chance. So, he bought 3 cans of Pickle and he liked them a lot. Now, he wants to leave some feedback to the product to share his experience.
 
-![Tursu](https://www.acouplecooks.com/wp-content/uploads/2012/06/4Y0A1321-Edit-45.jpg)
+![Tursu](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Tursu.jpg)
 
 ### Preconditions
 * Ahmet has already downloaded the app to his phone.
@@ -161,11 +161,31 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 
 **1.** Ahmet opens the application and types his credentials to login.
 
+
+![Page - 1](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-1.png)
+
+
 **2.** He is now in the main page. He opens his user bar by clicking the menu icon.
+
+
+![Page - 2](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-2.png)
+
 
 **3.** In the pop-up bar, he clicks to the my orders section.
 
+
+![Page - 3](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-3.png)
+
+
 **4.** In the current page, he clicks to give feedaback button of his Pickle order.
 
+
+![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.png)
+
+
 **5.** Feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
+
+
+![Page - 5](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-5.png)
+
 
