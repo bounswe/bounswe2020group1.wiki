@@ -1,5 +1,6 @@
 View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEKt9i5whgynRdV6IOXH9uytBY)
 # Table of Contents
+* [Glossary](#-Glossary)   
 * [1\. Functional Requirements](#1-Functional-Requirements)   
   * [1.1. User Requirements](#11-User-Requirements)
     * [1.1.1. Sign Up](#111-Sign-Up)
@@ -34,6 +35,21 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [2.6. W3C Activity Stream Protocol](#26-W3C-Activity-Stream-Protocol)
     * [2.7. W3C](#27-W3C)
     * [2.8. Ethical Considerations](#28-Ethical-Considerations)
+
+#  Glossary
+
+  * **User**: A person who uses the platform.
+  * **Customer**: A logged-in user profile with privileges of buying products, tracking orders, creating lists etc.
+  * **Vendor**: A logged-in user profile that sells products using the platform.
+  * **Guest**: A non-logged-in user that can search, display and read the comments of products.
+  * **Admin**: A user type that has special privileges to manage and organize the platform.
+  * **Product**: An item that can be bought or sold via the platform.
+  * **List**: A list of interested products that is created by a customer.
+  * **Shopping Cart**: A list of products selected by a customer for purchase.
+  * **Order**: An order contains information about a purchase of a product such as transaction and shipping information.
+
+***
+
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1. Sign Up
