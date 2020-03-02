@@ -174,10 +174,10 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 **3.** In the pop-up bar, he clicks to the my orders section.
 
 
-![Page - 3](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-3.png)
+![Page - 3](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-3.1.png)
 
 
-**4.** In the current page, he clicks to give feedaback button of his Pickle order.
+**4.** In the current page, he clicks to give feedback button of his Pickle order.
 
 
 ![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.png)
