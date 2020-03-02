@@ -159,8 +159,13 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 
 ### Actions
 
-**1.**
-**2.**
-**3.**
-**4.**
-**5.**
+**1.** Ahmet opens the application and types his credentials to login.
+
+**2.** He is now in the main page. He opens his user bar by clicking the menu icon.
+
+**3.** In the pop-up bar, he clicks to the my orders section.
+
+**4.** He clicks to give feedaback button of his Pickle ordering.
+
+**5.** And feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
+
