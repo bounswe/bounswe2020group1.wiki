@@ -165,7 +165,7 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 
 **3.** In the pop-up bar, he clicks to the my orders section.
 
-**4.** He clicks to give feedaback button of his Pickle ordering.
+**4.** In the current page, he clicks to give feedaback button of his Pickle order.
 
-**5.** And feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
+**5.** Feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
 
