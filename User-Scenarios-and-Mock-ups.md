@@ -1,10 +1,21 @@
 * [Scenario 1 - Buying a Product](#Scenario-1---Buying-a-Product)
 * [Scenario 2 - Cancel Order](#Scenario-2---Cancel-Order)
-* [Scenario 3 - ](#Scenario-3---)
+* [Scenario 3 - Make Comment About a Delivered Product](#Scenario-3---Make-Comment-About-a-Delivered-Product)
 
 # Scenario 1 - Buying a Product
-### The User and His Persona
-Barış Mutlu is a 22 years old engineering student. He loves playing football in his leisure time since he is a such a sportive and amazing guy. Since he plays so much, his shoes have worn out and he needs a new pair now. So, by a friend's recommendation, he decided to try tursu.com and search for a new pair of shoes there.
+
+Barış Mutlu
+
+![Baris](https://media-exp1.licdn.com/dms/image/C5603AQGaLDzLAEAMlA/profile-displayphoto-shrink_800_800/0?e=1588809600&v=beta&t=fqraoweUKnug9HLyNVu69nTCZ_o9duEB-GzaFNaIL_g)
+
+### Persona
+* 22 years old
+* Computer Engineering student
+* Intelligent and funny
+* Agile
+* Loves playing football.
+### Story
+Later this week Baris has a football match with his engineering student friends. Since he plays so much, his shoes had worn out and he needs a new pair now. So, by a recommendation of his friend, he decided to try tursu.com and search for a new pair of shoes there.
 
 ### Preconditions
 * Barış must already have signed up to the platform.
@@ -120,5 +131,36 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 **4.**  She checks whether her product is switched to the "Delivering" part by clicking.  
 [![image](https://i.hizliresim.com/2PYjMv.png)](https://hizliresim.com/2PYjMv)  
 
+# Scenario 3 - Make Comment About a Delivered Product
 
+Ahmet Bardakçı
 
+![Bankaci](https://img3.stockfresh.com/files/n/nikodzhi/m/28/8252430_stock-vector-banker-with-documents.jpg)
+
+### Persona
+* 45 years old
+* Banker
+* Bored after many years of work
+* Expects peace in life
+* Recently divorced
+* Likes home cooking
+* Fast adapter to technology
+
+### Story
+Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a lot. He have always wanted to live in the countryside, but because of his profession he got stuck in Levent/Istanbul. He likes to try different flavors. And, one day, from one of his friends he heard that some website is selling homemade pickles and he wanted to give it a chance. So, he bought 3 cans of Pickle and he liked them a lot. Now, he wants to leave some feedback to the product to share his experience.
+
+![Tursu](https://www.acouplecooks.com/wp-content/uploads/2012/06/4Y0A1321-Edit-45.jpg)
+
+### Preconditions
+* Ahmet has already downloaded the app to his phone.
+* Ahmet has already signed up.
+* Ahmet has already bought the product.
+* Ahmet has already got the product and tasted it.
+
+### Actions
+
+**1.**
+**2.**
+**3.**
+**4.**
+**5.**
