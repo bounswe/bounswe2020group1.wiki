@@ -1,6 +1,6 @@
 View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEKt9i5whgynRdV6IOXH9uytBY)
 # Table of Contents
-* [Glossary](#-Glossary)   
+* [Glossary](#Glossary)   
 * [1\. Functional Requirements](#1-Functional-Requirements)   
   * [1.1. User Requirements](#11-User-Requirements)
     * [1.1.1. Sign Up](#111-Sign-Up)
