@@ -13,20 +13,20 @@ Barış Mutlu
 * Computer Engineering student
 * Intelligent and funny
 * Agile
-* Loves playing football.
+* Loves playing football
 ### Story
-Later this week Baris has a football match with his engineering student friends. Since he plays so much, his shoes had worn out and he needs a new pair now. So, by a recommendation of his friend, he decided to try tursu.com and search for a new pair of shoes there.
+Later this week Barış has a football match with his engineering student friends. Since he plays so much, his shoes had worn out and he needs a new pair now. So, by a recommendation of his friend, he decided to try tursu.com and search for a new pair of shoes there.
 
 ### Preconditions
 * Barış must already have signed up to the platform.
-* His user type must be buyer.
+* His user type must be customer.
 
 ### Actions
-**1.** Barış visits tursu.com and clicks login button.  
+**1.** Barış visits tursu.com and clicks the "login" button.  
   
 ![](https://i.hizliresim.com/6MlqY0.png)  
   
-**2.** He encounters login page and fills in his user information.  
+**2.** He encounters the login page and fills in his user information.  
   
 ![](https://i.hizliresim.com/vyQ8ZD.png)  
   
@@ -34,27 +34,27 @@ Later this week Baris has a football match with his engineering student friends.
   
 ![](https://i.hizliresim.com/zy2lE7.png)  
   
-**4.** He sees several sneakers and decides to click one based on its rating and his liking.  
+**4.** He sees several sneakers and decides to click on one based on its rating, its price and his liking.  
   
 ![](https://i.hizliresim.com/Qy4Y8Z.png)  
   
-**5.** He reads the comments of the product and sees his shoe-size is in stock. He decides to buy and adds the sneakers to basket.  
+**5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his basket.  
   
 ![](https://i.hizliresim.com/DG89LO.png)  
   
-**6.** He clicks basket button to complete his purchase.  
+**6.** He clicks the basket button to complete his purchase.  
   
 ![](https://i.hizliresim.com/oyY9Lb.png)  
   
-**7.** He clicks complete the purchase button.  
+**7.** He clicks the "Go to checkout" button.  
   
 ![](https://i.hizliresim.com/yjAo2k.png)  
   
-**8.** He encounters the payment page and fills his credit-card information.  
+**8.** He encounters the payment page and fills in his credit-card information and shipping address.  
   
 ![](https://i.hizliresim.com/VBgXER.png)  
   
-**9.** He sees the payment successful page.
+**9.** He sees the "Payment Successful" page.
   
 ![](https://i.hizliresim.com/p2m8N0.png)  
     
@@ -81,7 +81,7 @@ Later this week Baris has a football match with his engineering student friends.
 **7.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations. **(1.2.16.)**
   
 
-# Scenario 2 - Cancel Order
+# Scenario 2 - Accepting an Order
 Afife Şensoy  
 ![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
 
