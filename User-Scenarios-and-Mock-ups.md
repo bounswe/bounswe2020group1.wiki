@@ -28,7 +28,7 @@ Later this week Barış has a football match with his engineering student friend
   
 **2.** He encounters the login page and fills in his user information.  
   
-![](https://i.hizliresim.com/vyQ8ZD.png)  
+![](https://i.hizliresim.com/GGpm82.png)  
   
 **3.** He is back in the home page and searches for a pair of sneakers.  
   
@@ -36,7 +36,7 @@ Later this week Barış has a football match with his engineering student friend
   
 **4.** He sees several sneakers and decides to click on one based on its rating, its price and his liking.  
   
-![](https://i.hizliresim.com/Qy4Y8Z.png)  
+![](https://i.hizliresim.com/yjA67L.png)  
   
 **5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his basket.  
   
