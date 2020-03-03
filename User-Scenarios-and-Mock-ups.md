@@ -122,15 +122,13 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 
 ### Actions
-**1.** Afife realizes the notification.
-[![image](https://i.hizliresim.com/AG0DlX.png)](https://hizliresim.com/AG0DlX)
-**2.** Afife clicks to checkout her orders.  
+**1.** Afife clicks to checkout her orders.  
 [![image](https://i.hizliresim.com/zy2aR6.png)](https://hizliresim.com/zy2aR6)  
-**3.** She sees the requests for her products in the "Requests" section.    
+**2.** She sees the requests for her products in the "Requests" section.    
 [![image](https://i.hizliresim.com/2PYjD0.png)](https://hizliresim.com/2PYjD0)  
-**4.** She accepts to sell her product in the first row to the customer Ceren Yıldız. After she clicks to the button "Accept the order", it disappears from the "Requests" page and replaces in the "Delivering" page.  
+**3.** She accepts to sell her product in the first row to the customer Ceren Yıldız. After she clicks to the button "Accept the order", it disappears from the "Requests" page and replaces in the "Delivering" page.  
 [![image](https://i.hizliresim.com/ZnAYrA.png)](https://hizliresim.com/ZnAYrA)  
-**5.**  She checks whether her product is switched to the "Delivering" part by clicking.  
+**4.**  She checks whether her product is switched to the "Delivering" part by clicking.  
 [![image](https://i.hizliresim.com/2PYjMv.png)](https://hizliresim.com/2PYjMv)  
 
 # Scenario 3 - Make Comment About a Delivered Product
