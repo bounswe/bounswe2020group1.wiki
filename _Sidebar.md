@@ -20,5 +20,4 @@
 * [Ömer Ak](https://github.com/bounswe/bounswe2020group1/wiki/%C3%96mer-Ak)
 * [Ufuk Karagöz](https://github.com/bounswe/bounswe2020group1/wiki/Ufuk-Karag%C3%B6z)
 * [Yağız Çolak](https://github.com/bounswe/bounswe2020group1/wiki/Ya%C4%9F%C4%B1z-%C3%87olak)
-### ☎️ [Team Communication Plan](https://github.com/bounswe/bounswe2020group1/wiki/Team-Communication-Plan)
-### ☎️ [Customer Communication Plan](https://github.com/bounswe/bounswe2020group1/wiki/Customer-Communication-Plan)
+### ☎️ [Communication Plan](https://github.com/bounswe/bounswe2020group1/wiki/Communication-Plan)
