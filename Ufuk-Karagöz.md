@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftwitter.com%2Fufuk1110&psig=AOvVaw0qsGpBc6a6Vl0HHv1rRBJY&ust=1583305563606000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIDB2f_e_ecCFQAAAAAdAAAAABAD)
+![]https://pbs.twimg.com/profile_images/1064638247945555969/ToqbGgcH_400x400.jpg)
 # About Me
 I'm a 3rd grade Computer Engineering student in Boğaziçi University.
 
