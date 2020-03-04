@@ -50,9 +50,9 @@ Later this week Barış has a football match with his engineering student friend
   
 ![](https://i.hizliresim.com/yjAo2k.png)  
   
-**8.** He encounters the payment page and fills in his credit-card information and shipping address.  
+**8.** He encounters the payment page and fills in his credit-card information and shipping address. He also has to agree to the privacy policy (GDPR and KVKK) and the terms & conditions, which he can read by clicking on the links.
   
-![](https://i.hizliresim.com/VBgXER.png)  
+![](https://i.hizliresim.com/GGpM83.png)  
   
 **9.** He sees the "Payment Successful" page.
   
