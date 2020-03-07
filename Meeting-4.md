@@ -41,3 +41,4 @@ NO |WHO                     | TASK                                              
 4 |Buse Kabakoğlu| Edit the project description| 09.03.2020 |
 5 | Everyone|Revising the next 6 requirements for each person and defining in more detail | 07.03.2020 |
 6 | Everyone|Reviewing the mockups | 09.03.2020 |
+7 |Ali Batır|Adding member photos to README page | 09.03.2020 |
