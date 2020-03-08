@@ -178,6 +178,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.5.6.** The system should be secure against SQL injection and cross-site scripting.
 * **2.5.7.** The system should regularly scan for malware.
 ### 2.6. W3C Activity Stream Protocol
+* **2.6.1.** The system should follow the W3C Activity Stream Protocol.
 ### 2.7. W3C
 * **2.7.1.** The system should follow the standards of Wide Web Consartium.
 ### 2.8. Ethical Considerations
