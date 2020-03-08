@@ -1,4 +1,4 @@
-![]([url=https://hizliresim.com/DUt5ic][img]https://i.hizliresim.com/DUt5ic.jpg[/img][/url])
+![](https://i.hizliresim.com/DUt5ic.jpg)
 
 Welcome Barış Mutlu's page...
 
