@@ -86,6 +86,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.2.1. Search Bar
 * **1.2.1.1.** The system shall support search with keywords.
 * **1.2.1.2.** The system shall support searching for products and vendors.
+* **1.2.1.3.** The system shall support a search functionality that considers all the information available in product pages and vendor profiles.
 ### 1.2.2. Filtering
 * **1.2.2.1.** The users shall be able to filter the searched products based on:  
   * Average customer review of the product  
