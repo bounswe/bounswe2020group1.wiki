@@ -184,7 +184,7 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 **4.** In the current page, he clicks to give feedback button of his Pickle order.
 
 
-![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.png)
+![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.1.png)
 
 
 **5.** Feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
