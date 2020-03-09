@@ -154,17 +154,16 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.14.3.**  Customers should be able to get notifications for price changes.
 * **1.2.14.4.** Customers should be able to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
 ### 1.2.15. Recommendation System
-* **1.2.15.1.** People can comment below a product.
-* **1.2.15.2.** This recommendation gives feedback to other users.
+* **1.2.15.1.** System shall provide product recommendations to users.
+* **1.2.15.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
 ### 1.2.16. Payment Page
 * **1.2.16.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations.  
 # 2. Non-Functional Requirements
 ### 2.1. Native Web
 * **2.1.1.** The application shall be available as a native web site in browsers.
-* **2.1.2.** Users can reach a product by URL.
+* **2.1.2.** Users shall be able to reach a product by URL.
 ### 2.2. Native Mobile
-* **2.2.1.** The application shall be available as a native mobile application on Android.
-* **2.2.2.** The application should not be available as a hybrid application.
+* **2.2.1.** The application shall be available as a native mobile application on Android platforms.
 ### 2.3. Deployability on a Remote or Local Server
 * **2.3.1.** The application should be deployable on a remote and manually configurable server.
 ### 2.4. Dockerizability
