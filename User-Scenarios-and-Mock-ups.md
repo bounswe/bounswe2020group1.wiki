@@ -124,16 +124,16 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 
 ### Actions
-**1.** Afife realizes that she has a notification about her products.  
-[![image](https://i.hizliresim.com/2PY6Bj.png)](https://hizliresim.com/2PY6Bj)  
-**2.** Afife clicks to checkout her orders.  
-[![image](https://i.hizliresim.com/zy2aR6.png)](https://hizliresim.com/zy2aR6)  
-**3.** She sees the requests for her products in the "Requests" section.    
-[![image](https://i.hizliresim.com/2PYjD0.png)](https://hizliresim.com/2PYjD0)  
-**4.** She accepts to sell her product in the first row to the customer Ceren Yıldız. After she clicks to the button "Accept the order", it disappears from the "Requests" page and replaces in the "Delivering" page.  
-[![image](https://i.hizliresim.com/ZnAYrA.png)](https://hizliresim.com/ZnAYrA)  
-**5.**  She checks whether her product is switched to the "Delivering" part by clicking.  
-[![image](https://i.hizliresim.com/2PYjMv.png)](https://hizliresim.com/2PYjMv)  
+**1.**  Afife realizes that she has a notification about her products.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page1.PNG)  
+**2.**  Afife clicks to checkout her orders.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page2.PNG)  
+**3.**  She realizes that the ordered product is not in the stock right now. And she decided to cancel the order by clicking the cancel button.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%203.PNG)  
+**4.**  After she pushed the button a pop-up screen shows up. She writes the reason of the cancellation and clicks "Ok".  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%204.PNG)  
+**5.**  Finally, she sees that the order is cancelled.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%205.PNG)  
 
 # Scenario 3 - Make Comment About a Delivered Product
 
