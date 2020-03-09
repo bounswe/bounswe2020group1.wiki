@@ -101,7 +101,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * Number of comments  
   * Rating  
 ### 1.2.4. Commenting on Products
-* **1.2.4.1.** The system shall give customers an opportunity to comment on products they have purchased. 
+* **1.2.4.1.** Customers shall be able to comment on products they have purchased. 
 * **1.2.4.2.** Customers shall be able to read user comments about products.
 ### 1.2.5. Rating Products
 * **1.2.5.1.** Customers shall be able to review their products after a transaction has been completed.
@@ -115,7 +115,9 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.6.5.** The system shall support searching for products categorically.
 ### 1.2.7. Shopping Cart 
 * **1.2.7.1** Customers shall be able to add products to their shopping carts to order.
-* **1.2.7.2** Customers shall be able to add and remove products from their shopping carts
+* **1.2.7.2** Customers shall be able to edit their shopping carts.
+* **1.2.7.3** Customers shall be able to view their shopping carts.
+* **1.2.7.4** Customers shall be able to add and remove products from their shopping carts.
 ### 1.2.8. List of Favorite Products
 * **1.2.8.1** Customers shall be able to create a list of products they would like to keep an eye on.
 * **1.2.8.2** Lists shall be private for each user.
