@@ -141,7 +141,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.11.1.** For registration, e-mail shall be valid and unique for each user.
 * **1.2.11.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.2.12. Order Page
-* **1.2.12.1** Customers and vendors shall see the status of their active and delivered orders.
+* **1.2.12.1** Customers and vendors shall see the status of their active(currently not delivered) and delivered orders.
 * **1.2.12.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.12.3** Customers should be able to cancel their active orders.
 * **1.2.12.4** Vendors should be able to cancel their orders during processing stage.
