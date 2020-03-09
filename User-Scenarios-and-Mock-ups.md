@@ -86,6 +86,7 @@ Afife Şensoy
 ![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
 
 ### Persona
+* Owner of an anonymous textile company
 * 65 years old
 * Housewife
 * Energetic
@@ -95,9 +96,10 @@ Afife Şensoy
 * Wants to use her free time and make money
 
 ### Story
-All of Afife Şensoy’s children left their village home to work in İstanbul. Afife feels bored. She is an energetic person and looking for something to keep her busy and make her feel useful. On Bayram holiday one of her grandsons gifted her, his old computer to able to communicate with each other via skype. With her grandson’s help and ambition, she learns the basics of computer in no time. She sews her grandson a scarf as a thank you gift. Grandson loves the scarf and encourages her to start a business. Grandson advises our easy-to-use website. Afife looks forward to this opportunity to evaluate her time and earn some money in the meanwhile. 
+All of Afife Şensoy’s children left their village home to work in İstanbul. Afife feels bored. She is an energetic person and looking for something to keep her busy and make her feel useful. On Bayram holiday one of her grandsons gifted her, his old computer to able to communicate with each other via skype. With her grandson’s help and ambition, she learns the basics of computer in no time. She sews her grandson a scarf as a thank you gift. Grandson loves the scarf and encourages her to start a business. The two build an anonymous textile company. Grandson advises our easy-to-use website. Afife looks forward to this opportunity to evaluate her time and earn some money in the meanwhile. 
 
 ### Preconditions
+* She has already built her company for first-hand products.
 * She signed up via her Google account.
 * She already defined her account as a vendor provide her IBAN and specified the location via Google Maps in registration.
 * She has already sold a couple of products.
