@@ -192,4 +192,14 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 
 ![Page - 5](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-5.png)
 
+### Acceptance Criteria
+**1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**
+
+**2.** Customers shall see the status of their active(currently not delivered) and delivered orders. **(1.2.12.1)**
+
+**3.** Customers shall be able to review their products after a transaction has been completed. **(1.2.5.1.)**
+
+**4.** Customers shall be able to comment on products they have purchased. **(1.2.4.1.)**
+
+**5.** Customers shall be able to rate a product with a number of stars. **(1.2.5.2.)**
 
