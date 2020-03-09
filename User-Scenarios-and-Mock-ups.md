@@ -1,5 +1,5 @@
 * [Scenario 1 - Buying a Product](#Scenario-1---Buying-a-Product)
-* [Scenario 2 - Accepting an Order](#Scenario-2---Accepting-an-Order)
+* [Scenario 2 - Cancelling an Order](#Scenario-2---Cancelling-an-Order)
 * [Scenario 3 - Make Comment About a Delivered Product](#Scenario-3---Make-Comment-About-a-Delivered-Product)
 
 # Scenario 1 - Buying a Product
@@ -81,7 +81,7 @@ Later this week Barış has a football match with his engineering student friend
 **7.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations. **(1.2.16.)**
   
 
-# Scenario 2 - Accepting an Order
+# Scenario 2 - Cancelling an Order
 Afife Şensoy  
 ![AfifeTeyze](https://user-images.githubusercontent.com/33198811/75628887-3eab9e00-5bee-11ea-96ff-8d749e196ef4.PNG)
 
