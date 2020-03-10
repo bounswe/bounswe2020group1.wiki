@@ -37,15 +37,19 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 
 #  Glossary
 
-  * **User**: A person who uses the platform.
-  * **Customer**: A logged-in user profile with privileges of buying products, tracking orders, creating lists etc.
-  * **Vendor**: A logged-in user profile that sells products using the platform.
-  * **Guest**: A non-logged-in user that can search, display and read the comments of products.
   * **Admin**: A user type that has special privileges to manage and organize the platform.
+  * **Customer**: A logged-in user profile with privileges of buying products, tracking orders, creating lists, etc.
+  * **Delivering Stage**: After processing stage product enters delivering stage in which the product is on the move to the customer and during this process, customers can keep track of the cargo.
+  * **Guest**: A non-logged-in user that can search, display and read the comments of products.
+  * **HTTPS**: A protocol that is used for secure communication.
+  * **List**: A list of interesting products that are created by a customer.
+  * **Malware**: Specifically designed software to damage or gain unauthorized access to a system.
+  * **Processing Stage**: An ordered product comes to the processing stage and stays there before the vendor enters the unique cargo id.
   * **Product**: An item that can be bought or sold via the platform.
-  * **List**: A list of interested products that is created by a customer.
-  * **Shopping Cart**: A list of products selected by a customer for purchase.
+  * **Shopping Cart**: A list of products selected by a customer for the purchase.
   * **Order**: An order contains information about a purchase of a product such as transaction and shipping information.
+  * **User**: A person who uses the platform.
+  * **Vendor**: A logged-in user profile that sells products using the platform.
 
 ***
 
@@ -54,8 +58,8 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.1.1. Sign Up
   * **1.1.1.1.** Users can register to the system by providing an email and a username via creating a password.
   * **1.1.1.2.** Users can register to the system using their Google account.
-  * **1.1.1.3.** Users should provide the information about whether they are a vendor or a customer while making registration.
-  * **1.1.1.4.** A verification email should be sent to provided email address to complete the registration for both user types. 
+  * **1.1.1.3.** Users should provide information about whether they are a vendor or a customer while making registration.
+  * **1.1.1.4.** A verification email should be sent to the provided email address to complete the registration for both user types. 
   * **1.1.1.5.** Vendor users additionally should provide:
     * their IBAN number to the system.
     * the location of their store through Google Maps in registration.
@@ -63,19 +67,19 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.2.1.** Already registered users should be able to sign in with their email and password.
   * **1.1.2.2.** Already registered users should be able to sign in via Google account.
   * **1.1.2.3.** Users should be able to reset their passwords in case they forget it.
-  * **1.1.2.3.** Reseting process will be started by sending an email to the address provided.
+  * **1.1.2.3.** The resetting process will be started by sending an email to the address provided.
 ### 1.1.3. Guest Users
   * **1.1.3.1.** Guests shall be able to search for products
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
   * **1.1.3.3.** Guests shall be able to read user comments about products.
 ### 1.1.4. User Profiles
   * **1.1.4.1.** Users required to have a set of information according to account type.   
-  * **1.1.4.2.** Users shall be able to edit their own informations using authentication.
-  * **1.1.4.3.** Using profile pages, one shall be able to see corresponding user's comments.
+  * **1.1.4.2.** Users shall be able to edit their own information using authentication.
+  * **1.1.4.3.** Using profile pages, one shall be able to see the corresponding user's comments.
   * **1.1.4.4.** In vendor user profiles, one shall be able to see products of that vendor.
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
   * **1.1.4.6.** Customers shall have a shopping list where they can add items they want to buy.
-  * **1.1.4.7.** Vendors should be able to see the products that they put on website.
+  * **1.1.4.7.** Vendors should be able to see the products that they put on the website.
 ### 1.1.5 Communication Between Vendors and Admins
   * **1.1.5.1.** Vendors should be able to communicate with admins about a certain product.
   * **1.1.5.2.** Vendors should be able to communicate with admins about a certain order.
@@ -87,7 +91,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.1.2.** The system shall provide searching for products, categories, and vendors.
 * **1.2.1.3.** The system shall support a search functionality that considers all the information available in product pages and vendor profiles.
 * **1.2.2.4.** The system shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
-* **1.2.2.5.** The system shall sort products in search results by rating of products.(see 1.5)
+* **1.2.2.5.** The system shall sort products in search results by the rating of products.(see 1.5)
 ### 1.2.2. Filtering
 * **1.2.2.1.** The users shall be able to filter the searched products based on:  
   * Average customer review of the product  
@@ -111,10 +115,10 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.5.2.** Customers shall be able to rate a product with a number of stars.
 * **1.2.5.3.** Customers shall be able to see these rates when making a purchase decision.
 ### 1.2.6. Categories
-* **1.2.6.1.** The system shall enable products with similar features to group.
+* **1.2.6.1.** The system shall enable products with similar features to the group.
 * **1.2.6.2.** Only admin shall be able to manage product categories.
 * **1.2.6.3.** Admin shall be able to add/delete/update product categories and subcategories.
-* **1.2.6.4.** Added product shall have its category.
+* **1.2.6.4.** The added product shall have its category.
 * **1.2.6.5.** The system shall support searching for products categorically.
 ### 1.2.7. Shopping Cart 
 * **1.2.7.1** Customers shall be able to add products to their shopping carts to order.
@@ -131,7 +135,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.2.9. Adding a Product  
 * **1.2.9.1.** Only vendors shall add a product.  
 * **1.2.9.2.** When adding a product vendor shall add the product with according categories.  
-* **1.2.9.3.** Added product shall have price and payment options.  
+* **1.2.9.3.** The added product shall have price and payment options.  
 * **1.2.9.4.** Added product shall have its description and details.  
 ### 1.2.10. Distinguishability of Products  
 * **1.2.10.1.** Each added product shall have a unique id.  
@@ -146,19 +150,19 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.12.1** Customers and vendors shall see the status of their active(currently not delivered) and delivered orders.
 * **1.2.12.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.12.3** Customers should be able to cancel their active orders.
-* **1.2.12.4** Vendors should be able to cancel their orders during processing stage.
+* **1.2.12.4** Vendors should be able to cancel their orders during the processing stage.
 * **1.2.12.5** Customers should be able to return their delivered orders.
-* **1.2.12.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
+* **1.2.12.6** Customers shall see the total amount of money they spent on the platform considering canceled and returned orders.
 ### 1.2.13. Notification System
 * **1.2.13.1.** Customers and vendors shall be able to use the notification system.
 * **1.2.13.2.** Vendors shall get a notification when they sold a product.
 * **1.2.13.3.**  Customers should be able to get notifications for price changes.
 * **1.2.13.4.** Customers should be able to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
 ### 1.2.14. Recommendation System
-* **1.2.14.1.** System shall provide product recommendations to users.
+* **1.2.14.1.** The system shall provide product recommendations to users.
 * **1.2.14.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
 ### 1.2.15. Payment Page
-* **1.2.15.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations.  
+* **1.2.15.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment information.  
 # 2. Non-Functional Requirements
 ### 2.1. Native Web
 * **2.1.1.** The application shall be available as a native web site in browsers.
@@ -170,17 +174,17 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 2.4. Dockerizability
 * **2.4.1.** The application shall be dockerized, in order to make the development and deployment process easier.
 ### 2.5. Security and Performance
-* **2.5.1.** The system should respond up to 1000 users without crash.
+* **2.5.1.** The system should respond to up to 1000 users without a crash.
 * **2.5.2.** The system should respond to each user in less than 2 seconds.
-* **2.5.3.** The system should use HTTPS protocol to transfer encrypted data over the web.
-* **2.5.4.** To ensure that sensitive information should be unreadable to everyone but destinationserver, system should use SSL Certificates.
+* **2.5.3.** The system should use the HTTPS protocol to transfer encrypted data over the web.
+* **2.5.4.** To ensure that sensitive information should be unreadable to everyone but destination server, system should use SSL Certificates.
 * **2.5.5.** To quickly identify potential hacking activity the website should be monitored periodically.
 * **2.5.6.** The system should be secure against SQL injection and cross-site scripting.
 * **2.5.7.** The system should regularly scan for malware.
 ### 2.6. W3C Activity Stream Protocol
 * **2.6.1.** The system should follow the W3C Activity Stream Protocol.
 ### 2.7. W3C
-* **2.7.1.** The system should follow the standards of Wide Web Consartium.
+* **2.7.1.** The system should follow the standards of Wide Web Consortium.
 ### 2.8. Ethical Considerations
 * **2.8.1.** Personal data should be processed in a manner that ensures GDPR and KVKKrequirements.
 * **2.8.2.** The system should seek, consent to use personal data in research.
