@@ -7,5 +7,3 @@ The type of the platform that we are delevoping is an e-commerce platform for se
 
 The project is being developed for the following semesters.
 ![](https://i.hizliresim.com/8z9aTJ.jpg)
-![](https://image.freepik.com/free-vector/coming-soon-sticker-vector_23-2147501122.jpg?1)
-
