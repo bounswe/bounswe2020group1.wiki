@@ -149,16 +149,16 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.12.4** Vendors should be able to cancel their orders during processing stage.
 * **1.2.12.5** Customers should be able to return their delivered orders.
 * **1.2.12.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
-### 1.2.14. Notification System
-* **1.2.14.1.** Customers and vendors shall be able to use the notification system.
-* **1.2.14.2.** Vendors shall get a notification when they sold a product.
-* **1.2.14.3.**  Customers should be able to get notifications for price changes.
-* **1.2.14.4.** Customers should be able to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
-### 1.2.15. Recommendation System
-* **1.2.15.1.** System shall provide product recommendations to users.
-* **1.2.15.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
-### 1.2.16. Payment Page
-* **1.2.16.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations.  
+### 1.2.13. Notification System
+* **1.2.13.1.** Customers and vendors shall be able to use the notification system.
+* **1.2.13.2.** Vendors shall get a notification when they sold a product.
+* **1.2.13.3.**  Customers should be able to get notifications for price changes.
+* **1.2.13.4.** Customers should be able to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
+### 1.2.14. Recommendation System
+* **1.2.14.1.** System shall provide product recommendations to users.
+* **1.2.14.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
+### 1.2.15. Payment Page
+* **1.2.15.1.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations.  
 # 2. Non-Functional Requirements
 ### 2.1. Native Web
 * **2.1.1.** The application shall be available as a native web site in browsers.
