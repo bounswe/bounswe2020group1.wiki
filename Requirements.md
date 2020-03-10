@@ -103,8 +103,9 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * Number of comments  
   * Rating  
 ### 1.2.4. Commenting on Products
-* **1.2.4.1.** Customers shall be able to comment on products they have purchased. 
+* **1.2.4.1.** Customers shall be able to comment on the products they have purchased. 
 * **1.2.4.2.** Customers shall be able to read user comments about products.
+* **1.2.4.3.** Customers shall be able to delete/edit an old comment they have committed. 
 ### 1.2.5. Rating Products
 * **1.2.5.1.** Customers shall be able to review their products after a transaction has been completed.
 * **1.2.5.2.** Customers shall be able to rate a product with a number of stars.
