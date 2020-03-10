@@ -24,39 +24,39 @@ Later this week Barış has a football match with his engineering student friend
 ### Actions
 **1.** Barış visits tursu.com and clicks the "login" button.  
   
-![](https://i.hizliresim.com/6MlqY0.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%201.PNG)  
   
 **2.** He encounters the login page and fills in his user information.  
   
-![](https://i.hizliresim.com/GGpm82.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%202.png)  
   
 **3.** He is back in the home page and searches for a pair of sneakers.  
   
-![](https://i.hizliresim.com/zy2lE7.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%203.PNG)  
   
 **4.** He sees several sneakers and decides to click on one based on its rating, its price and his liking.  
   
-![](https://i.hizliresim.com/yjA67L.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%204.png)  
   
 **5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his basket.  
   
-![](https://i.hizliresim.com/DG89LO.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%205.png)  
   
 **6.** He clicks the basket button to complete his purchase.  
   
-![](https://i.hizliresim.com/oyY9Lb.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%206.png)  
   
 **7.** He clicks the "Go to checkout" button.  
   
-![](https://i.hizliresim.com/yjAo2k.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%207.PNG)  
   
 **8.** He encounters the payment page and fills in his credit-card information and shipping address. He also has to agree to the privacy policy (GDPR and KVKK) and the terms & conditions, which he can read by clicking on the links.
   
-![](https://i.hizliresim.com/ny5qL1.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%208.png)  
   
 **9.** He sees the "Payment Successful" page.
   
-![](https://i.hizliresim.com/p2m8N0.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%209.png)  
     
 
 ***
