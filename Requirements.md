@@ -10,7 +10,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [1.1.5. Communication Between Vendors and Admins](#115-Communication-Between-Vendors-and-Admins)
     * [1.1.6. Direct Messaging Between Customers and Vendors](#116-Direct-Messaging-Between-Customers-and-Vendors)
   * [1.2. System Requirements](#12-System-Requirements)
-    * [1.2.1. Search Bar](#121-Search-Bar)
+    * [1.2.1. Search](#121-Search)
     * [1.2.2. Filtering](#122-Filtering)
     * [1.2.3. Sorting](#123-Sorting)
     * [1.2.4. Commenting on Products](#124-Commenting-on-Products)
@@ -22,10 +22,9 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [1.2.10. Distinguishability of Products](#1210-Distinguishability-of-Products)
     * [1.2.11. E-Mail Verification](#1211-E-Mail-Verification)
     * [1.2.12 Order Page](#1212-Order-Page)
-    * [1.2.13. Search](#1213-Search)
-    * [1.2.14. Notification System](#1214-Notification-System)
-    * [1.2.15. Recommendation System](#1215-Recommendation-System)
-    * [1.2.16. Payment Page](#1216-Payment-Page)
+    * [1.2.13. Notification System](#1213-Notification-System)
+    * [1.2.14. Recommendation System](#1214-Recommendation-System)
+    * [1.2.15. Payment Page](#1215-Payment-Page)
 * [2\. Non-Functional Requirements](#2-Non-Functional-Requirements)
     * [2.1. Native Web](#21-Native-Web)
     * [2.2. Native Mobile](#22-Native-Mobile)
@@ -83,10 +82,12 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.1.6. Direct Messaging Between Customers and Vendors
 * **1.1.6.1.** Customers shall be able to message directly to vendors about their orders.
 ## 1.2 System Requirements
-### 1.2.1. Search Bar
+### 1.2.1. Search
 * **1.2.1.1.** The system shall support search with keywords.
-* **1.2.1.2.** The system shall support searching for products and vendors.
+* **1.2.1.2.** The system shall provide searching for products, categories, and vendors.
 * **1.2.1.3.** The system shall support a search functionality that considers all the information available in product pages and vendor profiles.
+* **1.2.2.4.** The system shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
+* **1.2.2.5.** The system shall sort products in search results by rating of products.(see 1.5)
 ### 1.2.2. Filtering
 * **1.2.2.1.** The users shall be able to filter the searched products based on:  
   * Average customer review of the product  
@@ -147,10 +148,6 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.12.4** Vendors should be able to cancel their orders during processing stage.
 * **1.2.12.5** Customers should be able to return their delivered orders.
 * **1.2.12.6** Customers shall see the total amount of money they spent on the platform considering cancelled and returned orders.
-### 1.2.13. Search
-* **1.2.13.1.** System shall provide searching for products, categories and vendors.
-* **1.2.13.2.** System shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
-* **1.2.13.3.** System shall sort products in search results by rating of products.(see 1.5)
 ### 1.2.14. Notification System
 * **1.2.14.1.** Customers and vendors shall be able to use the notification system.
 * **1.2.14.2.** Vendors shall get a notification when they sold a product.
