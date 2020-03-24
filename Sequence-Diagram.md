@@ -12,4 +12,9 @@
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Search-Sequence-Diagram.png)
 # **Delete from Shopping List Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/DeleteFromShoppingList.png)
-
+# **Add a Product to Shopping Cart Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/addToCart.png)
+# **Buy a Product that is in Shopping Cart Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/buy_a_product.png)
+# **Direct Messaging Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/directMessaging.png)
