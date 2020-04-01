@@ -22,14 +22,23 @@ No|Name|Present|
 
 
 ## Agenda
-1. 
+1. Discuss the requirements' feedback.
+2. Discuss the diagrams' feedback.
+3. Diagrams revisited.
 
 ## Notes
-1. 
+1. Revising and extending requirements.
+2. Glossary should be extended.
+3. Admin is going to be added to the class diagrams.
+4. Decided that a subgroup is going to revise the class/sequence diagrams together.
 
 ## Action Items
 All tasks are due 23.59 on the day mentioned unless specified.
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
-1| 
+1| Ömer Ak| Revising requirements| 03.04.2020|
+2| Barış Alhan | Revising glossary| 07.04.2020 |
+3| Murat Ekici  | Editing requirements |07.04.2020|
+4| Yağız Can Çolak, Asena Karolin Özdemir, Ufuk Karagöz | Use Case diagrams revising| 08.04.2020|
+5| Mehmet Çelimli, Murat Ekici, Buse Kabakoğlu, Barış Alhan, Ali Batır, Onur Kılıçoğlu, Barış Mutlu, Ömer Ak | Class/Sequence diagrams revising | 08.04.2020|
