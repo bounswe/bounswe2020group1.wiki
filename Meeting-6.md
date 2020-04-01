@@ -16,7 +16,7 @@ No|Name|Present|
 6 | Buse Kabakoğlu|:heavy_check_mark:|
 7 | Ufuk Karagöz|:heavy_check_mark:|
 8 | Onur Kılıçoğlu |:heavy_check_mark:|
-9 | Barış Mutlu||
+9 | Barış Mutlu|:heavy_check_mark:|
 10 | Asena Karolin Özdemir|:heavy_check_mark:|
 11| Mehmet Çelimli|:heavy_check_mark:|
 
