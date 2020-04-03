@@ -29,7 +29,7 @@ No|Name|Present|
 ## Notes
 1. Revising and extending requirements.
 2. Glossary should be extended.
-3. Admin is going to be added to the class diagrams.
+3. Admin is going to be added to the use case diagrams.
 4. Decided that a subgroup is going to revise the class/sequence diagrams together.
 
 ## Action Items
