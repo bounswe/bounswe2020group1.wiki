@@ -165,27 +165,27 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.2.10. Payment Page
 * **1.2.10.1.** The system shall enable customer users to complete the purchases of the products in their shopping carts after they fill their payment information.  
 # 2. Non-Functional Requirements
-### 2.1. Native Web
+### 2.1. Availability
 * **2.1.1.** The application shall be available as a native web site in browsers.
 * **2.1.2.** Users shall be able to reach a product by URL.
-### 2.2. Native Mobile
-* **2.2.1.** The application shall be available as a native mobile application on Android platforms.
-### 2.3. Deployability on a Remote or Local Server
-* **2.3.1.** The application should be deployable on a remote and manually configurable server.
-### 2.4. Dockerizability
-* **2.4.1.** The application shall be dockerized, in order to make the development and deployment process easier.
-### 2.5. Security and Performance
-* **2.5.1.** The system should respond to up to 1000 users without a crash.
-* **2.5.2.** The system should respond to each user in less than 2 seconds.
-* **2.5.3.** The system should use the HTTPS protocol to transfer encrypted data over the web.
-* **2.5.4.** To ensure that sensitive information should be unreadable to everyone but destination server, system should use SSL Certificates.
-* **2.5.5.** To quickly identify potential hacking activity the website should be monitored periodically.
-* **2.5.6.** The system should be secure against SQL injection and cross-site scripting.
-* **2.5.7.** The system should regularly scan for malware.
-### 2.6. W3C Activity Stream Protocol
-* **2.6.1.** The system should follow the W3C Activity Stream Protocol.
-### 2.7. W3C
-* **2.7.1.** The system should follow the standards of Wide Web Consortium.
-### 2.8. Ethical Considerations
-* **2.8.1.** Personal data should be processed in a manner that ensures GDPR and KVKKrequirements.
-* **2.8.2.** The system should seek, consent to use personal data in research.
+* **2.1.3.** The application shall be available as a native mobile application on Android platforms.
+* **2.1.4.** The application should be deployable on a remote and manually configurable server.
+* **2.1.5.** The application shall be dockerized, in order to make the development and deployment process easier.
+* **2.1.6.** The application shall support the Turkish and English characters.
+### 2.2. Security
+* **2.2.1.** The system should use the HTTPS protocol to transfer encrypted data over the web.
+* **2.2.2.** To ensure that sensitive information should be unreadable to everyone but destination server, system should use SSL Certificates.
+* **2.2.3.** To quickly identify potential hacking activity the website should be monitored periodically.
+* **2.2.4.** The system should be secure against SQL injection and cross-site scripting.
+* **2.2.5.** The system should regularly scan for malware.
+### 2.3. Performance
+* **2.3.1.** The system should respond to up to 1000 users without a crash.
+* **2.3.2.** The system should respond to each user in less than 2 seconds.
+### 2.4. Privacy
+* **2.4.1.** The system should follow the W3C Activity Stream Protocol.
+* **2.4.2.** The system should follow the standards of Wide Web Consortium.
+* **2.4.3.** Personal data should be processed in a manner that ensures GDPR and KVKKrequirements.
+* **2.4.4.** The system should seek, consent to use personal data in research.
+
+
+
