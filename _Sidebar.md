@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2020group1/wiki/Requirements)
 * [Requirements Questions](https://github.com/bounswe/bounswe2020group1/wiki/RequirementsQuestions)
 * [User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2020group1/wiki/User-Scenarios-and-Mock-ups)
-* [Use Case Diagrams](https://github.com/bounswe/bounswe2020group1/wiki/Use-Case-Diagrams)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Use-Case-Diagrams)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Sequence-Diagram)
 ### 🗒 Meeting Notes
