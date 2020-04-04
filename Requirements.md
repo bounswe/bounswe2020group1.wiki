@@ -59,10 +59,11 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.1.1.** Users shall register to the system by providing an email and a username via creating a password.
   * **1.1.1.2.** Users should register to the system using their Google account.
   * **1.1.1.3.** Users should provide information about whether they are a vendor or a customer while making registration.
-  * **1.1.1.4.** A verification email should be sent to the provided email address to complete the registration for both user types. 
-  * **1.1.1.5.** Vendor users additionally should provide:
-    * **1.1.1.5.1.** their IBAN number to the system.
-    * **1.1.1.5.2.** the location of their store through Google Maps in registration.
+  * **1.1.1.4.** Users should provide a unique email address to register.  
+  * **1.1.1.5.** A verification email should be sent to the provided email address to complete the registration for both user types. 
+  * **1.1.1.6.** Vendor users additionally should provide:
+    * **1.1.1.6.1.** their IBAN number to the system.
+    * **1.1.1.6.2.** the location of their store through Google Maps in registration.
 ### 1.1.2. Sign In
   * **1.1.2.1.** Already registered users should be able to sign in with their email and password.
   * **1.1.2.2.** Already registered users should be able to sign in via Google account.
