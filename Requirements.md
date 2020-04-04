@@ -26,14 +26,10 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [1.2.9. Recommendation System](#1214-Recommendation-System)
     * [1.2.10. Payment Page](#1215-Payment-Page)
 * [2\. Non-Functional Requirements](#2-Non-Functional-Requirements)
-    * [2.1. Native Web](#21-Native-Web)
-    * [2.2. Native Mobile](#22-Native-Mobile)
-    * [2.3. Deployability on a Remote or Local Server](#23-Deployability-on-a-Remote-or-Local-Server)
-    * [2.4. Dockerizability](#24-Dockerizability)
-    * [2.5. Security and Performance](#25-Security-and-Performance)
-    * [2.6. W3C Activity Stream Protocol](#26-W3C-Activity-Stream-Protocol)
-    * [2.7. W3C](#27-W3C)
-    * [2.8. Ethical Considerations](#28-Ethical-Considerations)
+    * [2.1. Availability](#21-Availability)
+    * [2.2. Security](#22-Security)
+    * [2.3. Performance](#23-Performance)
+    * [2.4. Privacy](#24-Privacy)
 
 #  Glossary
 
@@ -127,7 +123,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.2.2.1.4.** Brand of the product
 ### 1.2.3. Sorting
 * **1.2.3.1.** The system shall provide sorting the searched products based on:  
-  * **1.2.3.1.1.** Best sellers  
+  * **1.2.3.1.1.** Bestsellers  
   * **1.2.3.1.2.** Newest arrivals  
   * **1.2.3.1.3.** Prices  
   * **1.2.3.1.4.** Average customer reviews  
@@ -175,7 +171,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.1.6.** The application shall support the Turkish and English characters.
 ### 2.2. Security
 * **2.2.1.** The system should use the HTTPS protocol to transfer encrypted data over the web.
-* **2.2.2.** To ensure that sensitive information should be unreadable to everyone but destination server, system should use SSL Certificates.
+* **2.2.2.** To ensure that sensitive information should be unreadable to everyone but the destination server, the system should use SSL Certificates.
 * **2.2.3.** To quickly identify potential hacking activity the website should be monitored periodically.
 * **2.2.4.** The system should be secure against SQL injection and cross-site scripting.
 * **2.2.5.** The system should regularly scan for malware.
