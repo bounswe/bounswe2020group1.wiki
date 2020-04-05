@@ -54,33 +54,33 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.1.1. Sign Up
   * **1.1.1.1.** Users shall register to the system by providing an email and a username via creating a password.
   * **1.1.1.2.** Users should register to the system using their Google account.
-  * **1.1.1.3.** Users should provide information about whether they are a vendor or a customer while making registration.
-  * **1.1.1.4.** Users should provide a unique email address to register.  
-  * **1.1.1.5.** A verification email should be sent to the provided email address to complete the registration for both user types. 
-  * **1.1.1.6.** Vendor users additionally should provide:
+  * **1.1.1.3.** Users shall provide information about whether they are a vendor or a customer while making registration.
+  * **1.1.1.4.** Users shall provide a unique email address to register.  
+  * **1.1.1.5.** A verification email shall be sent to the provided email address to complete the registration for both user types. 
+  * **1.1.1.6.** Vendor users additionally shall provide:
     * **1.1.1.6.1.** their IBAN number to the system.
     * **1.1.1.6.2.** the location of their store through Google Maps in registration.
 ### 1.1.2. Sign In
-  * **1.1.2.1.** Already registered users should be able to sign in with their email and password.
+  * **1.1.2.1.** Already registered users shall be able to sign in with their email and password.
   * **1.1.2.2.** Already registered users should be able to sign in via Google account.
   * **1.1.2.3.** Users should be able to reset their passwords in case they forget it.
-  * **1.1.2.3.** The resetting process will be started by sending an email to the address provided.
+  * **1.1.2.3.** The resetting process should be started by sending an email to the address provided.
 ### 1.1.3. Guest Users
   * **1.1.3.1.** Guests shall be able to search for products
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
   * **1.1.3.3.** Guests shall be able to read user comments about products.
 ### 1.1.4. User Profiles
-  * **1.1.4.1.** Users required to have a set of information according to account type.   
-  * **1.1.4.2.** Users shall be able to edit their own information using authentication.
+  * **1.1.4.1.** Users shall provide a set of information according to account type.   
+  * **1.1.4.2.** Users should be able to edit their own information using authentication.
   * **1.1.4.3.** Using profile pages, one shall be able to see the corresponding user's comments.
   * **1.1.4.4.** In vendor user profiles, one shall be able to see products of that vendor.
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
   * **1.1.4.6.** Customers shall have a shopping cart where they can add items they want to buy.
-  * **1.1.4.7.** Vendors should be able to see the products that they put on the website.
+  * **1.1.4.7.** Vendors shall be able to see the products that they put on the website.
 ### 1.1.5. Commenting on Products
 * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
 * **1.1.5.2.** Customers shall be able to read user comments about products.
-* **1.1.5.3.** Customers shall be able to delete/edit an old comment they have committed. 
+* **1.1.5.3.** Customers should be able to delete/edit an old comment they have committed. 
 ### 1.1.6. Rating Products
 * **1.1.6.1.** Customers shall be able to review their products after a transaction has been completed.
 * **1.1.6.2.** Customers shall be able to rate a product with a number of stars.
@@ -104,8 +104,8 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.1.9.4.** Added product shall have its description and details. 
 * **1.1.9.5.** Vendors shall specify the stock information of the added product.
 ### 1.1.10 Communication Between Vendors and Admins
-  * **1.1.10.1.** Vendors should be able to communicate with admins about a certain product.
-  * **1.1.10.2.** Vendors should be able to communicate with admins about a certain order.
+  * **1.1.10.1.** Vendors shall be able to communicate with admins about a certain product.
+  * **1.1.10.2.** Vendors shall be able to communicate with admins about a certain order.
 ### 1.1.11. Direct Messaging Between Customers and Vendors
 * **1.1.11.1.** Customers shall be able to message directly to vendors about their orders.
 ## 1.2 System Requirements
@@ -150,7 +150,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.7.3** The system shall enable customers to cancel their active orders.
 * **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage.
 * **1.2.7.5** The system shall enable customers to return their delivered orders.
-* **1.2.7.6** The system shall enable customers to see the total amount of money they spent on the platform considering canceled and returned orders.
+* **1.2.7.6** The system should enable customers to see the total amount of money they spent on the platform considering canceled and returned orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
 * **1.2.8.2.** The system shall send a notification to the vendor when the vendor sold a product.
@@ -166,23 +166,23 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.1.1.** The application shall be available as a native web site in browsers.
 * **2.1.2.** Users shall be able to reach a product by URL.
 * **2.1.3.** The application shall be available as a native mobile application on Android platforms.
-* **2.1.4.** The application should be deployable on a remote and manually configurable server.
+* **2.1.4.** The application shall be deployable on a remote and manually configurable server.
 * **2.1.5.** The application shall be dockerized, in order to make the development and deployment process easier.
 * **2.1.6.** The application shall support the Turkish and English characters.
 ### 2.2. Security
-* **2.2.1.** The system should use the HTTPS protocol to transfer encrypted data over the web.
-* **2.2.2.** To ensure that sensitive information should be unreadable to everyone but the destination server, the system should use SSL Certificates.
-* **2.2.3.** To quickly identify potential hacking activity the website should be monitored periodically.
-* **2.2.4.** The system should be secure against SQL injection and cross-site scripting.
-* **2.2.5.** The system should regularly scan for malware.
+* **2.2.1.** The system shall use the HTTPS protocol to transfer encrypted data over the web.
+* **2.2.2.** To ensure that sensitive information shall be unreadable to everyone but the destination server, the system shall use SSL Certificates.
+* **2.2.3.** To quickly identify potential hacking activity the website shall be monitored periodically.
+* **2.2.4.** The system shall be secure against SQL injection and cross-site scripting.
+* **2.2.5.** The system shall regularly scan for malware.
 ### 2.3. Performance
-* **2.3.1.** The system should respond to up to 1000 users without a crash.
-* **2.3.2.** The system should respond to each user in less than 2 seconds.
+* **2.3.1.** The system shall respond to up to 1000 users without a crash.
+* **2.3.2.** The system shall respond to each user in less than 2 seconds.
 ### 2.4. Privacy
-* **2.4.1.** The system should follow the W3C Activity Stream Protocol.
-* **2.4.2.** The system should follow the standards of Wide Web Consortium.
-* **2.4.3.** Personal data should be processed in a manner that ensures GDPR and KVKKrequirements.
-* **2.4.4.** The system should seek, consent to use personal data in research.
+* **2.4.1.** The system shall follow the W3C Activity Stream Protocol.
+* **2.4.2.** The system shall follow the standards of Wide Web Consortium.
+* **2.4.3.** Personal data shall be processed in a manner that ensures GDPR and KVKKrequirements.
+* **2.4.4.** The system shall seek, consent to use personal data in research.
 
 
 
