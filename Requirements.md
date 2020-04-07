@@ -156,6 +156,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.8.2.** The system shall send a notification to the vendor when the vendor sold a product.
 * **1.2.8.3.** The system shall enable customers to get notifications for price changes.
 * **1.2.8.4.** The system shall enable customers to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
+* **1.2.8.5.** The system shall enable customers to get notifications when a vendor cancels an order.
 ### 1.2.9. Recommendation System
 * **1.2.9.1.** The system shall provide product recommendations to users.
 * **1.2.9.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
