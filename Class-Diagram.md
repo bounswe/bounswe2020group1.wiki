@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Class%20Diagram%20with%20UML%20Notation%20.png)
+[Class Diagram](https://github.com/bounswe/bounswe2020group1/blob/master/images/Class%20Diagram%20with%20UML%20Notation.png)
