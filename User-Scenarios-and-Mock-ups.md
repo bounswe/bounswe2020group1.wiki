@@ -24,39 +24,39 @@ Later this week Barış has a football match with his engineering student friend
 ### Actions
 **1.** Barış visits tursu.com and clicks the "login" button.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%201.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%201.PNG)  
   
 **2.** He encounters the login page and fills in his user information.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%202.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%202.png)  
   
 **3.** He is back in the home page and searches for a pair of sneakers.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%203.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%203.PNG)  
   
 **4.** He sees several sneakers and decides to click on one based on its rating, its price and his liking.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%204.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%204.png)  
   
 **5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his basket.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%205.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%205.png)  
   
 **6.** He clicks the basket button to complete his purchase.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%206.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%206.png)  
   
 **7.** He clicks the "Go to checkout" button.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%207.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%207.PNG)  
   
 **8.** He encounters the payment page and fills in his credit-card information and shipping address. He also has to agree to the privacy policy (GDPR and KVKK) and the terms & conditions, which he can read by clicking on the links.
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%208.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%208.png)  
   
 **9.** He sees the "Payment Successful" page.
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario1/Page%209.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%209.png)  
     
 
 ***
@@ -125,21 +125,21 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 ### Actions
 **1.**  Afife realizes that she has a notification about her products.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page1.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page1.PNG)  
 **2.**  Afife clicks to checkout her orders.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page2.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page2.PNG)  
 **3.**  She realizes that the ordered product is not in the stock right now. And she decided to cancel the order by clicking the cancel button.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%203.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%203.PNG)  
 **4.**  After she pushed the button a pop-up screen shows up. She writes the reason of the cancellation and clicks "Ok".  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%204.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%204.PNG)  
 **5.**  Finally, she sees that the order is cancelled.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%202/page%205.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%205.PNG)  
 
 # Scenario 3 - Make Comment About a Delivered Product
 
 Ahmet Bardakçı
 
-![Bankaci](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Bankaci.jpg)
+![Bankaci](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Bankaci.jpg)
 
 ### Persona
 * 45 years old
@@ -153,7 +153,7 @@ Ahmet Bardakçı
 ### Story
 Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a lot. He have always wanted to live in the countryside, but because of his profession he got stuck in Levent/Istanbul. He likes to try different flavors. And, one day, from one of his friends he heard that some website is selling homemade pickles and he wanted to give it a chance. So, he bought 3 cans of Pickle and he liked them a lot. Now, he wants to leave some feedback to the product to share his experience.
 
-![Tursu](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Tursu.jpg)
+![Tursu](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Tursu.jpg)
 
 ### Preconditions
 * Ahmet has already downloaded the app to his phone.
@@ -166,31 +166,31 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 **1.** Ahmet opens the application and types his credentials to login.
 
 
-![Page - 1](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-1.png)
+![Page - 1](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Mockups-Page-1.png)
 
 
 **2.** He is now in the main page. He opens his user bar by clicking the menu icon.
 
 
-![Page - 2](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-2.png)
+![Page - 2](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Mockups-Page-2.png)
 
 
 **3.** In the pop-up bar, he clicks to the my orders section.
 
 
-![Page - 3](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-3.1.png)
+![Page - 3](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Mockups-Page-3.1.png)
 
 
 **4.** In the current page, he clicks to give feedback button of his Pickle order.
 
 
-![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.1.png)
+![Page - 4](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Mockups-Page-4.1.png)
 
 
 **5.** Feedback page pops-up. He fills the form and rates the product(4/5). Finally, he submits it.
 
 
-![Page - 5](https://github.com/bounswe/bounswe2020group1/blob/master/Mockup%20Scenarios/Scenario%203/Mockups-Page-5.png)
+![Page - 5](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%203/Mockups-Page-5.png)
 
 ### Acceptance Criteria
 **1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**
