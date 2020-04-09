@@ -126,9 +126,8 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.2.3.1.1.** Bestsellers  
   * **1.2.3.1.2.** Newest arrivals  
   * **1.2.3.1.3.** Prices  
-  * **1.2.3.1.4.** Average customer reviews  
+  * **1.2.3.1.4.** Average customer reviews (Rating)  
   * **1.2.3.1.5.** Number of comments  
-  * **1.2.3.1.6.** Rating  
 ### 1.2.4. Categories
 * **1.2.4.1.** The system shall enable products with similar features to the group.
 * **1.2.4.2.** Only admin shall be able to manage product categories.
