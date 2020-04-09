@@ -58,7 +58,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.1.4.** Users shall provide a unique email address to register.  
   * **1.1.1.5.** A verification email shall be sent to the provided email address to complete the registration for both user types. 
   * **1.1.1.6.** Vendor users additionally shall provide:
-    * **1.1.1.6.1.** their IBAN number to the system.
+    * **1.1.1.6.1.** their IBAN to the system.
     * **1.1.1.6.2.** the location of their store through Google Maps in registration.
 ### 1.1.2. Sign In
   * **1.1.2.1.** Already registered users shall be able to sign in with their email and password.
@@ -71,7 +71,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.3.3.** Guests shall be able to read user comments about products.
 ### 1.1.4. User Profiles
   * **1.1.4.1.** Users shall provide a set of information according to account type.   
-  * **1.1.4.2.** Users should be able to edit their own information using authentication.
+  * **1.1.4.2.** Users should be able to edit their information using authentication.
   * **1.1.4.3.** Using profile pages, one shall be able to see the corresponding user's comments.
   * **1.1.4.4.** In vendor user profiles, one shall be able to see products of that vendor.
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
@@ -83,7 +83,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.1.5.3.** Customers should be able to delete/edit an old comment they have committed. 
 ### 1.1.6. Rating Products
 * **1.1.6.1.** Customers shall be able to review their products after a transaction has been completed.
-* **1.1.6.2.** Customers shall be able to rate a product with a number of stars.
+* **1.1.6.2.** Customers shall be able to rate a product with stars.
 * **1.1.6.3.** Customers shall be able to see these rates when making a purchase decision.
 ### 1.1.7. Shopping Cart 
 * **1.1.7.1** Customers shall be able to add products to their shopping carts to order.
@@ -101,7 +101,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.1.9.1.** Only vendors shall add a product.  
 * **1.1.9.2.** When adding a product vendor shall add the product with according categories.  
 * **1.1.9.3.** The added product shall have price and payment options.  
-* **1.1.9.4.** Added product shall have its description and details. 
+* **1.1.9.4.** The added product shall have its description and details. 
 * **1.1.9.5.** Vendors shall specify the stock information of the added product.
 ### 1.1.10 Communication Between Vendors and Admins
   * **1.1.10.1.** Vendors shall be able to communicate with admins about a certain product.
@@ -131,17 +131,17 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 1.2.4. Categories
 * **1.2.4.1.** The system shall enable products with similar features to the group.
 * **1.2.4.2.** Only admin shall be able to manage product categories.
-* **1.2.4.3.** The system shall enable to add/delete/update product categories and subcategories.
+* **1.2.4.3.** The system shall enable us to add/delete/update product categories and subcategories.
 * **1.2.4.4.** The added product shall have its category.
 * **1.2.4.5.** The system shall support searching for products categorically.
 ### 1.2.5. Distinguishability of Products  
 * **1.2.5.1.** Each added product shall have a unique id.  
-* **1.2.5.2.** Two products are considered different iff any of the following is different:  
+* **1.2.5.2.** Two products are considered different if any of the following is different:  
   * **1.2.5.2.1.** Names of the products  
   * **1.2.5.2.2.** Vendors of the products  
   * **1.2.5.2.3.** Categories of the products  
 ### 1.2.6. E-Mail Verification
-* **1.2.6.1.** For registration, e-mail shall be valid and unique for each user.
+* **1.2.6.1.** For registration, an e-mail shall be valid and unique for each user.
 * **1.2.6.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.2.7. Order Page
 * **1.2.7.1** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
@@ -167,7 +167,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **2.1.2.** Users shall be able to reach a product by URL.
 * **2.1.3.** The application shall be available as a native mobile application on Android platforms.
 * **2.1.4.** The application shall be deployable on a remote and manually configurable server.
-* **2.1.5.** The application shall be dockerized, in order to make the development and deployment process easier.
+* **2.1.5.** The application shall be dockerized, to make the development and deployment process easier.
 * **2.1.6.** The application shall support the Turkish and English characters.
 ### 2.2. Security
 * **2.2.1.** The system shall use the HTTPS protocol to transfer encrypted data over the web.
@@ -181,8 +181,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 ### 2.4. Privacy
 * **2.4.1.** The system shall follow the W3C Activity Stream Protocol.
 * **2.4.2.** The system shall follow the standards of Wide Web Consortium.
-* **2.4.3.** Personal data shall be processed in a manner that ensures GDPR and KVKKrequirements.
+* **2.4.3.** Personal data shall be processed in a manner that ensures GDPR and KVKK requirements.
 * **2.4.4.** The system shall seek, consent to use personal data in research.
-
 
 
