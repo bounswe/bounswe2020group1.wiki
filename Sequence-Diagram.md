@@ -8,6 +8,8 @@
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/GoogleSignIn.png)
 # **Searching Products with Keyword Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/SearchSeqDiag.png)
+# **Returning an Order Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/ReturnOrder.png)
 # **Delete from Shopping List Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/DeleteFromShoppingList%20.png)
 # **Add a Product to Shopping Cart Sequence Diagram**
