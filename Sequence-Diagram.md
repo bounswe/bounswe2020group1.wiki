@@ -6,10 +6,10 @@
 ![](https://i.hizliresim.com/tf67eB.png)
 # **Sign-in with Google Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/GoogleSignIn.png)
-# **Searching Sequence Diagram**
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Search-Sequence-Diagram.png)
+# **Searching Products with Keyword Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/SearchSeqDiag.png)
 # **Delete from Shopping List Sequence Diagram**
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/DeleteFromShoppingList.png)
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/DeleteFromShoppingList%20.png)
 # **Add a Product to Shopping Cart Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/addToCart.png)
 # **Buy a Product that is in Shopping Cart Sequence Diagram**
