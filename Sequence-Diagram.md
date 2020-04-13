@@ -4,8 +4,6 @@
 ![](https://i.hizliresim.com/zOE92A.png)
 # **Adding Product Sequence Diagram**
 ![](https://i.hizliresim.com/tf67eB.png)
-# **Login Sequence Diagram**
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Login.png)
 # **Sign-in with Google Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/GoogleSignIn.png)
 # **Searching Sequence Diagram**
