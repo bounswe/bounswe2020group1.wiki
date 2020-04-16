@@ -24,7 +24,7 @@ No|Name|Present|
 ## Agenda
 1. Revise the requirement feedback prepared by Asena Ozdemir.
 2. Discuss about the new assignment.
-3. Decide how to divide the workload of this 
+3. Decide how to divide the workload of this week.
 
 
 ## Notes
