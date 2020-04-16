@@ -30,7 +30,8 @@ No|Name|Present|
 ## Notes
 1. We reviewed milestone reports of past years to have a better understanding about the assignment.
 2. Class diagram is revised. Admin shall be able to delete product and comment. Also, we thought about giving admin an ability to delete any object in the system, but it requires further discussion.
-2. Decided to meet again this week(probably on saturday) to determine milestones.
+3. Decided to meet again this week(probably on saturday) to determine milestones.
+4. An excell file is opened to prepare project plan.
 
 
 ## Action Items
