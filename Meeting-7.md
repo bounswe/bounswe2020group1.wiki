@@ -9,8 +9,8 @@
 No|Name|Present|
 --|----|-------|
 1 | Ömer Ak|:heavy_check_mark:|
-2 | Barış Alhan|:heavy_check_mark:|
-3 | Ali Batır (Meeting notes are written by Ali today)|:heavy_check_mark:|
+2 | Barış Alhan (Meeting notes are written by Barış today)|:heavy_check_mark:|
+3 | Ali Batır|:heavy_check_mark:|
 4 | Yağız Can Çolak|:heavy_check_mark:|
 5 | Murat Ekici |Late|
 6 | Buse Kabakoğlu|:heavy_check_mark:|
