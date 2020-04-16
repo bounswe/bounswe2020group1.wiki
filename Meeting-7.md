@@ -32,13 +32,16 @@ No|Name|Present|
 2. Class diagram is revised. Admin shall be able to delete product and comment. Also, we thought about giving admin an ability to delete any object in the system, but it requires further discussion.
 2. Decided to meet again this week(probably on saturday) to determine milestones.
 
+
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
 1| Mehmet Çelimli, Onur Kılıçoğlu, Asena Karolin Özdemir | Revision of the requirements and class diagram| 13.03.2020|
 2| Everbody | Think about how to organize milestones| 16.03.2020 |
-3| Barış ALHAN | Preparation of Sequence Diagram |16.03.2020|
-4| Murat Ekici | Preparing the agenda for the next week | 17.03.2020 |
-5| Ali BATIR  | Organize and share the meeting notes with the group | 11.03.2020 |
-6| Buse KABAKOĞLU | Attending to problem session | 12.03.2020|
-7| Ömer AK | Reviewing previous tasks | 16.03.2020|
-7| Ömer AK | Reviewing previous tasks | 16.03.2020|
+3| Barış ALHAN | Move the actions done in Issues to the project plan. |16.03.2020|
+4| Murat Ekici | Revise the prepared project plan and make sure that they all are consistent. | 17.03.2020 |
+5| Ali BATIR  |Move the actions done in the 1st week's meeting notes to the project plan.  | 11.03.2020 |
+6| Barış MUTLU | Move the actions done in the 2nd week's meeting notes to the project plan. | 12.03.2020|
+6| Buse KABAKOĞLU | Move the actions done in the 3rd week's meeting notes to the project plan. | 12.03.2020|
+7| Ömer AK | Move the actions done in the 4th week's meeting notes to the project plan.| 16.03.2020|
+8| Ufuk KARAGÖZ  | Move the actions done in the 5th week's meeting notes to the project plan.| 16.03.2020|
+9| Yağız ÇOLAK  | Move the actions done in the 6th week's meeting notes to the project plan. | 16.03.2020|
