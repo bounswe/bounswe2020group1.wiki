@@ -33,6 +33,9 @@ No|Name|Present|
 2. Decided to meet again this week(probably on saturday) to determine milestones.
 
 
+## Action Items
+All tasks are due 23.59 on the day mentioned unless specified.
+
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
 1| Mehmet Çelimli, Onur Kılıçoğlu, Asena Karolin Özdemir | Revision of the requirements and class diagram| 13.03.2020|
