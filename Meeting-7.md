@@ -38,13 +38,13 @@ All tasks are due 23.59 on the day mentioned unless specified.
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
-1| Mehmet Çelimli, Onur Kılıçoğlu, Asena Karolin Özdemir | Revision of the requirements and class diagram| 13.03.2020|
-2| Everbody | Think about how to organize milestones| 16.03.2020 |
-3| Barış ALHAN | Move the actions done in Issues to the project plan. |16.03.2020|
-4| Murat Ekici | Revise the prepared project plan and make sure that they all are consistent. | 17.03.2020 |
-5| Ali BATIR  |Move the actions done in the 1st week's meeting notes to the project plan.  | 11.03.2020 |
-6| Barış MUTLU | Move the actions done in the 2nd week's meeting notes to the project plan. | 12.03.2020|
-6| Buse KABAKOĞLU | Move the actions done in the 3rd week's meeting notes to the project plan. | 12.03.2020|
-7| Ömer AK | Move the actions done in the 4th week's meeting notes to the project plan.| 16.03.2020|
-8| Ufuk KARAGÖZ  | Move the actions done in the 5th week's meeting notes to the project plan.| 16.03.2020|
-9| Yağız ÇOLAK  | Move the actions done in the 6th week's meeting notes to the project plan. | 16.03.2020|
+1| Mehmet Çelimli, Onur Kılıçoğlu, Asena Karolin Özdemir | Revision of the requirements and class diagram| 19.04.2020|
+2| Everbody | Think about how to organize milestones| 18.04.2020 |
+3| Barış ALHAN | Move the actions done in Issues to the project plan. |20.03.2020|
+4| Murat Ekici | Revise the prepared project plan and make sure that they all are consistent. | 21.03.2020 |
+5| Ali BATIR  |Move the actions done in the 1st week's meeting notes to the project plan.  | 19.04.2020 |
+6| Barış MUTLU | Move the actions done in the 2nd week's meeting notes to the project plan. | 19.04.2020 |
+6| Buse KABAKOĞLU | Move the actions done in the 3rd week's meeting notes to the project plan. | 19.04.2020 |
+7| Ömer AK | Move the actions done in the 4th week's meeting notes to the project plan.| 19.04.2020 |
+8| Ufuk KARAGÖZ  | Move the actions done in the 5th week's meeting notes to the project plan.| 19.04.2020 |
+9| Yağız ÇOLAK  | Move the actions done in the 6th week's meeting notes to the project plan. | 19.04.2020 |
