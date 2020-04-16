@@ -46,5 +46,6 @@ NO |WHO                     | TASK                                              
 6| Ömer AK | Move the actions done in the 4th week's meeting notes to the project plan.| 19.04.2020 |
 7| Ufuk KARAGÖZ  | Move the actions done in the 5th week's meeting notes to the project plan.| 19.04.2020 |
 8| Yağız ÇOLAK  | Move the actions done in the 6th week's meeting notes to the project plan. | 19.04.2020 |
-9| Murat Ekici | Revise the prepared project plan and make sure that they all are consistent. | 21.03.2020 |
-10| Barış ALHAN | Move the actions done in Issues to the project plan. |20.03.2020|
+9| Barış ALHAN | Move the actions done in Issues to the project plan. |20.03.2020|
+10| Murat Ekici | Revise the prepared project plan and make sure that they all are consistent. | 21.03.2020 |
+
