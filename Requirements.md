@@ -169,6 +169,14 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.9.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
 ### 1.2.10. Payment Page
 * **1.2.10.1.** The system shall enable customer users to complete the purchases of the products in their shopping carts after they fill their payment information.  
+* **1.2.10.2.** The system shall take payment information of the customer to process the payment.
+	* **1.2.10.2.1.** The system should be able to use the payment information of the customer stored in the system if customer provided any payment information to be stored beforehand.
+* **1.2.10.3.** The system shall take shipping information of the customer.
+	* **1.2.10.3.1.** The system should be able to use the shipping information of the customer stored in the system if customer provided any shipping information to be stored beforehand.
+* **1.2.10.4.** The system shall provide links to the Terms and Conditions and Privacy Policy documents.
+* **1.2.10.5.**  The system shall ask customer to approve the “Terms and Conditions“ and the Privacy Policy.
+* **1.2.10.6.** The system shall ask customer to confirm the order and proceed with the payment. 
+* **1.2.10.7.** The system shall show the status (payment successful, payment failed) of the payment to the customer. 
 # 2. Non-Functional Requirements
 ### 2.1. Availability
 * **2.1.1.** The application shall be available as a native web site in browsers.
