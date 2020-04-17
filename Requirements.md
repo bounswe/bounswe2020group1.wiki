@@ -81,8 +81,11 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.4.7.** Vendors shall be able to see the products that they put on the website.
   * **1.1.4.8.** All users shall be able to discover catagories. 
 ### 1.1.5. Admin Profiles
-* **1.1.5.1.**
-* **1.1.5.2.**
+* **1.1.5.1.** Admin should verify vendor, only verified vendors are able to conclude sales.
+* **1.1.5.2.** Admin should verify products though non-verified products are open to sales.
+* **1.1.5.3.** Admin shall be able to ban any registered user from the platform.
+* **1.1.5.4.** Admin shall be able to manage tags on a product.
+* **1.1.5.4.** Admin shall be able to delete a comment.
 ### 1.1.6. Commenting on Products
 * **1.1.6.1.** Customers shall be able to comment on the products they have purchased. 
 * **1.1.6.2.** Customers shall be able to read user comments about products.
