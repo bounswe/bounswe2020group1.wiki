@@ -152,7 +152,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.7.3** The system shall enable customers to cancel their active orders.
 * **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage.
 * **1.2.7.5** The system shall enable customers to return their delivered orders.
-* **1.2.7.6** The system should enable customers to see the total amount of money they spent on the platform considering canceled and returned orders.
+* **1.2.7.6** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
 * **1.2.8.2.** The system shall send a notification to the vendor when the vendor sold a product.
