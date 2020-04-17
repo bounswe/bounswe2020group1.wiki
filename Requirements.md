@@ -150,7 +150,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.7.1** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
 * **1.2.7.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3** The system shall enable customers to cancel their active orders.
-* **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage.
+* **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage by providing the reason of cancellation.
 * **1.2.7.5** The system shall enable customers to return their delivered orders.
 * **1.2.7.6** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
