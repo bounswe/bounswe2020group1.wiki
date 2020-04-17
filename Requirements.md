@@ -99,7 +99,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.1.8.6** Customers shall be able to edit their lists.
 ### 1.1.9. Adding a Product  
 * **1.1.9.1.** Only vendors shall add a product.  
-* **1.1.9.2.** When adding a product vendor shall add the product with according categories.  
+* **1.1.9.2.** When adding a product vendor shall add the product with according categories which will be checked by the admin as well.  
 * **1.1.9.3.** The added product shall have price and payment options.  
 * **1.1.9.4.** The added product shall have its description and details. 
 * **1.1.9.5.** Vendors shall specify the stock information of the added product.
@@ -130,10 +130,9 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.2.3.1.5.** Number of comments  
 ### 1.2.4. Categories
 * **1.2.4.1.** The system shall put products with similar features to the same category.
-* **1.2.4.2.** Only admin shall be able to manage product categories.
-* **1.2.4.3.** The system shall enable us to add/delete/update product categories and subcategories.
-* **1.2.4.4.** The added product shall have its category.
-* **1.2.4.5.** The system shall support searching for products categorically.
+* **1.2.4.2.** The admin users shall be able to manage (add/delete/update) product categories and subcategories.
+* **1.2.4.3.** The added product shall have its category.
+* **1.2.4.4.** The system shall support searching for products categorically.
 ### 1.2.5. Distinguishability of Products    
 * **1.2.5.1.** Two products are considered different if any of the following is different:  
   * **1.2.5.1.1.** Names of the products  
