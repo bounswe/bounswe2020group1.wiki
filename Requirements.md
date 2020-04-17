@@ -70,6 +70,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.3.1.** Guests shall be able to search for products
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
   * **1.1.3.3.** Guests shall be able to read user comments about products.
+  * **1.1.3.4.** Guests shall be able to discover categories.
 ### 1.1.4. User Profiles
   * **1.1.4.1.** Users shall provide a set of information according to account type.   
   * **1.1.4.2.** Users should be able to edit their information using authentication.
@@ -78,6 +79,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
   * **1.1.4.6.** Customers shall have a shopping cart where they can add items they want to buy.
   * **1.1.4.7.** Vendors shall be able to see the products that they put on the website.
+  * **1.1.4.8.** All users shall be able to discover catagories. 
 ### 1.1.5. Admin Profiles
 * **1.1.5.1.**
 * **1.1.5.2.**
