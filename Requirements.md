@@ -129,7 +129,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.2.3.1.4.** Average customer reviews (Rating)  
   * **1.2.3.1.5.** Number of comments  
 ### 1.2.4. Categories
-* **1.2.4.1.** The system shall enable products with similar features to the group.
+* **1.2.4.1.** The system shall put products with similar features to the same category.
 * **1.2.4.2.** Only admin shall be able to manage product categories.
 * **1.2.4.3.** The system shall enable us to add/delete/update product categories and subcategories.
 * **1.2.4.4.** The added product shall have its category.
