@@ -34,20 +34,35 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 
 #  Glossary
 
-  * **Admin**: A user type that has special privileges to manage and organize the platform.
-  * **Customer**: A logged-in user profile with privileges of buying products, tracking orders, creating lists, etc.
+* **Banning a user**: Limiting the available actions of a user to the actions that can be taken by a guest.
+* **Category**: A type that denotes a grouping of products based on common features of the products in that group.
+* **Comment**: A text about a product written by a customer who purchased the product to explain the interaction between the product and the customer. 
+* **(Product) Description**: A text written by a vendor, describing a product.
+* **Location**: The physical address of a vendor.
+* **Order**: A set of products purchased by a customer which will be delivered to the customer.
   * **Delivering Stage**: After processing stage product enters delivering stage in which the product is on the move to the customer and during this process, customers can keep track of the cargo.
-  * **Guest**: A non-logged-in user that can search, display and read the comments of products.
-  * **HTTPS**: A protocol that is used for secure communication.
-  * **List**: A list of interesting products that are created by a customer.
-  * **Malware**: Specifically designed software to damage or gain unauthorized access to a system.
   * **Processing Stage**: An ordered product comes to the processing stage and stays there before the vendor enters the unique cargo id.
-  * **Product**: An item that can be bought or sold via the platform.
-  * **Shopping Cart**: A list of products selected by a customer for the purchase.
-  * **Order**: An order contains information about a purchase of a product such as transaction and shipping information.
-  * **User**: A person who uses the platform.
-  * **Vendor**: A logged-in user profile that sells products using the platform.
-
+* **Payment Failed**: The end state of payment process where the transaction of money via provided payment information cannot be completed because of a problem.
+* **Payment Successful**: The end state of payment process where the transaction of money via provided payment information is completed with no problems.
+* **Product**: An item to be sold on the platform by a vendor.
+  * **Rating**: An integer score from 0 to 5 which denotes the measurement of satisfaction about the product where higher scores shows a better level of satisfaction. 
+  * **Rating a product**: Providing a rating for a product.  
+  * **Adding a product**: An action taken by the vendor to display the item to be sold on the platform by providing the necessary information to the system.
+* **Profile Page**: A page displaying some(as much as allowed) information about a registered user.
+* **Shipping Information**: The address where the purchased products will be delivered to.
+* **Shopping Cart**: A set of products selected by a customer to be purchased.
+* **Shopping List / List**: A set of products which contains the products that a customer is interested in but not willing to buy soon.
+* **Stock**: Information about the available quantity of a product.
+* **Tag**: An entity denoting a feature or set of features about a product with a corresponding value of the entity.
+* **User**: A person using the e-commerce platform on any device possible.
+  * **Guest**: A non-logged-in user that can search, display and read the comments of products.
+  * **Registered User** : A person who completed registration process by providing necessary information including a 
+unique email and a password to the system and who is able to login with the unique email and password provided beforehand.
+    * **Admin**: A user type that has special privileges to manage and organize the platform.
+    * **Customer**: A logged-in user profile with privileges of buying products, tracking orders, creating lists, etc.
+    * **Vendor**: A logged-in user profile that sells products using the platform.
+* **Verified Product**: A product endorsed by admins.
+* **Verified Vendor**: A vendor endorsed by admins.
 ***
 
 # 1. Functional Requirements
