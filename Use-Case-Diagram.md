@@ -1,1 +1,1 @@
-![](https://i.hizliresim.com/I65AI7.png)
+![](https://i.hizliresim.com/Ym6Qdg.png)
