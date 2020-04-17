@@ -77,37 +77,40 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
   * **1.1.4.5.** Each vendor shall have a rating voted by customers.
   * **1.1.4.6.** Customers shall have a shopping cart where they can add items they want to buy.
   * **1.1.4.7.** Vendors shall be able to see the products that they put on the website.
-### 1.1.5. Commenting on Products
-* **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
-* **1.1.5.2.** Customers shall be able to read user comments about products.
-* **1.1.5.3.** Customers should be able to delete/edit an old comment they have committed. 
-### 1.1.6. Rating Products
-* **1.1.6.1.** Customers shall be able to review their products after a transaction has been completed.
-* **1.1.6.2.** Customers shall be able to rate a product with stars.
-* **1.1.6.3.** Customers shall be able to see these rates when making a purchase decision.
-### 1.1.7. Shopping Cart 
-* **1.1.7.1** Customers shall be able to add products to their shopping carts to order.
-* **1.1.7.2** Customers shall be able to edit their shopping carts.
-* **1.1.7.3** Customers shall be able to view their shopping carts.
-* **1.1.7.4** Customers shall be able to add and remove products from their shopping carts.
-### 1.1.8. List of Favorite Products
-* **1.1.8.1** Customers shall be able to create a list of products they would like to keep an eye on.
-* **1.1.8.2** Lists shall be private for each user.
-* **1.1.8.3** Customers shall be able to create their lists.
-* **1.1.8.4** Customers shall be able to delete their lists.
-* **1.1.8.5** Customers shall be able to name their lists.
-* **1.1.8.6** Customers shall be able to edit their lists.
-### 1.1.9. Adding a Product  
-* **1.1.9.1.** Only vendors shall add a product.  
-* **1.1.9.2.** When adding a product vendor shall add the product with according categories which will be checked by the admin as well.  
-* **1.1.9.3.** The added product shall have price and payment options.  
-* **1.1.9.4.** The added product shall have its description and details. 
-* **1.1.9.5.** Vendors shall specify the stock information of the added product.
-### 1.1.10 Communication Between Vendors and Admins
-  * **1.1.10.1.** Vendors shall be able to communicate with admins about a certain product.
-  * **1.1.10.2.** Vendors shall be able to communicate with admins about a certain order.
-### 1.1.11. Direct Messaging Between Customers and Vendors
-* **1.1.11.1.** Customers shall be able to message directly to vendors about their orders.
+### 1.1.5. Admin Profiles
+* **1.1.5.1.**
+* **1.1.5.2.**
+### 1.1.6. Commenting on Products
+* **1.1.6.1.** Customers shall be able to comment on the products they have purchased. 
+* **1.1.6.2.** Customers shall be able to read user comments about products.
+* **1.1.6.3.** Customers should be able to delete/edit an old comment they have committed. 
+### 1.1.7. Rating Products
+* **1.1.7.1.** Customers shall be able to review their products after a transaction has been completed.
+* **1.1.7.2.** Customers shall be able to rate a product with stars.
+* **1.1.7.3.** Customers shall be able to see these rates when making a purchase decision.
+### 1.1.8. Shopping Cart 
+* **1.1.8.1** Customers shall be able to add products to their shopping carts to order.
+* **1.1.8.2** Customers shall be able to edit their shopping carts.
+* **1.1.8.3** Customers shall be able to view their shopping carts.
+* **1.1.8.4** Customers shall be able to add and remove products from their shopping carts.
+### 1.1.9. List of Favorite Products
+* **1.1.9.1** Customers shall be able to create a list of products they would like to keep an eye on.
+* **1.1.9.2** Lists shall be private for each user.
+* **1.1.9.3** Customers shall be able to create their lists.
+* **1.1.9.4** Customers shall be able to delete their lists.
+* **1.1.9.5** Customers shall be able to name their lists.
+* **1.1.9.6** Customers shall be able to edit their lists.
+### 1.1.10. Adding a Product  
+* **1.1.10.1.** Only vendors shall add a product.  
+* **1.1.10.2.** When adding a product vendor shall add the product with according categories which will be checked by the admin as well.  
+* **1.1.10.3.** The added product shall have price and payment options.  
+* **1.1.10.4.** The added product shall have its description and details. 
+* **1.1.10.5.** Vendors shall specify the stock information of the added product.
+### 1.1.11 Communication Between Vendors and Admins
+  * **1.1.11.1.** Vendors shall be able to communicate with admins about a certain product.
+  * **1.1.11.2.** Vendors shall be able to communicate with admins about a certain order.
+### 1.1.12. Direct Messaging Between Customers and Vendors
+* **1.1.12.1.** Customers shall be able to message directly to vendors about their orders.
 ## 1.2 System Requirements
 ### 1.2.1. Search
 * **1.2.1.1.** The system shall support search with category of a product, vendor name or brand name.
