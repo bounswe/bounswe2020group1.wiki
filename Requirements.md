@@ -134,12 +134,12 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **1.2.4.3.** The system shall enable us to add/delete/update product categories and subcategories.
 * **1.2.4.4.** The added product shall have its category.
 * **1.2.4.5.** The system shall support searching for products categorically.
-### 1.2.5. Distinguishability of Products  
-* **1.2.5.1.** Each added product shall have a unique id.  
-* **1.2.5.2.** Two products are considered different if any of the following is different:  
-  * **1.2.5.2.1.** Names of the products  
-  * **1.2.5.2.2.** Vendors of the products  
-  * **1.2.5.2.3.** Categories of the products  
+### 1.2.5. Distinguishability of Products    
+* **1.2.5.1.** Two products are considered different if any of the following is different:  
+  * **1.2.5.1.1.** Names of the products  
+  * **1.2.5.1.2.** Vendors of the products  
+  * **1.2.5.1.3.** Categories of the products  
+* **1.2.5.2.** Each product that is considered different by the criteria mentioned in requirement 1.2.5.1 shall be given a unique ID by the system.
 ### 1.2.6. E-Mail Verification
 * **1.2.6.1.** For registration, an e-mail shall be valid and unique for each user.
 * **1.2.6.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
