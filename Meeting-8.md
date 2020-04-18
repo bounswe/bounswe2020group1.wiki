@@ -1,6 +1,6 @@
 ## Meeting 8 Notes
 
-**Date & Time**: 17.04.2020 / 14.00-15.00
+**Date & Time**: 18.04.2020 / 14.00-15.00
 
 **Location**: On Zoom
 
@@ -15,7 +15,7 @@ No|Name|Present|
 5 | Murat Ekici |:heavy_check_mark:|
 6 | Buse Kabakoğlu|:heavy_check_mark:|
 7 | Ufuk Karagöz|:heavy_check_mark:|
-8 | Onur Kılıçoğlu |:heavy_check_mark:|
+8 | Onur Kılıçoğlu (Notetaker)|:heavy_check_mark:|
 9 | Barış Mutlu|:heavy_check_mark:|
 10 | Asena Karolin Özdemir|:heavy_check_mark:|
 11| Mehmet Çelimli|:heavy_check_mark:|
