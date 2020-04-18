@@ -15,6 +15,7 @@
 * [Meeting 5 (11.03.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-5)
 * [Meeting 6 (01.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-6)
 * [Meeting 7 (15.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-7)
+* [Meeting 8 (18.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-8)
 ### 🗒 Customer Meeting Notes
 * [Customer Meeting 1 (24.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Customer-Meeting-1)
 ### 🤝 Team Members
