@@ -42,3 +42,4 @@ NO |WHO                     | TASK                                              
 3| Murat Ekici  | Editing requirements |07.04.2020|
 4| Yağız Can Çolak, Asena Karolin Özdemir, Ufuk Karagöz | Use Case diagrams revising| 08.04.2020|
 5| Mehmet Çelimli, Murat Ekici, Buse Kabakoğlu, Barış Alhan, Ali Batır, Onur Kılıçoğlu, Barış Mutlu, Ömer Ak | Class/Sequence diagrams revising | 08.04.2020|
+6| Buse Kabakoğlu, Ufuk Karagöz | Editing nonfunctional requirements and categories | 07.04.2020|
