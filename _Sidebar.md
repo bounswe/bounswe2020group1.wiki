@@ -8,6 +8,8 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group1/wiki/Project-Plan)
+* [RAM](https://github.com/bounswe/bounswe2020group1/wiki/Responsibility-Assignment-Matrix)
+
 ### 🗒 Meeting Notes
 * [Meeting 1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
 * [Meeting 2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
