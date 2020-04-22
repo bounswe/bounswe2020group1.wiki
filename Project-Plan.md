@@ -2,6 +2,7 @@ We are still trying to figure out how to export proper images of our Project Pla
 
 Note: The missing pages are left out intentionally, those pages were blank.
 
+[Download Project Plan](https://github.com/bounswe/bounswe2020group1/blob/master/GanttChart.pod?raw=true).
 ![](https://i.hizliresim.com/tmTG52.jpg)
 ![](https://i.hizliresim.com/GT3nGi.jpg)
 ![](https://i.hizliresim.com/r2qguw.jpg)
