@@ -19,8 +19,10 @@
 # **Direct Messaging Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/directMessaging.png)
 # **Cancel a Product Sequence Diagram**
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Cancel_a_product(1).png)
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Cancel_a_product(2).png)
 # **Comment a Product Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Comment_a_product%20(2).png)
 # **Filtering by Brand of Product Sequence Diagram**
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Filtering%20(1).png)
+# **Delete a Product Sequence Diagram**
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Sequence%20Diagram%20Images/Delete_a_product.png)
