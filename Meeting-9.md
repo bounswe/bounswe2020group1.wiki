@@ -41,9 +41,13 @@ All tasks are due 23.55 on the day mentioned unless specified.
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
 1| Barış Alhan, Onur Kılıçoğlu, Ufuk Karagöz, Murat Ekici | Reviewing and fixing the Project Plan according to the feedback | 03.05.2020|
-2| Buse Kabakoğlu, Asena Karolin Özdemir, Mehmet Çelimli, Yağız Can Çolak, Ömer Ak | Create the Milestone 1 Report | 04.05.2020 |
-3| Mehmet Çelimli| Finalize and submit the Milestone Report 1| 04.05.2020 |
-4| Ali Batır | Review of the wiki page and the issues | 04.05.2020 |
-6| Barış Mutlu | Create Amazon AWS EC2 instance | 04.05.2020 |
-7| Everyone | Create personal effort summary for Milestone 1 Report | 03.05.2020 | 
-5| Everyone | Research for RESTful APIs | 04.05.2020 |
+2| Buse Kabakoğlu| Executive Summary - Milestone 1 Report | 03.05.2020 |
+3| Asena Karolin Özdemir| List and status of deliverables - Milestone 1 Report | 03.05.2020 |
+4| Mehmet Çelimli| Evaluation of the status - Milestone 1 Report | 03.05.2020 |
+5| Yağız Can Çolak| Evaluation of tools and processes - Milestone 1 Report | 03.05.2020 |
+6|  Ömer Ak | Summary of work done by each team member - Milestone 1 Report | 03.05.2020 |
+7| Mehmet Çelimli| Finalize and submit the Milestone Report 1| 04.05.2020 |
+8| Ali Batır | Review of the wiki page and the issues | 03.05.2020 |
+9| Barış Mutlu | Create Amazon AWS EC2 instance | 04.05.2020 |
+10| Everyone | Create personal effort summary for Milestone 1 Report | 03.05.2020 | 
+11|  Everyone | Research for RESTful APIs | 04.05.2020 |
