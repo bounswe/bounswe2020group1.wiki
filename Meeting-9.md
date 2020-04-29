@@ -43,7 +43,7 @@ NO |WHO                     | TASK                                              
 1| Barış Alhan, Onur Kılıçoğlu, Ufuk Karagöz, Murat Ekici | Reviewing and fixing the Project Plan according to the feedback | 03.05.2020|
 2| Buse Kabakoğlu| Executive Summary - Milestone 1 Report | 03.05.2020 |
 3| Asena Karolin Özdemir| List and status of deliverables - Milestone 1 Report | 03.05.2020 |
-4| Mehmet Çelimli| Evaluation of the status - Milestone 1 Report | 03.05.2020 |
+4| Mehmet Çelimli| Evaluation  status of deliverables and its impact - Milestone 1 Report | 03.05.2020 |
 5| Yağız Can Çolak| Evaluation of tools and processes - Milestone 1 Report | 03.05.2020 |
 6|  Ömer Ak | Summary of work done by each team member - Milestone 1 Report | 03.05.2020 |
 7| Mehmet Çelimli| Finalize and submit the Milestone Report 1| 04.05.2020 |
