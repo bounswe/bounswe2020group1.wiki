@@ -1,10 +1,10 @@
-**MEETING NOTES 1**
+## Meeting 1 Notes
 
-**Date & Time:** 13.02.2020 / 17.00 – 18.00
+**Date & Time**: 13.02.2020 / 17.00-18.00
 
-**Location:** CMPE STUDENT LOUNGE
+**Location**: BM Lounge
 
-**PARTICIPANTS**
+## Participants:
 
 No|Name|Present|
 --|----|-------|
@@ -17,25 +17,23 @@ No|Name|Present|
 7 | Ufuk Karagöz|:heavy_check_mark:|
 8 | Onur Kılıçoğlu|:heavy_check_mark:|
 9 | Barış Mutlu|:heavy_check_mark:|
-10 | Asena Karolin Özdemir (Meeting notes are written by Asena today)|:heavy_check_mark:|
-11| Mehmet Çelimli| |
+10 | Asena Karolin Özdemir (Notetaker)|:heavy_check_mark:|
+11| Mehmet Çelimli|➖|
 
-**AGENDA**
+## Agenda
 1. Meet with the group and introduce ourselves.
 2. Assign Action Items to the members in order to complete this week’s assignment.
 3. Determine a time and place to meet every week.
 4. Decide what channel to use for communication.
 
-**NOTES**
+## Notes
 1. The communication will take place in Slack.
 2. A different person will be taking notes every week.
 3. The person who is taking notes will create the issues that include everybody.
 4. Other issues will be created by those who are responsible for the task.
 
-**ACTION ITEMS**
-
-
-All deadlines are at 23.59 unless a different deadline time is spesified in the action item.
+## Action Items
+All tasks are due 23.59 on the day mentioned unless specified.
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
