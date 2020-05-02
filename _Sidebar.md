@@ -1,27 +1,25 @@
 ### 🏠 [Home](https://github.com/bounswe/bounswe2020group1/wiki)
-### 📄 Assignments
-* [Favorite Repositories](https://github.com/bounswe/bounswe2020group1/wiki/Favorite-Repositories)
+### 💻 Project
 * [Requirements](https://github.com/bounswe/bounswe2020group1/wiki/Requirements)
 * [Requirements Questions](https://github.com/bounswe/bounswe2020group1/wiki/RequirementsQuestions)
-* [User Scenarios and Mock-ups](https://github.com/bounswe/bounswe2020group1/wiki/User-Scenarios-and-Mock-ups)
+* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2020group1/wiki/User-Scenarios-and-Mock-ups)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Class-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group1/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group1/wiki/Responsibility-Assignment-Matrix)
 
-### 🗒 Meeting Notes
-* [Meeting 1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
-* [Meeting 2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
-* [Meeting 3 (27.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-3)
-* [Meeting 4 (04.03.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-4)
-* [Meeting 5 (11.03.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-5)
-* [Meeting 6 (01.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-6)
-* [Meeting 7 (15.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-7)
-* [Meeting 8 (18.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-8)
-* [Meeting 9 (29.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-9)
-### 🗒 Customer Meeting Notes
-* [Customer Meeting 1 (24.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Customer-Meeting-1)
+### 📝 Meeting Notes
+* [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
+* [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
+* [Customer Meeting #1 (24.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Customer-Meeting-1)
+* [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-3)
+* [Meeting #4 (04.03.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-4)
+* [Meeting #5 (11.03.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-5)
+* [Meeting #6 (01.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-6)
+* [Meeting #7 (15.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-7)
+* [Meeting #8 (18.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-8)
+* [Meeting #9 (29.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-9)
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
 * [Asena Karolin Özdemir](https://github.com/bounswe/bounswe2020group1/wiki/Asena-Karolin-%C3%96zdemir)
@@ -34,4 +32,6 @@
 * [Ömer Ak](https://github.com/bounswe/bounswe2020group1/wiki/%C3%96mer-Ak)
 * [Ufuk Karagöz](https://github.com/bounswe/bounswe2020group1/wiki/Ufuk-Karag%C3%B6z)
 * [Yağız Çolak](https://github.com/bounswe/bounswe2020group1/wiki/Ya%C4%9F%C4%B1z-%C3%87olak)
+### 📃 Research
+* [Favorite Repositories](https://github.com/bounswe/bounswe2020group1/wiki/Favorite-Repositories)
 ### ☎️ [Communication Plan](https://github.com/bounswe/bounswe2020group1/wiki/Communication-Plan)
