@@ -1,6 +1,6 @@
 ## Meeting 2 Notes
 
-**Date & Time**: 19.02.2020 19.00-20.35
+**Date & Time**: 19.02.2020 / 19.00-20.35
 
 **Location**: BM Lounge
 
