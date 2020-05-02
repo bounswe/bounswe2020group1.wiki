@@ -10,7 +10,7 @@
 * [RAM](https://github.com/bounswe/bounswe2020group1/wiki/Responsibility-Assignment-Matrix)
 
 ### 📝 Meeting Notes
-* [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1-Notes)
+* [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1)
 * [Meeting #2 (19.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-2)
 * [Customer Meeting #1 (24.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Customer-Meeting-1)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-3)
