@@ -1,6 +1,6 @@
 ## Meeting 3 Notes
 
-**Date & Time**: 27.02.2020 18.00-19.30
+**Date & Time**: 27.02.2020 / 18.00-19.30
 
 **Location**: BM Lounge
 
@@ -13,8 +13,8 @@ No|Name|Present|
 3 | Ali Batır|:heavy_check_mark:|
 4 | Yağız Can Çolak|:heavy_check_mark:|
 5 | Murat Ekici|:heavy_check_mark:|
-6 | Buse Kabakoğlu (Meeting notes are written by Buse today)|:heavy_check_mark:|
-7 | Ufuk Karagöz
+6 | Buse Kabakoğlu (Notetaker)|:heavy_check_mark:|
+7 | Ufuk Karagöz|➖|
 8 | Onur Kılıçoğlu|:heavy_check_mark:|
 9 | Barış Mutlu|:heavy_check_mark:|
 10 | Asena Karolin Özdemir|:heavy_check_mark:|
