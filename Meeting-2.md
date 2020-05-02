@@ -15,7 +15,7 @@ No|Name|Present|
 5 | Murat Ekici (Joined via Hangouts)|:heavy_check_mark:|
 6 | Buse Kabakoğlu|:heavy_check_mark:|
 7 | Ufuk Karagöz|:heavy_check_mark:|
-8 | Onur Kılıçoğlu (Meeting notes are written by Onur today)|:heavy_check_mark:|
+8 | Onur Kılıçoğlu (Notetaker)|:heavy_check_mark:|
 9 | Barış Mutlu|:heavy_check_mark:|
 10 | Asena Karolin Özdemir|:heavy_check_mark:|
 11| Mehmet Çelimli|:heavy_check_mark:|
