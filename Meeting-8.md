@@ -9,7 +9,7 @@
 No|Name|Present|
 --|----|-------|
 1 | Ömer Ak|Late|
-2 | Barış Alhan||
+2 | Barış Alhan|➖|
 3 | Ali Batır|:heavy_check_mark:|
 4 | Yağız Can Çolak|:heavy_check_mark:|
 5 | Murat Ekici |:heavy_check_mark:|
