@@ -100,7 +100,8 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.1.5.2.** Admin should verify products though non-verified products are open to sales.
 * **1.1.5.3.** Admin shall be able to ban any registered user from the platform.
 * **1.1.5.4.** Admin shall be able to manage tags on a product.
-* **1.1.5.4.** Admin shall be able to delete a comment.
+* **1.1.5.5.** Admin shall be able to delete a comment.
+* **1.1.5.6.** Admin shall be able to remove a product.
 ### 1.1.6. Commenting on Products
 * **1.1.6.1.** Customers shall be able to comment on the products they have purchased. 
 * **1.1.6.2.** Customers shall be able to read user comments about products.
