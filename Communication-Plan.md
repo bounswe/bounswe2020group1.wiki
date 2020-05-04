@@ -22,7 +22,7 @@ It will be used as official inquires are needed.
 
 | Where     | Who           | Why                                               | When        |
 |-----------|---------------|---------------------------------------------------|-------------|
-| Zoom | Everybody     | Weekly meetings                                   | Wednesdays 19.00-21.00  |
+| BM Lounge/Zoom | Everybody     | Weekly meetings                                   | Wednesdays 19.00-21.00  |
 | WhatsApp  | Everybody     | Emergency Communication Channel                   | Always      |
 | Slack     | Everybody     | Regular Communication Channel                     | Always      |
 | GitHub    | Everybody     | Public Discussion, Issues and Project Details     | Always      |
