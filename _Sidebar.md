@@ -20,6 +20,7 @@
 * [Meeting #7 (15.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-7)
 * [Meeting #8 (18.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-8)
 * [Meeting #9 (29.04.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-9)
+* [Meeting #9 (06.05.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-10)
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
 * [Asena Karolin Özdemir](https://github.com/bounswe/bounswe2020group1/wiki/Asena-Karolin-%C3%96zdemir)
