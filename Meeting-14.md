@@ -18,7 +18,7 @@ No|Name|Present|
 8 | Onur Kılıçoğlu |:heavy_check_mark:|
 9 | Barış Mutlu |:heavy_check_mark:|
 10 | Asena Karolin Özdemir |:heavy_check_mark:|
-11| Mehmet Çelimli|:heavy_check_mark:|
+11| Mehmet Çelimli (Notetaker)|:heavy_check_mark:|
 
 
 ## Agenda
