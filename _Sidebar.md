@@ -11,6 +11,7 @@
 * **Milestones**
     * [Milestone 1 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/M1-Group1.pdf.pdf)
     * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/M2-Group1.pdf)
+* [Practice App](https://github.com/bounswe/bounswe2020group1/wiki/Practice-App)
 
 ### 📝 Meeting Notes
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-1)
