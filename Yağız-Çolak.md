@@ -13,6 +13,6 @@
 
 **Contact**
 
-[Github](https://github.com/Tulkas14)
+[Github](https://github.com/yagizcolak)
 
 **E-Mail:** yagizcolak98@gmail.com
