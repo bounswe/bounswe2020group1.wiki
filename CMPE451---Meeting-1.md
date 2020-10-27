@@ -27,7 +27,12 @@ No|Name|Present|
 1. Discussion about which technology (framework, programming language etc.) to use for the implementation of the project.
 2. Reviewing requirements and making necessary changes.
 3. Assigning the tasks to group members.
-4. The draft placement of the members are as follows:
+
+
+## Notes
+1. The regular meeting of the group will be on tuesdays at 17.00 via Zoom.
+2. A new slack channel will be opened to which every member will write an update about their progress until 23.59 on saturdays. This will enable us to check if all tasks of the week are done. Reminding the group members of writing updates is Eray Sezgin's resposibility.
+3. The draft placement of the members are as follows:
 
 BACKEND | ANDROID | FRONTEND |
 --------|----------|---------|
@@ -35,11 +40,6 @@ Murat Ekici | Buse Kabakoğlu | Yağız Çolak|
 Onur Kılıçoğlu | Barış Mutlu | Mehmet Çelimli|
 Eray Sezgin | Ali Batır | Asena Karolin Özdemir|
 Ömer Ak | Baran Deniz Korkmaz| Barış Alhan|
-
-
-## Notes
-1. The regular meeting of the group will be on tuesdays at 17.00 via Zoom.
-2. A new slack channel will be opened to which every member will write an update about their progress until 23.59 on saturdays. This will enable us to check if all tasks of the week are done. Reminding the group members of writing updates is Eray Sezgin's resposibility.
 
 
 ## Action Items
