@@ -9,7 +9,7 @@ Senior Computer Engineering Student at Boğaziçi University
 * TensorFlow
 * CUDA
 
-### Interests
+### Fields of Interest
 ***
 * Machine Learning
 * Parallel Processing
