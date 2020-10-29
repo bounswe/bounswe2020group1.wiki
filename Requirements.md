@@ -86,18 +86,18 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.3.4.** Guests shall be able to discover categories.
 ### 1.1.4. Registered Users
 #### 1.1.4.1. Common Features
-  * **1.1.4.1.1** Users shall provide a set of information according to account type.   
-  * **1.1.4.1.2** Users should be able to edit their information.
-  * **1.1.4.1.3** Users shall be able to reset their password by using email authentication.
+  * **1.1.4.1.1.** Users shall provide a set of information according to account type.   
+  * **1.1.4.1.2.** Users should be able to edit their information.
+  * **1.1.4.1.3.** Users shall be able to reset their password by using email authentication.
 #### 1.1.4.2. Vendor Profile
-  * **1.1.4.2.1** Vendors shall have a rating voted by customers.
-  * **1.1.4.2.2** In vendor profiles, one shall be able to see products of that vendor.
+  * **1.1.4.2.1.** Vendors shall have a rating voted by customers.
+  * **1.1.4.2.2.** In vendor profiles, one shall be able to see products of that vendor.
 #### 1.1.4.3. Admin Profile
-  * **1.1.4.3.1** Admin shall verify products though non-verified products are open to sales.
-  * **1.1.4.3.2** Admin shall be able to ban any registered user from the platform.
-  * **1.1.4.3.3** Admin shall be able to manage tags on a product.
-  * **1.1.4.3.4** Admin shall be able to delete a comment.
-  * **1.1.4.3.5** Admin shall be able to remove a product.
+  * **1.1.4.3.1.** Admin shall verify products though non-verified products are open to sales.
+  * **1.1.4.3.2.** Admin shall be able to ban any registered user from the platform.
+  * **1.1.4.3.3.** Admin shall be able to manage tags on a product.
+  * **1.1.4.3.4.** Admin shall be able to delete a comment.
+  * **1.1.4.3.5.** Admin shall be able to remove a product.
 ### 1.1.5. Commenting on & Rating Products
   * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
   * **1.1.5.2.** Customers shall be able to read user comments about products.
@@ -106,20 +106,20 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.5.5.** Customers shall be able to rate a product from 1  to 5.
   * **1.1.5.6.** Customers shall be able to see these rates when making a purchase decision.
 ### 1.1.6. Shopping Cart 
-* **1.1.6.1** Customers shall be able to add products to their shopping carts to order.
-* **1.1.6.2** Customers shall be able to edit their shopping carts.
-* **1.1.6.3** Customers shall be able to view their shopping carts.
-* **1.1.6.4** Customers shall be able to add and remove products from their shopping carts.
+* **1.1.6.1.** Customers shall be able to add products to their shopping carts to order.
+* **1.1.6.2.** Customers shall be able to edit their shopping carts.
+* **1.1.6.3.** Customers shall be able to view their shopping carts.
+* **1.1.6.4.** Customers shall be able to add and remove products from their shopping carts.
 ### 1.1.7. List of Favorite Products
-* **1.1.7.1** Customers shall be able to create a list of products they would like to keep an eye on.
-* **1.1.7.2** Lists shall be private for each user.
-* **1.1.7.3** Customers shall be able to create their lists.
-* **1.1.7.4** Customers shall be able to delete their lists.
-* **1.1.7.5** Customers shall be able to name their lists.
-* **1.1.7.6** Customers shall be able to edit their lists.
+* **1.1.7.1.** Customers shall be able to create a list of products they would like to keep an eye on.
+* **1.1.7.2.** Lists shall be private for each user.
+* **1.1.7.3.** Customers shall be able to create their lists.
+* **1.1.7.4.** Customers shall be able to delete their lists.
+* **1.1.7.5.** Customers shall be able to name their lists.
+* **1.1.7.6.** Customers shall be able to edit their lists.
 ### 1.1.8 Setting A Notification for A Product
-* **1.1.8.1** Customers shall be able to set an alarm for price changes of a specific product.
-* **1.1.8.2** Customers shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
+* **1.1.8.1.** Customers shall be able to set an alarm for price changes of a specific product.
+* **1.1.8.2.** Customers shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
 ### 1.1.9. Adding a Product  
 * **1.1.9.1.** Only vendors shall add a product.  
 * **1.1.9.2.** When adding a product, vendor shall select a category for the product.
@@ -164,12 +164,12 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.6.1.** For registration, an e-mail shall be valid and unique for each user.
 * **1.2.6.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.2.7. Order Page
-* **1.2.7.1** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
-* **1.2.7.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
-* **1.2.7.3** The system shall enable customers to cancel their active orders.
-* **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage.
-* **1.2.7.5** The system shall enable customers to return their delivered orders.
-* **1.2.7.6** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
+* **1.2.7.1.** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
+* **1.2.7.2.** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
+* **1.2.7.3.** The system shall enable customers to cancel their active orders.
+* **1.2.7.4.** The system shall enable vendors to cancel their orders during the processing stage.
+* **1.2.7.5.** The system shall enable customers to return their delivered orders.
+* **1.2.7.6.** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
 * **1.2.8.2.** The system shall send a notification to the vendor when the vendor sold a product.
@@ -211,5 +211,3 @@ unique email and a password to the system and who is able to login with the uniq
 * **2.4.2.** The system shall follow the standards of Wide Web Consortium.
 * **2.4.3.** Personal data shall be processed in a manner that ensures GDPR and KVKK requirements.
 * **2.4.4.** The system shall seek, consent to use personal data in research.
-
-
