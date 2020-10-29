@@ -68,11 +68,11 @@ unique email and a password to the system and who is able to login with the uniq
 # 1. Functional Requirements
 ## 1.1. User Requirements
 ### 1.1.1. Sign Up
-  * **1.1.1.1.** Users shall register to the system by providing an email and a username via creating a password.
-  * **1.1.1.2.** Users should register to the system using their Google account.
-  * **1.1.1.3.** Users shall provide information about whether they are a vendor or a customer while making registration.
-  * **1.1.1.4.** Users shall provide a unique email address to register.  
-  * **1.1.1.5.** A verification email shall be sent to the provided email address to complete the registration for both user types. 
+  * **1.1.1.1.** Registered Users shall register to the system by providing an email and a username via creating a password.
+  * **1.1.1.2.** Registered Users should register to the system using their Google account.
+  * **1.1.1.3.** Registered Users shall provide information about whether they are a vendor or a customer while making registration.
+  * **1.1.1.4.** Registered Users shall provide a unique email address to register.  
+  * **1.1.1.5.** A verification email shall be sent to the provided email address to complete the registration for both vendors and customers. 
   * **1.1.1.6.** Vendor users additionally shall provide:
     * **1.1.1.6.1.** their IBAN to the system.
     * **1.1.1.6.2.** the location of their store through Google Maps in registration.
@@ -86,31 +86,29 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
   * **1.1.3.3.** Guests shall be able to read user comments about products.
   * **1.1.3.4.** Guests shall be able to discover categories.
-### 1.1.4. User Profiles
-  * **1.1.4.1.** Users shall provide a set of information according to account type.   
-  * **1.1.4.2.** Users should be able to edit their information using authentication.
-  * **1.1.4.3.** Using profile pages, one shall be able to see the corresponding user's comments.
-  * **1.1.4.4.** In vendor user profiles, one shall be able to see products of that vendor.
-  * **1.1.4.5.** Each vendor shall have a rating voted by customers.
-  * **1.1.4.6.** Customers shall have a shopping cart where they can add items they want to buy.
-  * **1.1.4.7.** Vendors shall be able to see the products that they put on the website.
-  * **1.1.4.8.** All users shall be able to discover catagories. 
-### 1.1.5. Admin Profiles
-* **1.1.5.1.** Admin should verify vendor, only verified vendors are able to conclude sales.
-* **1.1.5.2.** Admin should verify products though non-verified products are open to sales.
-* **1.1.5.3.** Admin shall be able to ban any registered user from the platform.
-* **1.1.5.4.** Admin shall be able to manage tags on a product.
-* **1.1.5.5.** Admin shall be able to delete a comment.
-* **1.1.5.6.** Admin shall be able to remove a product.
-### 1.1.6. Commenting on Products
-* **1.1.6.1.** Customers shall be able to comment on the products they have purchased. 
-* **1.1.6.2.** Customers shall be able to read user comments about products.
-* **1.1.6.3.** Customers should be able to delete/edit an old comment they have committed. 
-### 1.1.7. Rating Products
-* **1.1.7.1.** Customers shall be able to review their products after a transaction has been completed.
-* **1.1.7.2.** Customers shall be able to rate a product with stars.
-* **1.1.7.3.** Customers shall be able to see these rates when making a purchase decision.
-### 1.1.8. Shopping Cart 
+### 1.1.4. Registered Users
+#### 1.1.4.1. Common Features
+  * **1.1.4.1.1** Users shall provide a set of information according to account type.   
+  * **1.1.4.1.2** Users should be able to edit their information.
+  * **1.1.4.1.3** Users shall be able to reset their password by using email authentication.
+#### 1.1.4.2. Vendor Profile
+  * **1.1.4.2.1** Vendors shall have a rating voted by customers.
+  * **1.1.4.2.2** In vendor profiles, one shall be able to see products of that vendor.
+#### 1.1.4.3. Admin Profile
+  * **1.1.4.1.** Admin should verify vendor, only verified vendors are able to conclude sales.
+  * **1.1.4.2.** Admin should verify products though non-verified products are open to sales.
+  * **1.1.4.3.** Admin shall be able to ban any registered user from the platform.
+  * **1.1.4.4.** Admin shall be able to manage tags on a product.
+  * **1.1.4.5.** Admin shall be able to delete a comment.
+  * **1.1.4.6.** Admin shall be able to remove a product.
+### 1.1.5. Commenting on & Rating Products
+  * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
+  * **1.1.5.2.** Customers shall be able to read user comments about products.
+  * **1.1.5.3.** Customers should be able to delete/edit an old comment they have committed. 
+  * **1.1.5.4.** Customers shall be able to review their products after a transaction has been completed.
+  * **1.1.5.5.** Customers shall be able to rate a product from 1  to 5.
+  * **1.1.5.6.** Customers shall be able to see these rates when making a purchase decision.
+### 1.1.6. Shopping Cart 
 * **1.1.8.1** Customers shall be able to add products to their shopping carts to order.
 * **1.1.8.2** Customers shall be able to edit their shopping carts.
 * **1.1.8.3** Customers shall be able to view their shopping carts.
