@@ -121,9 +121,9 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.1.8.1.** Customers shall be able to set an alarm for price changes of a specific product.
 * **1.1.8.2.** Customers shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
 ### 1.1.9. Adding a Product  
-* **1.1.9.1.** Only vendors shall add a product.  
+* **1.1.9.1.** Only vendors shall be able to add a product.  
 * **1.1.9.2.** When adding a product, vendor shall select a category for the product.
-* **1.1.9.3.** The added product shall have price.  
+* **1.1.9.3.** The added product shall have a price.  
 * **1.1.9.4.** The added product shall have its description and details.
 * **1.1.9.5.** Vendors shall specify the stock information of the added product.
 ### 1.1.10 Messaging Between Registered Users
@@ -151,7 +151,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.2.3.1.4.** Rating
   * **1.2.3.1.5.** Number of comments  
 ### 1.2.4. Categories
-* **1.2.4.1.** The admin users shall be able to manage (add/delete/update) product categories and subcategories.
+* **1.2.4.1.** The admin users shall be able to manage (add/delete/update) product categories.
 * **1.2.4.2.** The added product shall have a category.
 * **1.2.4.3.** The system shall support searching for products categorically.
 ### 1.2.5. Distinguishability of Products    
