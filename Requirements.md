@@ -98,6 +98,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.4.3.3.** Admin shall be able to manage tags on a product.
   * **1.1.4.3.4.** Admin shall be able to delete a comment.
   * **1.1.4.3.5.** Admin shall be able to remove a product.
+  * **1.1.4.3.6.** Admin shall be able to accept/reject cancellation requests coming from vendors.
 ### 1.1.5. Commenting on & Rating Products
   * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
   * **1.1.5.2.** Customers shall be able to read user comments about products.
@@ -167,7 +168,7 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.7.1.** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
 * **1.2.7.2.** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3.** The system shall enable customers to cancel their active orders.
-* **1.2.7.4.** The system shall enable vendors to cancel their orders during the processing stage.
+* **1.2.7.4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage.
 * **1.2.7.5.** The system shall enable customers to return their delivered orders.
 * **1.2.7.6.** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
