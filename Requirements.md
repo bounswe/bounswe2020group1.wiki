@@ -78,7 +78,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.2.1.** Already registered users shall be able to sign in with their email and password.
   * **1.1.2.2.** Already registered users should be able to sign in via Google account.
   * **1.1.2.3.** Users should be able to reset their passwords in case they forget it.
-  * **1.1.2.3.** The resetting process should be started by sending an email to the address provided.
+  * **1.1.2.4.** The resetting process should be started by sending an email to the address provided.
 ### 1.1.3. Guest Users
   * **1.1.3.1.** Guests shall be able to search for products
   * **1.1.3.2.** Guests shall be able to view the price of a product, but shall not be able to add them to their lists or carts.
@@ -93,11 +93,11 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.4.2.1** Vendors shall have a rating voted by customers.
   * **1.1.4.2.2** In vendor profiles, one shall be able to see products of that vendor.
 #### 1.1.4.3. Admin Profile
-  * **1.1.4.1.** Admin shall verify products though non-verified products are open to sales.
-  * **1.1.4.2.** Admin shall be able to ban any registered user from the platform.
-  * **1.1.4.3.** Admin shall be able to manage tags on a product.
-  * **1.1.4.4.** Admin shall be able to delete a comment.
-  * **1.1.4.5.** Admin shall be able to remove a product.
+  * **1.1.4.3.1** Admin shall verify products though non-verified products are open to sales.
+  * **1.1.4.3.2** Admin shall be able to ban any registered user from the platform.
+  * **1.1.4.3.3** Admin shall be able to manage tags on a product.
+  * **1.1.4.3.4** Admin shall be able to delete a comment.
+  * **1.1.4.3.5** Admin shall be able to remove a product.
 ### 1.1.5. Commenting on & Rating Products
   * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
   * **1.1.5.2.** Customers shall be able to read user comments about products.
