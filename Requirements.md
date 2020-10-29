@@ -93,12 +93,11 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.4.2.1** Vendors shall have a rating voted by customers.
   * **1.1.4.2.2** In vendor profiles, one shall be able to see products of that vendor.
 #### 1.1.4.3. Admin Profile
-  * **1.1.4.1.** Admin should verify vendor, only verified vendors are able to conclude sales.
-  * **1.1.4.2.** Admin should verify products though non-verified products are open to sales.
-  * **1.1.4.3.** Admin shall be able to ban any registered user from the platform.
-  * **1.1.4.4.** Admin shall be able to manage tags on a product.
-  * **1.1.4.5.** Admin shall be able to delete a comment.
-  * **1.1.4.6.** Admin shall be able to remove a product.
+  * **1.1.4.1.** Admin shall verify products though non-verified products are open to sales.
+  * **1.1.4.2.** Admin shall be able to ban any registered user from the platform.
+  * **1.1.4.3.** Admin shall be able to manage tags on a product.
+  * **1.1.4.4.** Admin shall be able to delete a comment.
+  * **1.1.4.5.** Admin shall be able to remove a product.
 ### 1.1.5. Commenting on & Rating Products
   * **1.1.5.1.** Customers shall be able to comment on the products they have purchased. 
   * **1.1.5.2.** Customers shall be able to read user comments about products.
@@ -118,44 +117,45 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.1.7.4** Customers shall be able to delete their lists.
 * **1.1.7.5** Customers shall be able to name their lists.
 * **1.1.7.6** Customers shall be able to edit their lists.
-### 1.1.10. Adding a Product  
-* **1.1.10.1.** Only vendors shall add a product.  
-* **1.1.10.2.** When adding a product vendor shall add the product with according categories which will be checked by the admin as well.  
-* **1.1.10.3.** The added product shall have price and payment options.  
-* **1.1.10.4.** The added product shall have its description and details. 
-* **1.1.10.5.** Vendors shall specify the stock information of the added product.
-### 1.1.11 Communication Between Vendors and Admins
-  * **1.1.11.1.** Vendors shall be able to communicate with admins about a certain product.
-  * **1.1.11.2.** Vendors shall be able to communicate with admins about a certain order.
-### 1.1.12. Direct Messaging Between Customers and Vendors
-* **1.1.12.1.** Customers shall be able to message directly to vendors about their orders.
+### 1.1.8 Setting A Notification for A Product
+* **1.1.8.1** Customers shall be able to set an alarm for price changes of a specific product.
+* **1.1.8.2** Customers shall be able to set an alarm for a certain price, and choose to be notified if the price of the product goes below the chosen price.
+### 1.1.9. Adding a Product  
+* **1.1.9.1.** Only vendors shall add a product.  
+* **1.1.9.2.** When adding a product, vendor shall select a category for the product.
+* **1.1.9.3.** The added product shall have price.  
+* **1.1.9.4.** The added product shall have its description and details.
+* **1.1.9.5.** Vendors shall specify the stock information of the added product.
+### 1.1.10 Messaging Between Registered Users
+  * **1.1.11.1.** Vendors shall be able to message directly to admins about a certain product.
+  * **1.1.11.2.** Vendors shall be able to communicate with admins about a certain order.  
+  * **1.1.11.3.** Customers shall be able to message directly to vendors about their orders.
 ## 1.2 System Requirements
 ### 1.2.1. Search
-* **1.2.1.1.** The system shall support search with category of a product, vendor name or brand name.
-* **1.2.1.2.** The system shall provide searching for products, categories, and vendors.
-* **1.2.1.3.** The system shall support a search functionality that considers all the information available in product pages and vendor profiles.
+* **1.2.1.1.** The system shall provide searching for products and vendors.
+* **1.2.1.2.** The system shall support search with the id, name, category, vendor name or brand name of the product.
+* **1.2.1.3.** The system shall support search with the id, name or location of the vendor.
 * **1.2.2.4.** The system shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
-* **1.2.2.5.** The system shall sort products in search results by the rating of products.(see 1.5)
 ### 1.2.2. Filtering
-* **1.2.2.1.** The system shall provide filtering for the searched products based on:  
-  * **1.2.2.1.1.** Average customer review of the product  
+* **1.2.2.1.** The system shall provide filtering for the searched products based on: 
+  * **1.2.2.1.1.** Rating of the product  
   * **1.2.2.1.2.** Price range of the product  
   * **1.2.2.1.3.** Vendor of the product  
   * **1.2.2.1.4.** Brand of the product
+  * **1.2.2.1.5.** Category of the product
 ### 1.2.3. Sorting
 * **1.2.3.1.** The system shall provide sorting the searched products based on:  
   * **1.2.3.1.1.** Bestsellers  
   * **1.2.3.1.2.** Newest arrivals  
   * **1.2.3.1.3.** Prices  
-  * **1.2.3.1.4.** Average customer reviews (Rating)  
+  * **1.2.3.1.4.** Rating
   * **1.2.3.1.5.** Number of comments  
 ### 1.2.4. Categories
-* **1.2.4.1.** The system shall put products with similar features to the same category.
-* **1.2.4.2.** The admin users shall be able to manage (add/delete/update) product categories and subcategories.
-* **1.2.4.3.** The added product shall have its category.
-* **1.2.4.4.** The system shall support searching for products categorically.
+* **1.2.4.1.** The admin users shall be able to manage (add/delete/update) product categories and subcategories.
+* **1.2.4.2.** The added product shall have a category.
+* **1.2.4.3.** The system shall support searching for products categorically.
 ### 1.2.5. Distinguishability of Products    
-* **1.2.5.1.** Two products are considered different if any of the following is different:  
+* **1.2.5.1.** Two products are considered different if any of the following is different: 
   * **1.2.5.1.1.** Names of the products  
   * **1.2.5.1.2.** Vendors of the products  
   * **1.2.5.1.3.** Categories of the products  
@@ -167,13 +167,13 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.7.1** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
 * **1.2.7.2** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3** The system shall enable customers to cancel their active orders.
-* **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage by providing the reason of cancellation.
+* **1.2.7.4** The system shall enable vendors to cancel their orders during the processing stage.
 * **1.2.7.5** The system shall enable customers to return their delivered orders.
 * **1.2.7.6** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
 * **1.2.8.2.** The system shall send a notification to the vendor when the vendor sold a product.
-* **1.2.8.3.** The system shall enable customers to get notifications for price changes.
+* **1.2.8.3.** The system shall enable customers to get notifications about price changes for products that they already set an alarm for.
 * **1.2.8.4.** The system shall enable customers to set an alarm on the price of a certain product to be notified when the price of the product goes below that price.
 * **1.2.8.5.** The system shall enable customers to get notifications when a vendor cancels an order.
 ### 1.2.9. Recommendation System
