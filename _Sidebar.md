@@ -47,3 +47,6 @@
 ### 📃 Research
 * [Favorite Repositories](https://github.com/bounswe/bounswe2020group1/wiki/Favorite-Repositories)
 ### ☎️ [Communication Plan](https://github.com/bounswe/bounswe2020group1/wiki/Communication-Plan)
+### 💡 Issue Templates
+* [Bug Report Template](https://github.com/bounswe/bounswe2020group1/wiki/Bug-Report-Template)
+* [Pull Request Template](https://github.com/bounswe/bounswe2020group1/wiki/Pull-Request-Template)
