@@ -6,12 +6,10 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
     * [1.1.1. Sign Up](#111-Sign-Up)
     * [1.1.2. Sign In](#112-Sign-In)
     * [1.1.3. Guest Users](#113-Guest-Users)
-    * [1.1.4. User Profiles](#114-User-Profiles)
-    * [1.1.4. Admin Profiles](#115-Admin-Profiles)
-    * [1.1.6. Commenting on Products](#116-Commenting-on-Products)
-    * [1.1.7. Rating Products](#117-Rating-Products)
-    * [1.1.8. Shopping Cart](#118-Shopping-Cart)
-    * [1.1.9. List of Favorite Products](#119-List-of-Favorite-Products)
+    * [1.1.4. Registered Users](#114-Registered-Users)
+    * [1.1.5. Commenting on & Rating Products](#116-Commenting-on-&-Rating-Products)
+    * [1.1.6. Shopping Cart](#118-Shopping-Cart)
+    * [1.1.7. List of Favorite Products](#119-List-of-Favorite-Products)
     * [1.1.10. Adding a Product](#1110-Adding-a-Product)
     * [1.1.11. Communication Between Vendors and Admins](#1111-Communication-Between-Vendors-and-Admins)
     * [1.1.12. Direct Messaging Between Customers and Vendors](#1112-Direct-Messaging-Between-Customers-and-Vendors)
@@ -109,17 +107,17 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.5.5.** Customers shall be able to rate a product from 1  to 5.
   * **1.1.5.6.** Customers shall be able to see these rates when making a purchase decision.
 ### 1.1.6. Shopping Cart 
-* **1.1.8.1** Customers shall be able to add products to their shopping carts to order.
-* **1.1.8.2** Customers shall be able to edit their shopping carts.
-* **1.1.8.3** Customers shall be able to view their shopping carts.
-* **1.1.8.4** Customers shall be able to add and remove products from their shopping carts.
-### 1.1.9. List of Favorite Products
-* **1.1.9.1** Customers shall be able to create a list of products they would like to keep an eye on.
-* **1.1.9.2** Lists shall be private for each user.
-* **1.1.9.3** Customers shall be able to create their lists.
-* **1.1.9.4** Customers shall be able to delete their lists.
-* **1.1.9.5** Customers shall be able to name their lists.
-* **1.1.9.6** Customers shall be able to edit their lists.
+* **1.1.6.1** Customers shall be able to add products to their shopping carts to order.
+* **1.1.6.2** Customers shall be able to edit their shopping carts.
+* **1.1.6.3** Customers shall be able to view their shopping carts.
+* **1.1.6.4** Customers shall be able to add and remove products from their shopping carts.
+### 1.1.7. List of Favorite Products
+* **1.1.7.1** Customers shall be able to create a list of products they would like to keep an eye on.
+* **1.1.7.2** Lists shall be private for each user.
+* **1.1.7.3** Customers shall be able to create their lists.
+* **1.1.7.4** Customers shall be able to delete their lists.
+* **1.1.7.5** Customers shall be able to name their lists.
+* **1.1.7.6** Customers shall be able to edit their lists.
 ### 1.1.10. Adding a Product  
 * **1.1.10.1.** Only vendors shall add a product.  
 * **1.1.10.2.** When adding a product vendor shall add the product with according categories which will be checked by the admin as well.  
