@@ -93,7 +93,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.4.2.1.** Vendors shall have a rating voted by customers.
   * **1.1.4.2.2.** In vendor profiles, one shall be able to see products of that vendor.
 #### 1.1.4.3. Admin Profile
-  * **1.1.4.3.1.** Admin shall verify products though non-verified products are open to sales.
+  * **1.1.4.3.1.** Admin shall verify products as only the verified products are for sale.
   * **1.1.4.3.2.** Admin shall be able to ban any registered user from the platform.
   * **1.1.4.3.3.** Admin shall be able to manage tags on a product.
   * **1.1.4.3.4.** Admin shall be able to delete a comment.
@@ -134,9 +134,10 @@ unique email and a password to the system and who is able to login with the uniq
 ## 1.2 System Requirements
 ### 1.2.1. Search
 * **1.2.1.1.** The system shall provide searching for products and vendors.
-* **1.2.1.2.** The system shall support search with the id, name, category, vendor name or brand name of the product.
-* **1.2.1.3.** The system shall support search with the id, name or location of the vendor.
-* **1.2.2.4.** The system shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
+* **1.2.1.2.** The system shall only list the verified products.
+* **1.2.1.3.** The system shall support search with the id, name, category, vendor name or brand name of the product.
+* **1.2.1.4.** The system shall support search with the id, name or location of the vendor.
+* **1.2.2.5.** The system shall support semantic search based on the context of information, variation of words, synonyms and concept matching.
 ### 1.2.2. Filtering
 * **1.2.2.1.** The system shall provide filtering for the searched products based on: 
   * **1.2.2.1.1.** Rating of the product  
@@ -188,8 +189,8 @@ unique email and a password to the system and who is able to login with the uniq
 	* **1.2.10.3.1.** The system should be able to use the shipping information of the customer stored in the system if customer provided any shipping information to be stored beforehand.
 * **1.2.10.4.** The system shall provide links to the Terms and Conditions and Privacy Policy documents.
 * **1.2.10.5.**  The system shall ask customer to approve the “Terms and Conditions“ and the Privacy Policy.
-* **1.2.10.6.** The system shall ask customer to confirm the order and proceed with the payment. 
-* **1.2.10.7.** The system shall show the status (payment successful, payment failed) of the payment to the customer. 
+* **1.2.10.6.** The system shall ask customer to confirm the order and proceed with the payment.
+* **1.2.10.7.** The system shall show the status (successful, pending, failed) of the payment to the customer.
 # 2. Non-Functional Requirements
 ### 2.1. Availability
 * **2.1.1.** The application shall be available as a native web site in browsers.
