@@ -93,7 +93,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.4.2.1.** Vendors shall have a rating voted by customers.
   * **1.1.4.2.2.** In vendor profiles, one shall be able to see products of that vendor.
 #### 1.1.4.3. Admin Profile
-  * **1.1.4.3.1.** Admin shall verify products as only the verified products are for sale.
+  * **1.1.4.3.1.** Admin shall be able to verify products as only the verified products are for sale.
   * **1.1.4.3.2.** Admin shall be able to ban any registered user from the platform.
   * **1.1.4.3.3.** Admin shall be able to manage tags on a product.
   * **1.1.4.3.4.** Admin shall be able to delete a comment.
