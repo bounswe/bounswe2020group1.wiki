@@ -20,7 +20,7 @@ After running the program file with Pylint you will get a full report.
 Check [How to run Pylint](https://www.mantidproject.org/How_to_run_Pylint) for more running options!
 
 **An Example of the Report**  
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Flaptrinhx.com%2Fusing-pylint-to-write-clean-python-code-403527271%2F&psig=AOvVaw2wxZ6eG2LJ8Ifb1m_t_Lmt&ust=1604231359116000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODTkdbh3uwCFQAAAAAdAAAAABAW)
+<img src="https://cdn-images-1.medium.com/max/1024/1*O4ZQWmrYRZyGm66Tx08hSg.png" width="600" height="200">
 
 * [R]efactor for a “good practice” metric violation
 * [C]onvention for coding standard violation
