@@ -166,7 +166,7 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.6.1.** For registration, an e-mail shall be valid and unique for each user.
 * **1.2.6.2.** For e-mail verification, a link shall be sent to the users' e-mail account. Users shall be able to validate their e-mail addresses by visiting the link.
 ### 1.2.7. Order Page
-* **1.2.7.1.** The system shall enable customers and vendors to see the status of their active(currently not delivered) and delivered orders.
+* **1.2.7.1.** The system shall enable customers and vendors to see the status of their orders.
 * **1.2.7.2.** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3.** The system shall enable customers to cancel their active orders.
 * **1.2.7.4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage.
