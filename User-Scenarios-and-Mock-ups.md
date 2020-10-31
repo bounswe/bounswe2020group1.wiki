@@ -99,26 +99,24 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 ### Preconditions
 * She has already built her company for first-hand products.
 * She signed up via her Google account.
-* She already defined her account as a vendor provide her IBAN and specified the location via Google Maps in registration.
+* She already defined her account as a vendor provided her IBAN and specified the location via Google Maps in registration.
 * She has already sold a couple of products.
 * She has some products added and ready to be sold.
 
 
 
 ### Acceptance Criteria
-**1.** Users should provide information about whether they are a vendor or a customer.(1.1.1.3.)
+**1.** Registered Users shall provide information about whether they are a vendor or a customer while making registration. **(1.1.1.3.)**
 
-**2.** Vendor users also should provide their IBAN number to the system.(1.1.1.4.)
+**2.** Vendor users additionally shall provide: their IBAN and the location of their store through Google Maps in registration. **(1.1.1.6.1. and 1.1.1.6.2.)**
 
-**3.** Vendor users also are expected to specify the location of their store through Google Maps in registration. (1.1.1.5.)
+**3.** A verification email should be sent to the provided email address to complete the registration.(1.1.1.6.)
 
-**4.** A verification email should be sent to the provided email address to complete the registration.(1.1.1.6.)
+**4.** Vendors shall be able to communicate with admins about a certain order. **(1.1.11.2.)**
 
-**5.** Vendors should be able to communicate with admins about a certain order.(1.1.5.2.)
+**5.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage. **(1.2.7.4.)**
 
-**6.** Vendors should be able to cancel their orders during the processing stage.(1.2.12.6)
-
-**7.** Sellers get a notification when they sold a product.(1.2.14.1.)
+**6.** The system shall send a notification to the vendor when the vendor sold a product. **(1.2.8.2.)**
 
 
 ### Actions
@@ -126,12 +124,12 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 ![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page1.PNG)  
 **2.**  Afife clicks to checkout her orders.  
 ![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page2.PNG)  
-**3.**  She realizes that the ordered product is not in the stock right now. And she decided to cancel the order by clicking the cancel button.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%203.PNG)  
+**3.**  She realizes that the ordered product is not in the stock right now. And she decides to request a cancellation of the order by clicking the 'Send Cancelling Request' button.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/3.jpg)  
 **4.**  After she pushed the button a pop-up screen shows up. She writes the reason of the cancellation and clicks "Ok".  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%204.PNG)  
-**5.**  Finally, she sees that the order is cancelled.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page%205.PNG)  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/4.jpg)  
+**5.**  Finally, she sees that the cancellation request for the order is sent.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/5.jpg)  
 
 # Scenario 3 - Make Comment About a Delivered Product
 
