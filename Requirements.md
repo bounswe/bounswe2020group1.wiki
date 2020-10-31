@@ -170,7 +170,7 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.7.2.** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3.** The system shall enable customers to cancel their active orders.
 * **1.2.7.4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage.
-* **1.2.7.5.** The system shall enable customers to return their delivered orders.
+* **1.2.7.5.** The system shall enable customers to return their delivered orders within 14 days.
 * **1.2.7.6.** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
@@ -182,15 +182,16 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.9.1.** The system shall provide product recommendations to users.
 * **1.2.9.2.** Recommendation system shall take information such as but not limited to the search history, the products that are viewed and the products that are bought by the users into consideration for recommendations.
 ### 1.2.10. Payment Page
-* **1.2.10.1.** The system shall enable customer users to complete the purchases of the products in their shopping carts after they fill their payment information.  
-* **1.2.10.2.** The system shall take payment information of the customer to process the payment.
-	* **1.2.10.2.1.** The system should be able to use the payment information of the customer stored in the system if customer provided any payment information to be stored beforehand.
-* **1.2.10.3.** The system shall take shipping information of the customer.
-	* **1.2.10.3.1.** The system should be able to use the shipping information of the customer stored in the system if customer provided any shipping information to be stored beforehand.
-* **1.2.10.4.** The system shall provide links to the Terms and Conditions and Privacy Policy documents.
-* **1.2.10.5.**  The system shall ask customer to approve the “Terms and Conditions“ and the Privacy Policy.
-* **1.2.10.6.** The system shall ask customer to confirm the order and proceed with the payment.
-* **1.2.10.7.** The system shall show the status (successful, pending, failed) of the payment to the customer.
+* **1.2.10.1.** The system shall enable customer users to complete the purchases of the products in their shopping carts after they fill their payment information.
+* **1.2.10.2.** The system shall support payment via credit card and IBAN.  
+* **1.2.10.3.** The system shall take payment information of the customer to process the payment.
+	* **1.2.10.3.1.** The system should be able to use the payment information of the customer stored in the system if customer provided any payment information to be stored beforehand.
+* **1.2.10.4.** The system shall take shipping information of the customer.
+	* **1.2.10.4.1.** The system should be able to use the shipping information of the customer stored in the system if customer provided any shipping information to be stored beforehand.
+* **1.2.10.5.** The system shall provide links to the Terms and Conditions and Privacy Policy documents.
+* **1.2.10.6.**  The system shall ask customer to approve the “Terms and Conditions“ and the Privacy Policy.
+* **1.2.10.7.** The system shall ask customer to confirm the order and proceed with the payment.
+* **1.2.10.8.** The system shall show the status (successful, pending, failed) of the payment to the customer.
 # 2. Non-Functional Requirements
 ### 2.1. Availability
 * **2.1.1.** The application shall be available as a native web site in browsers.
