@@ -193,7 +193,6 @@ Ahmet is a banker who belongs to upper middle class. He enjoys homemade foods a 
 
 **3.** Customers shall be able to review their products after a transaction has been completed. **(1.1.5.4.)**
 
-**4.** Customers shall be able to comment on the products they have purchased. **(1.1.5.1.)**
+**4.** Customers shall be able to rate a product from 1 to 5. **(1.1.5.5.)**
 
-**5.** Customers shall be able to rate a product from 1 to 5. **(1.1.5.5.)**
-
+**5.** Customers shall be able to comment on the products they have purchased. **(1.1.5.1.)**
