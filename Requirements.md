@@ -38,6 +38,7 @@ View the requirements [Requirements](https://drive.google.com/open?id=13x9b3NUEK
 * **(Product) Description**: A text written by a vendor, describing a product.
 * **Location**: The physical address of a vendor.
 * **Order**: A set of products purchased by a customer which will be delivered to the customer.
+  * **Active Orders**: The orders that are pending delivery.
   * **Delivering Stage**: After processing stage product enters delivering stage in which the product is on the move to the customer and during this process, customers can keep track of the cargo.
   * **Processing Stage**: An ordered product comes to the processing stage and stays there before the vendor enters the unique cargo id.
 * **Payment Failed**: The end state of payment process where the transaction of money via provided payment information cannot be completed because of a problem.
