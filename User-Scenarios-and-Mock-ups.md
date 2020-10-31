@@ -103,6 +103,17 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 * She has already sold a couple of products.
 * She has some products added and ready to be sold.
 
+### Actions
+**1.**  Afife realizes that she has a notification about her products.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page1.PNG)  
+**2.**  Afife clicks to checkout her orders.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page2.PNG)  
+**3.**  She realizes that the ordered product is not in the stock right now. And she decides to request a cancellation of the order by clicking the 'Send Cancelling Request' button.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/3.jpg)  
+**4.**  After she pushed the button a pop-up screen shows up. She writes the reason of the cancellation and clicks "Ok".  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/4.jpg)  
+**5.**  Finally, she sees that the cancellation request for the order is sent.  
+![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/5.jpg)  
 
 
 ### Acceptance Criteria
@@ -115,19 +126,6 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 **4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage. **(1.2.7.4.)**
 
 **5.** The system shall send a notification to the vendor when the vendor sold a product. **(1.2.8.2.)**
-
-
-### Actions
-**1.**  Afife realizes that she has a notification about her products.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page1.PNG)  
-**2.**  Afife clicks to checkout her orders.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/page2.PNG)  
-**3.**  She realizes that the ordered product is not in the stock right now. And she decides to request a cancellation of the order by clicking the 'Send Cancelling Request' button.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/3.jpg)  
-**4.**  After she pushed the button a pop-up screen shows up. She writes the reason of the cancellation and clicks "Ok".  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/4.jpg)  
-**5.**  Finally, she sees that the cancellation request for the order is sent.  
-![image](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario%202/5.jpg)  
 
 # Scenario 3 - Make Comment About a Delivered Product
 
