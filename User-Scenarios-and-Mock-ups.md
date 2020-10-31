@@ -22,41 +22,41 @@ Later this week Barış has a football match with his engineering student friend
 * His user type must be customer.
 
 ### Actions
-**1.** Barış visits tursu.com and clicks the "login" button.  
+**1.** Barış visits tursu.com and clicks the "Sign in" button.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%201.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/1.jpg)  
   
-**2.** He encounters the login page and fills in his user information.  
+**2.** He encounters the sign in page and fills in his user information.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%202.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/2.jpg)  
   
 **3.** He is back in the home page and searches for a pair of sneakers.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%203.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/3.jpg)  
   
 **4.** He sees several sneakers and decides to click on one based on its rating, its price and his liking.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%204.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/4.jpg)  
   
-**5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his basket.  
+**5.** He reads the comments of the product and sees his shoe-size is in the stock. He decides to buy the sneakers and adds the sneakers to his shopping cart.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%205.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/5.jpg)  
   
-**6.** He clicks the basket button to complete his purchase.  
+**6.** He clicks the shopping cart button to complete his purchase.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%206.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/6.jpg)  
   
-**7.** He clicks the "Go to checkout" button.  
+**7.** He clicks the "Go to Payment Page" button.  
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%207.PNG)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/7.jpg)  
   
 **8.** He encounters the payment page and fills in his credit-card information and shipping address. He also has to agree to the privacy policy (GDPR and KVKK) and the terms & conditions, which he can read by clicking on the links.
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%208.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/8.jpg)  
   
 **9.** He sees the "Payment Successful" page.
   
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/Page%209.png)  
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/9.jpg)  
     
 
 ***
@@ -66,19 +66,17 @@ Later this week Barış has a football match with his engineering student friend
   ![](https://i.hizliresim.com/ny5mkN.jpg)  
 
 ### Acceptance Criteria  
-**1.** Customer user shall be able to login to the system entering their necessary information. **(1.1.2.)**  
+**1.** Already registered users shall be able to sign in with their email and password. **(1.1.2.1.)**
   
-**2.** Customers shall be able to search products using search bar. **(1.2.1.)**  
+**2.** The system shall provide searching for products and vendors. **(1.2.1.1.)**
   
-**3.** The system should support semantic search. **(1.2.13.)**  
+**3.** Customers shall be able to see these rates when making a purchase decision. **(1.1.5.6.)**  
   
-**4.** Customers shall be able to see these rates when making a purchase decision. **(1.2.5.3.)**  
+**4.** Customers shall be able to read user comments about products **(1.1.5.2.)**  
   
-**5.** Customers shall be able to read user comments about products. **(1.2.4.2.)**  
+**5.** Customers shall be able to add products to their shopping carts to order.. **(1.1.6.1.)**  
   
-**6.** Customers shall be able to add products to their shopping carts to order. **(1.2.7.1.)**  
-  
-**7.** Customer users shall be able to complete the purchases of the products in their shopping carts after they fill their payment informations. **(1.2.16.)**
+**6.** The system shall enable customer users to complete the purchases of the products in their shopping carts after they fill their payment information. **(1.2.10.1.)**
   
 
 # Scenario 2 - Cancelling an Order
