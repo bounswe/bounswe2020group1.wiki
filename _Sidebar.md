@@ -50,3 +50,5 @@
 ### 💡 Issue Templates
 * [Bug Report Template](https://github.com/bounswe/bounswe2020group1/wiki/Bug-Report-Template)
 * [Pull Request Template](https://github.com/bounswe/bounswe2020group1/wiki/Pull-Request-Template)
+### 📑 Code Conventions
+* [Pylint](https://github.com/bounswe/bounswe2020group1/wiki/Pylint)
