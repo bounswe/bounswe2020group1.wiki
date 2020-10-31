@@ -170,7 +170,7 @@ unique email and a password to the system and who is able to login with the uniq
 * **1.2.7.2.** Status of the orders shall include sufficient information such as but not limited to order date, product price, cargo information and delivery date.
 * **1.2.7.3.** The system shall enable customers to cancel their active orders.
 * **1.2.7.4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage.
-* **1.2.7.5.** The system shall enable customers to return their delivered orders within 14 days.
+* **1.2.7.5.** The system shall enable customers to return their delivered orders within 14 days by providing the reason of return.
 * **1.2.7.6.** The system should enable customers to see the total amount of points they have achieved on the platform by placing orders.
 ### 1.2.8. Notification System
 * **1.2.8.1.** The system shall enable customers and vendors to use the notification system.
