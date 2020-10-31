@@ -110,13 +110,11 @@ All of Afife Şensoy’s children left their village home to work in İstanbul. 
 
 **2.** Vendor users additionally shall provide: their IBAN and the location of their store through Google Maps in registration. **(1.1.1.6.1. and 1.1.1.6.2.)**
 
-**3.** A verification email should be sent to the provided email address to complete the registration.(1.1.1.6.)
+**3.** Vendors shall be able to communicate with admins about a certain order. **(1.1.11.2.)**
 
-**4.** Vendors shall be able to communicate with admins about a certain order. **(1.1.11.2.)**
+**4.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage. **(1.2.7.4.)**
 
-**5.** The system shall enable vendors to send cancelling requests to admin for cancelling their orders during the processing stage. **(1.2.7.4.)**
-
-**6.** The system shall send a notification to the vendor when the vendor sold a product. **(1.2.8.2.)**
+**5.** The system shall send a notification to the vendor when the vendor sold a product. **(1.2.8.2.)**
 
 
 ### Actions
