@@ -6,7 +6,7 @@
 
 Barış Mutlu
 
-![Baris](https://media-exp1.licdn.com/dms/image/C5603AQGaLDzLAEAMlA/profile-displayphoto-shrink_800_800/0?e=1588809600&v=beta&t=fqraoweUKnug9HLyNVu69nTCZ_o9duEB-GzaFNaIL_g)
+![Baris](https://github.com/bounswe/bounswe2020group1/blob/master/images/Mockup%20Scenarios/Scenario1/baris.jpg)
 
 ### Persona
 * 22 years old
