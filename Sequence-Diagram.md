@@ -1,3 +1,5 @@
+## **The requirements and the class diagram are updated recently for CmpE 451. The sequence diagrams are not up to date with the current class diagram and should not be considered until they are updated.**
+
 # **Sign Up Sequence Diagram**
 ![](https://i.hizliresim.com/UXtK0P.png)
 # **Rate a Vendor Sequence Diagram**
