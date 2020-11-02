@@ -6,4 +6,6 @@ Note: The missing pages are left out intentionally, those pages were blank.
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg1.png)
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg2.png)
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg3.png)
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg4.png)
+
 
