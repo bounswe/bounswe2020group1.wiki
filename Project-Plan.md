@@ -3,6 +3,7 @@ We are still trying to figure out how to export proper images of our Project Pla
 Note: The missing pages are left out intentionally, those pages were blank.
 
 [Download the Project Plan](https://github.com/bounswe/bounswe2020group1/blob/master/GanttChart.pod?raw=true).
+[Download the Project Plan PDF](https://github.com/bounswe/bounswe2020group1/blob/master/GanttChart.pod?raw=true).
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg1.png)
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg2.png)
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg3.png)
