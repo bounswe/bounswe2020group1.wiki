@@ -30,6 +30,7 @@
 * [Meeting #13 (18.05.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-13)
 * [Meeting #14 (23.05.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-14)
 * [CMPE451 - Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Meeting-1)
+* [CMPE451 - Meeting #2 (03.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Meeting-2)
 
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
