@@ -39,6 +39,7 @@
 * [Barış Alhan](https://github.com/bounswe/bounswe2020group1/wiki/Bar%C4%B1%C5%9F-Alhan)
 * [Barış Mutlu](https://github.com/bounswe/bounswe2020group1/wiki/Bar%C4%B1%C5%9F-Mutlu)
 * [Buse Kabakoğlu](https://github.com/bounswe/bounswe2020group1/wiki/Buse-Kabako%C4%9Flu)
+* [Eray Sezgin](https://github.com/bounswe/bounswe2020group1/wiki/Eray-Sezgin)
 * [Mehmet Çelimli (Communicator)](https://github.com/bounswe/bounswe2020group1/wiki/Mehmet-%C3%87elimli)
 * [Murat Ekici](https://github.com/bounswe/bounswe2020group1/wiki/Murat-Ekici)
 * [Onur Kılıçoğlu](https://github.com/bounswe/bounswe2020group1/wiki/Onur-K%C4%B1l%C4%B1%C3%A7o%C4%9Flu)
