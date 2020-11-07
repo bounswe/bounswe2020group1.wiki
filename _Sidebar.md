@@ -31,7 +31,7 @@
 * [Meeting #14 (23.05.2020)](https://github.com/bounswe/bounswe2020group1/wiki/Meeting-14)
 * [CMPE451 - Meeting #1 (27.10.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Meeting-1)
 * [CMPE451 - Meeting #2 (03.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Meeting-2)
-
+* [CMPE451 - Backend Meeting #1 (06.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451---Backend-Meeting-1)
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
 * [Asena Karolin Özdemir](https://github.com/bounswe/bounswe2020group1/wiki/Asena-Karolin-%C3%96zdemir)
