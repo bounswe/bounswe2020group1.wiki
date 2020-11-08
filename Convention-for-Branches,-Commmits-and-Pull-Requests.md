@@ -45,7 +45,7 @@ It is mostly a style question and personal. However, best practice is commiting 
 
 ## How to commit?
 
-Each commit should have a clear and concise message, describing the small step done.
+Each commit should have a _**clear and concise message**_, describing the small step done.
 
 We do **NOT** accept commmit messages like these:
 * Feature is implemented.
