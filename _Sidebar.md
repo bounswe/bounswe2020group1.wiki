@@ -55,3 +55,4 @@
 * [Pull Request Template](https://github.com/bounswe/bounswe2020group1/wiki/Pull-Request-Template)
 ### 📑 Code Conventions
 * [Pylint](https://github.com/bounswe/bounswe2020group1/wiki/Pylint)
+* [Convention for Bracnhes, Commits and PRs](https://github.com/bounswe/bounswe2020group1/wiki/Convention-for-Branches,-Commmits-and-Pull-Requests)
