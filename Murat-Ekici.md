@@ -1,6 +1,6 @@
 #### About Me
 
-I am a computer engineering and mathematics double major student in Bogazici University. This is my 3rd year and I expect to graduate next year in 2021. 
+I am a computer engineering and mathematics double major student at Bogazici University. This is my 4th year and I expect to graduate in 2021. 
 
 ### Languages
 * C / C++ (More than 100.000 lines of code)
@@ -12,10 +12,11 @@ I am a computer engineering and mathematics double major student in Bogazici Uni
 
 ### Technologies
 
-Algorithms
-Back end Development
-Machine Learning
-Blockchain Technologies. 
+* Algorithms and Data Structures
+* Backend Development
+* Machine Learning
+* Blockchain Technologies
+* Compiler Design
 
 I love to participate in algorithmic and optimization contests. Some of them are:
 
@@ -29,4 +30,4 @@ I love to participate in algorithmic and optimization contests. Some of them are
 
 [GitHub](https://github.com/muratekici)
 
-[E-main](muratekici99@gmail.com)
+[E-mail](muratekici99@gmail.com)
