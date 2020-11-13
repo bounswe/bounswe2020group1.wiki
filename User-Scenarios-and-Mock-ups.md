@@ -11,7 +11,7 @@ Barış Mutlu
 ### Persona
 * 22 years old
 * Computer Engineering student
-* Intelligent and funny
+* Intelligent(:)) and funny
 * Agile
 * Loves playing football
 ### Story
