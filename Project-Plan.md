@@ -1,11 +1,9 @@
-We are still trying to figure out how to export proper images of our Project Plan. But this is what we have done so far.
+[Download the Project Plan](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/TursuProjectPlan.pod?raw=true).
 
-Note: The missing pages are left out intentionally, those pages were blank.
 
-[Download the Project Plan](https://github.com/bounswe/bounswe2020group1/blob/master/GanttChart.pod?raw=true).
-[Download the Project Plan PDF](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/GanttChartLast.pdf).
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg1.png)
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg2.png)
-![](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/PlanImg3.png)
+[Download the Project Plan PDF](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/TursuProjectPlan.pdf).
+
+
+[Download the Gantt Chart PDF](https://github.com/bounswe/bounswe2020group1/blob/master/images/ProjectPlan/TursuGanttChart.pdf).
 
 
