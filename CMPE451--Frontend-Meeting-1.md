@@ -26,6 +26,7 @@ No|Name|Present|
 2. Login page will be implemented by Asena.
 3. Product page will be implemented by Mehmet.
 4. Home page will be implemented by Barış and Yağız.
+5. We wil use mockups as base designs of pages.
 
 
 ## Action Items
