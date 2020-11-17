@@ -1,4 +1,4 @@
-## CMPE451 - Backend Meeting 2 Notes
+## CMPE451 - Frontend Meeting 2 Notes
 
 **Date & Time**: 14.11.2020 / 12-30-14.00
 
