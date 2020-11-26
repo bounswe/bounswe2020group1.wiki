@@ -40,7 +40,7 @@ No|Name|Present|
 7. Onur and Barış A. will be working on CI/CD pipline.
 
 ## Action Items
-All tasks are due 23.59 on the day mentioned unless specified.
+All tasks below are due 16.00 on the day mentioned.
 
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
@@ -57,4 +57,4 @@ NO |WHO                     | TASK                                              
 10|Asena| Organizing Wiki Page| 29.11.2020 |
 11|Yağız, Barış M, Ömer| Evaluation of tools and managing the project.| 29.11.2020 |
 12|Asena, Buse| Assesment of the customer presentation| 29.11.2020 |
-13|Mehmet| Uploading Milestone 1 report | 29.11.2020 |
+13|Mehmet| Uploading Milestone 1 report | 29.11.2020/ 23.59|
