@@ -13,7 +13,7 @@
     * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/M2-Group1.pdf)
     * [Practice App](https://github.com/bounswe/bounswe2020group1/wiki/Practice-App)
 * **CMPE 451 Milestones**
-    * [Milestone 1 (24.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Milestone-1---24.11.2020)
+    * [Milestone 1 (24.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Milestone-%231---(24.11.2020))
 * **Backend**
     * [Backend Code Review Tracker](https://github.com/bounswe/bounswe2020group1/wiki/Backend-Code-Review-Tracker)
 
