@@ -40,6 +40,7 @@
 * [CMPE451 - Frontend Meeting #1 (08.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451--Frontend-Meeting-1)
 * [CMPE451 - Backend Meeting #2 (09.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451---Backend-Meeting-2)
 * [CMPE451 - Meeting #3 (10.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Meeting-3)
+* [CMPE451 - Android Meeting #1 (13.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451----Android-Meeting-1)
 * [CMPE451 - Backend Meeting #3 (16.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CmpE-451-Backend-Meeting-3)
 * [CMPE451 - Frontend Meeting #2 (14.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Frontend-Meeting-2)
 * [CMPE451 - Meeting #4 (17.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Meeting-4)
