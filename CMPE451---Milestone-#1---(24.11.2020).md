@@ -17,6 +17,9 @@
 
 
 # Web Application:
+
+### Frontend Url: http://54.156.28.51/
+
 ### The web application has a homepage:
 
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/homepage.PNG)
@@ -38,6 +41,23 @@
 ![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/signin.png)
 
 # Android Application:
+
+### The application has a homepage where products are listed:
+
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/android-home.jpeg)
+
+### There is a navigation bar on the side:
+
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/android-navbar.jpeg)
+
+### Product pages are displayed:
+
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/android-product.jpeg)
+
+### The user can sign in:
+
+![](https://github.com/bounswe/bounswe2020group1/blob/master/images/milestone1/android-signin.jpeg)
+
 
 # Report:
 //Add link of report
