@@ -5,5 +5,4 @@ The type of the platform that we are delevoping is an e-commerce platform for se
  
 [Project Description](https://github.com/bounswe/bounswe2020group1/blob/master/Project%20Description/CMPE352_Spring20192020_ECommercePlatform.pdf)
 
-The project is being developed for the following semesters.
 ![](https://user-images.githubusercontent.com/44061548/76339899-c9397f00-630b-11ea-9d51-98626ca6ff03.jpg)
