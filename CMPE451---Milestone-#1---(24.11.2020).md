@@ -60,4 +60,4 @@
 
 
 # Report:
-//Add link of report
+https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/CmpE%20451%20-%20Milestone%201%20Report.pdf
