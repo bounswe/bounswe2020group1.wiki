@@ -1,4 +1,4 @@
-## CMPE451 - Frontend Meeting 2 Notes
+## CMPE451 - Frontend Meeting 3 Notes
 
 **Date & Time**: 01.12.2020 / 17:00-18:00
 
