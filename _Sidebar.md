@@ -47,7 +47,7 @@
 * [CMPE451 - Backend Meeting #4 (29.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CmpE-451-Backend-Meeting-4)
 * [CMPE451 - Frontend Meeting #1 (08.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451--Frontend-Meeting-1)
 * [CMPE451 - Frontend Meeting #2 (14.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Frontend-Meeting-2)
-* [CMPE451 - Frontend Meeting #2 (01.12.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Frontend-Meeting-3)
+* [CMPE451 - Frontend Meeting #3 (01.12.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Frontend-Meeting-3)
 
 ### 🤝 Team Members
 * [Ali Batır](https://github.com/bounswe/bounswe2020group1/wiki/Ali-Bat%C4%B1r)
