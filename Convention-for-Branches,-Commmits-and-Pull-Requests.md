@@ -11,7 +11,12 @@ We do **NOT** push anything to _develop_ branch without a pull request. The code
 
 We follow a name convention for branch names, to make it easier to keep track of changes.
 
-1. We begin naming of branches according to the type of the job done within that branch.
+3. We begin naming of branches with one keyword for representing the team.
+* _backend-_
+* _frontend-_
+* _android-_
+
+1. We add another keyword according to the type of the job done within that branch.
   * _feature/_
   * _bugfix/_
   * _test/_
@@ -20,23 +25,20 @@ We follow a name convention for branch names, to make it easier to keep track of
 
 2. Afterwards, we add a descriptive words(at most three or four).  Such as: _signInPage_, _paymentVerification_, _forgotPassword_
 
-3. And at the end, we add one keyword for representing the team.
-* _-backend_
-* _-frontend_
-* _-android_
+
 
 At the end, we will have a name in the following format:
       
-              <type>/<description>-<team>
+              <team>-<type>/<description>
 
 ### Examples:
 1. I am implementing a new feature, let's say the sign in operation in the frontend. I will create a branch as follows:
     
-               feature/signIn-frontend
+               frontend-feature/signIn
 
 2. We found a bug in the backend side of the payment system, which causes payments to fail with the code 403. Before solving the bug, we create a branch:
 
-               bugfix/paymentFailed403-backend
+               backend-bugfix/paymentFailed403
 
 
 ## When to commit?
