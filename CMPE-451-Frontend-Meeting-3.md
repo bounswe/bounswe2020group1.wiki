@@ -28,7 +28,7 @@ All tasks are due 23.59 on the day mentioned unless specified.
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
-1| Barış Alhan | Implementation of shpping cart | 8.12.2020  |
+1| Barış Alhan | Implementation of shopping cart | 8.12.2020  |
 2| Asena Karolin Özdemir | Implementation of side bar for profile pages| 8.12.2020 |
 3| Mehmet Çelimli | Implementation of filtering. | 8.12.2020 |
 4| Yağız Çolak | Implementation of add product page. | 8.12.2020 |
