@@ -36,6 +36,6 @@ NO |WHO                     | TASK                                              
 3| Mehmet Çelimli | Style adjustment of product detail page. | 28.12.2020 |
 4| Mehmet Çelimli | Implementation of the remaning features of admin page | 28.12.2020 |
 5| Mehmet Çelimli |Deploy frontend | 29.12.2020 |
-6| Yağız Çolak | Implementation of payment page | 28.12.2020 |
+6| Yağız Çolak | Integration of already existing pages with current system.| 28.12.2020 |
 7| Yağız Çolak | Adjustments in Google Sign In | 28.12.2020 |
 8| Barış Alhan | Implement recommendation column. | 28.12.2020  |
