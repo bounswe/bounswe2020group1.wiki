@@ -3,7 +3,7 @@
 I am a computer engineering and mathematics double major student at Bogazici University. This is my 4th year and I expect to graduate in 2021. 
 
 ### Languages
-* C / C++ (More than 100.000 lines of code)
+* C / C++
 * Java 
 * Python
 * HTML / CSS
@@ -18,10 +18,9 @@ I am a computer engineering and mathematics double major student at Bogazici Uni
 * Blockchain Technologies
 * Compiler Design
 
-I love to participate in algorithmic and optimization contests. Some of them are:
-
-* ICPC
+I love participating in algorithmic contests and optimization challenges. Some of them are:
 * Google Hash Code (2 times world finalist)
+* ICPC
 * Code Jam
 
 ### Links
