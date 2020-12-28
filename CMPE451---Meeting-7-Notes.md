@@ -1,4 +1,4 @@
-## CMPE451 - Meeting 6 Notes
+## CMPE451 - Meeting 7 Notes
 
 **Date & Time**: 28.12.2020 / 18.00-19.15
 
