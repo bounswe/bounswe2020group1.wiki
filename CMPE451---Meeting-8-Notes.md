@@ -40,13 +40,13 @@ All tasks below are due 23.59 on the day mentioned.
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
 1|Asena| Create Milestone 2 Report Template and add customer feedbacks to the wiki| 30.12.2020 |
-1|Murat|Executive Summary| 03.01.2021 |
-2|Barış A, Ali, Ömer| List and status of deliverables.Evaluation of the status of deliverables and their impact on the plan.| 03.01.2021 |
-3|Everyone|A summary of coding and unit tests work done by each team member | 03.01.2021 |
-4|Onur, Buse, Asena| A detailed explanation of the challenges you met during the development, deployment, dockerizing, and CI/CD processes | 03.01.2021 |
-5|Backend team| API documentation | 03.01.2021 |
-8|Asena| Project plan and Code Structure| 03.01.2021 |
-9|Mehmet, Eray| User scenarios you presented during the milestone presentation.| 03.01.2021 |
-11|Yağız| Evaluation of tools and managing the project.| 03.01.2021 |
-12|Barış M.| Assessment of the customer presentation| 03.01.2021 |
-13|Mehmet| Uploading Milestone 1 report | 04.01.2021 |
+2|Murat|Executive Summary| 03.01.2021 |
+3|Barış A, Ali, Ömer| List and status of deliverables.Evaluation of the status of deliverables and their impact on the plan.| 03.01.2021 |
+4|Everyone|A summary of coding and unit tests work done by each team member | 03.01.2021 |
+5|Onur, Buse, Asena| A detailed explanation of the challenges you met during the development, deployment, dockerizing, and CI/CD processes | 03.01.2021 |
+6|Backend team| API documentation | 03.01.2021 |
+7|Asena| Project plan and Code Structure| 03.01.2021 |
+8|Mehmet, Eray| User scenarios you presented during the milestone presentation.| 03.01.2021 |
+9|Yağız| Evaluation of tools and managing the project.| 03.01.2021 |
+10|Barış M.| Assessment of the customer presentation| 03.01.2021 |
+11|Mehmet| Uploading Milestone 1 report | 04.01.2021 |
