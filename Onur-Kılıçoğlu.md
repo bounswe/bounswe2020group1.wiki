@@ -8,5 +8,3 @@ You contact me via:
 [Linkedin](https://www.linkedin.com/in/onur-k%C4%B1l%C4%B1%C3%A7o%C4%9Flu-46a5a778/)
 
 [GitHub](https://github.com/onurkilic2301)
-
-Mail: onurkilic2301@gmail.com
