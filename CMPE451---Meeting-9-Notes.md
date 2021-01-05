@@ -47,6 +47,6 @@ All tasks below are due 23.59 on the day mentioned.
 
 NO |WHO                     | TASK                                                     | DEADLINE             |
 ---|------------------------|----------------------------------------------------------|----------------------|
-1. | All Teams | Finish implementation of messaging and vendor profile pages.| 12.01.2020 |
-2. | Backend | Implementation of email verification | TBD by the backend team |
-3. | All Teams | New Feature Freeze | 17.01.2020 |
+1| All Teams | Finish implementation of messaging and vendor profile pages.| 12.01.2020 |
+2| Backend | Implementation of email verification | TBD by the backend team |
+3| All Teams | New Feature Freeze | 17.01.2020 |
