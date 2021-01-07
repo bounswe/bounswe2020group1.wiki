@@ -16,7 +16,7 @@ No|Name|Present|
 
 
 ## Agenda
-1. Planning the milestone 3 features
+1. Planning milestone 3 features.
 2. Discussing missing features of milestone 2.
 
 ## Notes
