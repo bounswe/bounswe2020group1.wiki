@@ -1,6 +1,6 @@
 ## CMPE451 - Frontend Meeting 6 Notes
 
-**Date & Time**: 24.12.2020 / 14:30-15:30
+**Date & Time**: 07.01.2021 / 14:30-15:30
 
 **Location**: On Zoom
 
