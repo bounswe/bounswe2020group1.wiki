@@ -27,4 +27,4 @@ NO |WHO                     | TASK                                              
 1| Ömer Ak | Password strength | 
 2| Ömer Ak | Multiple ratings for a delivered product |
 3| Onur Kılıçoğlu | Context free customer-vendor chat | 
-6| Murat Ekici | Email verification |
+4| Murat Ekici | Email verification |
