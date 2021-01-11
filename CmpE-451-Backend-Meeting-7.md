@@ -9,8 +9,8 @@
 No|Name|Present|
 --|----|-------|
 1 | Ömer Ak|:heavy_check_mark:|
-2 | Murat Ekici |:heavy_check_mark:|
-3 | Onur Kılıçoğlu (Notetaker)|:heavy_check_mark:|
+2 | Murat Ekici (Notetaker)|:heavy_check_mark:|
+3 | Onur Kılıçoğlu|:heavy_check_mark:|
 
 
 ## Agenda
