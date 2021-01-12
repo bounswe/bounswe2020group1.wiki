@@ -1,6 +1,6 @@
 ## CMPE451 - Meeting 10 Notes
 
-**Date & Time**: 12.01.2020 / 15.00-16.40
+**Date & Time**: 12.01.2021 / 15.00-16.40
 
 **Location**: On Zoom
 
