@@ -9,7 +9,7 @@
 No|Name|Present|
 --|----|-------|
 1 | Ömer Ak|➖|
-2 | Barış Alhan (Notetaker)|:heavy_check_mark:|
+2 | Barış Alhan|:heavy_check_mark:|
 3 | Ali Batır|:heavy_check_mark:|
 4 | Yağız Can Çolak|➖|
 5 | Murat Ekici|:heavy_check_mark:|
@@ -17,7 +17,7 @@ No|Name|Present|
 7 | Baran Deniz Korkmaz|➖|
 8 | Onur Kılıçoğlu|:heavy_check_mark:|
 9 | Barış Mutlu |➖|
-10 | Asena Karolin Özdemir |:heavy_check_mark:|
+10 | Asena Karolin Özdemir (Notetaker)|:heavy_check_mark:|
 11| Mehmet Çelimli|:heavy_check_mark:|
 12| Eray Sezgin|:heavy_check_mark:|
 13| İlker Özkan|➖|
