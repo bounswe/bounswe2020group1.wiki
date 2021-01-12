@@ -28,6 +28,7 @@ No|Name|Present|
 2. Get feedback from the customer about the current status of the project.
 3. Discuss issues about activity streams.
 4. Discuss issues about License Acknowledgements and Third Party Copyrights.
+5. Discuss the time of the presentation for milestone 3.
 
 ## Notes
 1. Admin panel shall not be implemented in the Android application as discussed with the customer.
