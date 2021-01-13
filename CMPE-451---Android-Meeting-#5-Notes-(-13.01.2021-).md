@@ -21,13 +21,13 @@ No|Name|Present|
 
 ## Notes
 
-New Issues:
--User can't add a product which is not in the stock to the shopping cart. (Ali)
--Vendor to admin messaging (Buse).
-
 Missing functionalities:
 - Email verification (Eray)
 - Notifications (Eray)
+
+New Issues:
+- User can't add a product which is not in the stock to the shopping cart. (Ali)
+- Vendor to admin messaging (Buse).
 
 Bugs & Fixes:
 - Page transition (Buse)
