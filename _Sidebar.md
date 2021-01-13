@@ -8,6 +8,7 @@
 * [Sequence Diagram](https://github.com/bounswe/bounswe2020group1/wiki/Sequence-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2020group1/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group1/wiki/Responsibility-Assignment-Matrix)
+* [System Manual](https://github.com/bounswe/bounswe2020group1/wiki/System-Manual)
 * **CMPE 352 Milestones**
     * [Milestone 1 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/M1-Group1.pdf.pdf)
     * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/M2-Group1.pdf)
