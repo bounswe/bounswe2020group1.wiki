@@ -8,10 +8,10 @@
 
 No|Name|Present|
 --|----|-------|
-1 | Barış ALHAN (Notetaker) | :heavy_check_mark:|
+1 | Barış ALHAN | :heavy_check_mark:|
 2 | Asena Karolin Özdemir|:heavy_check_mark:|
 3 | Mehmet Çelimli |:heavy_check_mark:|
-4 | Yağız Çolak|:heavy_check_mark:|
+4 | Yağız Çolak (Notetaker) |:heavy_check_mark:|
 
 
 
