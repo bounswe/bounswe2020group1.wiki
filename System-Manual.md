@@ -7,33 +7,32 @@
 
 
 ## Deployment Steps
-Step 1: Clone the repository
+**Step 1:** Clone the repository
 
-	$ git clone https://github.com/bounswe/bounswe2020group1.git
+	git clone https://github.com/bounswe/bounswe2020group1.git
 
-Step 2: Change directory to the repository
+**Step 2:** Change directory to the repository
 
-	$ cd bounswe2020group1/
+	cd bounswe2020group1/
 
-Step 3: Checkout to the backend branch
+**Step 3:** Checkout to the backend branch
 
-	$ git checkout origin/backend
+	git checkout origin/backend
 
-Step 4: Create .env file 
+**Step 4:** Create .env file 
 
-	$ cp env.conf .env
+	cp env.conf .env
 
-Step 5: Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env
+**Step 5:** Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env
 
-Step 6: Build docker images with docker compose
+**Step 6:** Build docker images with docker compose
 
-	$ sudo docker-compose build
+	sudo docker-compose build
 
-Step 7: Run the docker images with docker compose
+**Step 7:** Run the docker images with docker compose
 
-	$ sudo docker-compose up -d
+	sudo docker-compose up -d
 
-Step 8: Restore the database dump 
+**Step 8:** Restore the database dump 
 
-	$ sudo docker exec -i db psql --username dbadmin --password tursu_db < dump.sql
-
+	sudo docker exec -i db psql --username dbadmin --password tursu_db < dump.sql
