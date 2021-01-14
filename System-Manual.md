@@ -1,9 +1,9 @@
 # Backend
 ## Requirements
 
-Docker
+1. Docker
 
-Docker compose
+2. Docker compose
 
 
 ## Deployment Steps
@@ -15,14 +15,25 @@ Step 2: Change directory to the repository
 
 	$ cd bounswe2020group1/
 
-Step 3: Build docker images with docker compose
+Step 3: Checkout to the backend branch
+
+	$ git checkout origin/backend
+
+Step 4: Create .env file 
+
+	$ cp env.conf .env
+
+Step 5: Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env
+
+Step 6: Build docker images with docker compose
 
 	$ sudo docker-compose build
 
-Step 4: Run the docker images with docker compose
+Step 7: Run the docker images with docker compose
 
 	$ sudo docker-compose up -d
 
-Step 5 (Optional): Restore the database dump 
+Step 8: Restore the database dump 
 
-	$
+	$ sudo docker exec -i db psql --username dbadmin --password tursu_db < dump.sql
+
