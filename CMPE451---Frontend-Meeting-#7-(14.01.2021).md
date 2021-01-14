@@ -1,4 +1,4 @@
-## CMPE451 - Frontend Meeting 8 Notes
+## CMPE451 - Frontend Meeting 7 Notes
 
 **Date & Time**: 14.01.2021 / 14:30-15:30
 
