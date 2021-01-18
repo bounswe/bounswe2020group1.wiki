@@ -134,7 +134,7 @@ unique email and a password to the system and who is able to login with the uniq
   * **1.1.11.3.** Customers shall be able to message directly to vendors about their orders.
 ## 1.2 System Requirements
 ### 1.2.1. Search
-* **1.2.1.1.** The system shall provide product searching for customers, vendors and guest users.
+* **1.2.1.1.** The system shall provide product searching for all users.
 * **1.2.1.2.** The system shall provide vendor searching for admin users.
 * **1.2.1.3.** The system shall only list the verified products.
 * **1.2.1.4.** The system shall support search with the id, name, category, vendor name or brand name of the product.
