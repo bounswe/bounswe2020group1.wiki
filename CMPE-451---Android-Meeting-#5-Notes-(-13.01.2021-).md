@@ -8,9 +8,9 @@
 
 No|Name|Present|
 --|----|-------|
-1 | Ali Batır (Notetaker)|:heavy_check_mark:|
+1 | Ali Batır|:heavy_check_mark:|
 2 | Buse Kabakoğlu|:heavy_check_mark:|
-3 | Barış Mutlu|:heavy_check_mark:|
+3 | Barış Mutlu (Notetaker)|:heavy_check_mark:|
 4 | Eray Sezgin |:heavy_check_mark:|
 
 
