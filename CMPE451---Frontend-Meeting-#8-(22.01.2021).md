@@ -32,7 +32,7 @@ NO |WHO                     | TASK                                              
 ---|------------------------|----------------------------------------------------------|----------------------|
 1| Asena | Fix refresh bug after user information update. | 23.01.2020  |
 2| Yağız | Fiz customer authentication bug in comments. | 23.01.2020  |
-3| Yağız | Change the deployment tp tursu.ml domain. | 23.01.2020 |
+3| Yağız | Change the deployment to tursu.ml domain. | 23.01.2020 |
 4| Barış A. | Fix notification bug when price is changed. | 23.01.2020 |
 5| Barış A. - Mehmet | Fix vendor logout bug on homepage. | 23.01.2020 |
 6| Mehmet | Styling of messaging page. | 23.01.2020 |
