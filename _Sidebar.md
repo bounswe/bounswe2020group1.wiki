@@ -47,6 +47,7 @@
 * [CMPE451 - Meeting #9 (05.01.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Meeting-9-Notes)
 * [CMPE451 - Meeting #10 (12.01.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451-Meeting-10-Notes)
 * [CMPE451 - Meeting #11 (19.01.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451-Meeting-11-Notes)
+* [CMPE451 - Meeting #12 (23.01.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451-Meeting-12-Notes)
 * [CMPE451 - Android Meeting #1 (13.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451----Android-Meeting-1)
 * [CMPE451 - Android Meeting #2 (02.12.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451----Android-Meeting-2)
 * [CMPE451 - Android Meeting #3 (21.12.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE-451----Android-Meeting-3)
