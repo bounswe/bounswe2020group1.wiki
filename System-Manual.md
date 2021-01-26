@@ -54,7 +54,7 @@ These instructions are to deploy the backend web application of Tursu to a Linux
 
 	cp env.conf .env
 
-**Step 5:** Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env and to TURSU_HOST_URL variable in tursu/settings.py
+**Step 5:** Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env and to TURSU_HOST_URL variable in backend/tursu/settings.py
 
 **Step 6:** Build docker images with docker compose
 
