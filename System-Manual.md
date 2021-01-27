@@ -36,8 +36,11 @@ These instructions are to deploy the backend web application of Tursu to a Linux
 
 2. Docker compose
 
+3. Database dump document (You can find it from Wiki sidebar)
 
 ## Deployment Steps
+**Step 0:** Download the DB dump and move it to the deployment directory
+
 **Step 1:** Clone the repository
 
 	git clone https://github.com/bounswe/bounswe2020group1.git
@@ -66,4 +69,4 @@ These instructions are to deploy the backend web application of Tursu to a Linux
 
 **Step 8:** Restore the database dump 
 
-	sudo docker exec -i db psql --username dbadmin --password tursu_db < dump.sql
+	sudo docker exec -i db psql --username dbadmin --password tursu_db < ../dump.sql
