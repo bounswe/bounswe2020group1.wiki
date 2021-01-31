@@ -10,6 +10,7 @@ These instructions are to deploy the frontend web application of Tursu to a Linu
 
 2. Docker compose
 
+3. sed command line tool
 
 ## Deployment Steps
 **Step 1:** Clone the repository
@@ -20,11 +21,25 @@ These instructions are to deploy the frontend web application of Tursu to a Linu
 
 	cd bounswe2020group1/Frontend
 
-**Step 3:** Build docker images with docker compose
+**Step 3:** Change backend host URL to the new backend host.
+  
+* For MacOS
+
+        TURSU_HOST_URL="3.232.20.250"
+        NEW_URL=<ENTER-HOST-URL>
+        find . -type f -name "*.js" -print0 | xargs -0 sed -i '' -e 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
+
+* For Ubuntu and other Linux
+
+        TURSU_HOST_URL="3.232.20.250"
+        NEW_URL=<ENTER-HOST-URL>
+        find . -type f -name "*.js" -print0 | xargs -0 sed -i 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
+
+**Step 4:** Build docker images with docker compose
 
 	sudo docker-compose build
 
-**Step 4:** Run the docker images with docker compose
+**Step 5:** Run the docker images with docker compose
 
 	sudo docker-compose up -d
 
@@ -60,6 +75,20 @@ These instructions are to deploy the backend web application of Tursu to a Linux
 	cp env.conf .env
 
 **Step 5:** Add the current host to the DJANGO_ALLOWED_HOSTS variable in .env and to TURSU_HOST_URL variable in backend/tursu/settings.py
+
+* For MacOS
+
+        TURSU_HOST_URL="3.232.20.250"
+        NEW_URL=<ENTER-HOST-URL>
+        find backend/tursu/ -type f -name "*.py" -print0 | xargs -0 sed -i '' -e 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
+        find . -type f -name "*.env" -print0 | xargs -0 sed -i '' -e 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
+
+* For Ubuntu and other Linux
+
+        TURSU_HOST_URL="3.232.20.250"
+        NEW_URL=<ENTER-HOST-URL>
+        find backend/tursu/ -type f -name "*.py" -print0 | xargs -0 sed -i 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
+        find . -type f -name "*.env" -print0 | xargs -0 sed -i 's/'$TURSU_HOST_URL'/'$NEW_URL'/g'
 
 **Step 6:** Build docker images with docker compose
 
