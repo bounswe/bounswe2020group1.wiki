@@ -19,6 +19,7 @@
 * **CMPE 451 Milestones**
     * [Milestone 1 (24.11.2020)](https://github.com/bounswe/bounswe2020group1/wiki/CMPE451---Milestone-%231---(24.11.2020))
     * [Milestone 2 Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/CmpE%20451%20-%20Milestone%202.pdf)
+    * [Final Milestone Report](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/CmpE%20451%20-%20Milestone%203.pdf)
 * **Backend**
     * [Backend Code Review Tracker](https://github.com/bounswe/bounswe2020group1/wiki/Backend-Code-Review-Tracker)
 
