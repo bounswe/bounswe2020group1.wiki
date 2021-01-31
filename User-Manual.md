@@ -1,0 +1,2 @@
+View [Android User Manual](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/Android%20User%20Manual.pdf).  
+View [Web User Manual](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/User%20Manual.pdf). 
