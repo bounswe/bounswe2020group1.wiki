@@ -9,6 +9,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2020group1/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/bounswe2020group1/wiki/Responsibility-Assignment-Matrix)
 * [System Manual](https://github.com/bounswe/bounswe2020group1/wiki/System-Manual)
+* [User Manual](https://github.com/bounswe/bounswe2020group1/wiki/User-Manual)
 * [Tursu API Documentation](https://github.com/bounswe/bounswe2020group1/blob/master/deliverables/Tursu%20API%20Documentation.pdf)
 * [Database Dump](https://drive.google.com/file/d/1zlik0Ye644XQsOO83aMpF2CaEKK6GVE2/view?usp=sharing)
 * **CMPE 352 Milestones**
