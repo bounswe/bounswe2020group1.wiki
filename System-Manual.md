@@ -55,6 +55,7 @@ These instructions are to deploy the backend web application of Tursu to a Linux
 
 3. Database dump document (You can find it from Wiki sidebar)
 
+4. sed command line tool
 
 ## Deployment Steps
 **Step 0:** Download the DB dump and move it to the deployment directory
